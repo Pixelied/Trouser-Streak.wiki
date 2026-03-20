@@ -1,10 +1,12 @@
-# TrouserOP/Creative
+# TrouserOP-Creative Modules
 
-> [[Home]] · [[TrouserStreak]] · [[TrouserHunting]] · [[TrouserOP-Creative|TrouserOP/Creative]] · [[Commands]]
+> [[Home]] · [[TrouserStreak Modules|TrouserStreak]] · [[TrouserHunting Modules|TrouserHunting]] · [[TrouserOP-Creative Modules|TrouserOP/Creative]] · [[Commands]]
 
-This page covers the **TrouserOP/Creative** category from the Meteor Client modules menu.
+This page covers the **TrouserOP/Creative** module category from the Meteor Client modules menu.
 
 ## Index
+
+### A–F
 
 - [Airstrike+](#airstrike)
 - [ArmorStandImages](#armorstandimages)
@@ -19,11 +21,20 @@ This page covers the **TrouserOP/Creative** category from the Meteor Client modu
 - [ForceOPBook](#forceopbook)
 - [ForceOPSign](#forceopsign)
 - [ForceTP](#forcetp)
+
+### G–M
+
 - [HandOfGod](#handofgod)
 - [MultiverseAnnihilator](#multiverseannihilator)
+
+### N–S
+
 - [NbtEditor](#nbteditor)
 - [OPplayerTPmodule](#opplayertpmodule)
 - [OPServerKillModule](#opserverkillmodule)
+
+### T–Z
+
 - [Voider+](#voider)
 
 ---
@@ -33,7 +44,7 @@ This page covers the **TrouserOP/Creative** category from the Meteor Client modu
 Rains down entities from the sky. (Credits to Allah-Hack for the original, modified by etianl) **CREATIVEMODE**
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -52,7 +63,7 @@ Rains down entities from the sky. (Credits to Allah-Hack for the original, modif
 
 </details>
 <details>
-<summary><strong>NORMAL Spawn Egg Options settings</strong></summary>
+<summary><strong>NORMAL Spawn Egg Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -66,7 +77,7 @@ Rains down entities from the sky. (Credits to Allah-Hack for the original, modif
 
 </details>
 <details>
-<summary><strong>AIRSTRIKE EVERYONE Command Options settings</strong></summary>
+<summary><strong>AIRSTRIKE EVERYONE Command Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -109,7 +120,7 @@ Run a list of operator commands at the push of a button! (Credits to [aaaasdfghj
 Spams block displays around all player's heads to blind them or text displays around them for trolling and advertising. (Credits to etianl :D) **OPERATOR**
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -125,7 +136,7 @@ Spams block displays around all player's heads to blind them or text displays ar
 
 </details>
 <details>
-<summary><strong>Block Display Options settings</strong></summary>
+<summary><strong>Block Display Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -134,7 +145,7 @@ Spams block displays around all player's heads to blind them or text displays ar
 
 </details>
 <details>
-<summary><strong>Text Display Options settings</strong></summary>
+<summary><strong>Text Display Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -168,7 +179,7 @@ Creates a custom scoreboard. Useful for advertising. Credits to [aaaasdfghjkllll
 Spawns text around you by creating invisible armor stands. Thank you to [DedicateDev](https://github.com/DedicateDev)! **CREATIVEMODE**
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -176,7 +187,7 @@ Spawns text around you by creating invisible armor stands. Thank you to [Dedicat
 
 </details>
 <details>
-<summary><strong>Text Options settings</strong></summary>
+<summary><strong>Text Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -185,7 +196,7 @@ Spawns text around you by creating invisible armor stands. Thank you to [Dedicat
 
 </details>
 <details>
-<summary><strong>Spawn Settings settings</strong></summary>
+<summary><strong>Spawn Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -197,7 +208,7 @@ Spawns text around you by creating invisible armor stands. Thank you to [Dedicat
 
 </details>
 <details>
-<summary><strong>Miscellaneous settings</strong></summary>
+<summary><strong>Miscellaneous</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -233,7 +244,7 @@ Displays text across the screen of all the individuals who are online on a serve
 Throws entities or spawns them on the targeted block when you click (Credits to Allah-Hack for the original, modified by etianl) **CREATIVEMODE**
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -246,7 +257,7 @@ Throws entities or spawns them on the targeted block when you click (Credits to 
 
 </details>
 <details>
-<summary><strong>Nbt Options settings</strong></summary>
+<summary><strong>Nbt Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -306,7 +317,7 @@ Create malicious signs that can execute commands when clicked. Requires creative
 (Credits to CrushedPixel for their first implementation of a ForceOP sign module https://www.youtube.com/watch?v=KofDNaPZWfg, and to etianl for writing this implementation.) **CREATIVEMODE**
 
 <details>
-<summary><strong>Command Modes settings</strong></summary>
+<summary><strong>Command Modes</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -314,7 +325,7 @@ Create malicious signs that can execute commands when clicked. Requires creative
 
 </details>
 <details>
-<summary><strong>Command Parameters settings</strong></summary>
+<summary><strong>Command Parameters</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -334,7 +345,7 @@ You can teleport them to wherever you click, to the void, or even to another pla
 You can also choose to teleport everyone on the server. (Credits to etianl :D) **CREATIVEMODE**
 
 <details>
-<summary><strong>UUID Options. Right Click entity to get UUID, or choose playername. settings</strong></summary>
+<summary><strong>UUID Options. Right Click entity to get UUID, or choose playername.</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -352,7 +363,7 @@ You can also choose to teleport everyone on the server. (Credits to etianl :D) *
 Runs the "/fill" command in many different ways. Destroy worlds with ease! (Credits to etianl :D) **OPERATOR**
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -361,7 +372,7 @@ Runs the "/fill" command in many different ways. Destroy worlds with ease! (Cred
 
 </details>
 <details>
-<summary><strong>Click Options settings</strong></summary>
+<summary><strong>Click Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -376,7 +387,7 @@ Runs the "/fill" command in many different ways. Destroy worlds with ease! (Cred
 
 </details>
 <details>
-<summary><strong>Player-Centered Options settings</strong></summary>
+<summary><strong>Player-Centered Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -393,7 +404,7 @@ Runs the "/fill" command in many different ways. Destroy worlds with ease! (Cred
 
 </details>
 <details>
-<summary><strong>Troll Other Players! settings</strong></summary>
+<summary><strong>Troll Other Players!</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -402,7 +413,7 @@ Runs the "/fill" command in many different ways. Destroy worlds with ease! (Cred
 
 </details>
 <details>
-<summary><strong>Troll Non-Player Entities! settings</strong></summary>
+<summary><strong>Troll Non-Player Entities!</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -427,7 +438,7 @@ Deletes every world listed on a server that has the Multiverse plugin installed.
 Generates items with modified NBT data.  (Credits to etianl :D) **CREATIVEMODE**
 
 <details>
-<summary><strong>Nbt Options settings</strong></summary>
+<summary><strong>Nbt Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -448,7 +459,7 @@ Generates items with modified NBT data.  (Credits to etianl :D) **CREATIVEMODE**
 
 </details>
 <details>
-<summary><strong>Area Effect Cloud Options settings</strong></summary>
+<summary><strong>Area Effect Cloud Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
