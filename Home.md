@@ -1,15 +1,8 @@
 # Trouser-Streak Wiki
 
-> [[Home]] · [[TrouserStreak]] · [[TrouserHunting]] · [[TrouserOP-Creative|TrouserOP/Creative]] · [[Commands]]
+> [[Home]] · [[TrouserStreak Modules|TrouserStreak]] · [[TrouserHunting Modules|TrouserHunting]] · [[TrouserOP-Creative Modules|TrouserOP/Creative]] · [[Commands]]
 
-This wiki follows the same category layout used in the Meteor Client modules menu so modules are easy to find and the structure stays consistent with the repo.
-
-## Start here
-
-- [[TrouserStreak]]
-- [[TrouserHunting]]
-- [[TrouserOP-Creative|TrouserOP/Creative]]
-- [[Commands]]
+This wiki follows the same category layout used in the Meteor Client modules menu. Module descriptions use the README wording where it exists, including credits and notes. Settings are pulled from source and placed under each module when available.
 
 ## About
 
@@ -17,13 +10,17 @@ This wiki follows the same category layout used in the Meteor Client modules men
 
 **Updated to the latest version and optimized for maximum grief!**
 
-## How this wiki is organized
+## Start here
 
-- The main pages match the in-game module categories.
-- Module descriptions use the in-client source descriptions where available.
-- Module settings are listed directly on the category pages.
-- Setting names and descriptions are only included when they are present in source.
-- This wiki does not guess missing descriptions or settings.
+### Module categories
+
+- [[TrouserStreak Modules|TrouserStreak]] — module category
+- [[TrouserHunting Modules|TrouserHunting]] — module category
+- [[TrouserOP-Creative Modules|TrouserOP/Creative]] — module category
+
+### Other pages
+
+- [[Commands]]
 
 ## Category overview
 
@@ -38,5 +35,6 @@ This wiki follows the same category layout used in the Meteor Client modules men
 
 ## Notes
 
-- GitHub wiki page names do not handle `/` nicely, so the `TrouserOP/Creative` page is titled `TrouserOP-Creative`.
-- Some modules have very large settings menus. Those are kept in grouped tables so they stay readable.
+- The main module pages match the in-game categories.
+- `TrouserOP/Creative` is written as `TrouserOP-Creative` for the wiki page title.
+- Settings are only listed when they were found in source.
