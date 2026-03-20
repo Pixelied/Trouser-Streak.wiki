@@ -9,24 +9,19 @@ This wiki follows the same category layout used in the Meteor Client modules men
 - [[TrouserOP-Creative|TrouserOP/Creative]]
 - [[Commands]]
 
-## About
+## What is included here
 
-**Trouser-Streak** is a compilation of modules for **[Meteor Client](https://meteorclient.com/)**.
-
-**Updated to the latest version and optimized for maximum grief!**
-
-## How this wiki is organized
-
+- Module descriptions pulled from the README where available.
+- Control names and control descriptions pulled from the module source where available.
 - The main pages match the in-game module categories.
-- Module and command descriptions are taken directly from the README so the wording stays consistent.
-- Longer notes are kept for modules and commands that already have them in the README.
+
+## Notes
+
+- Not every module exposes settings.
+- Some modules have a lot of options. Those are kept inside expandable **Controls** sections to keep pages readable.
+- GitHub wiki page names do not handle `/` nicely, so the `TrouserOP/Creative` page is titled `TrouserOP-Creative`.
 
 ## Requirements
 
 - Meteor Client https://meteorclient.com/
 - Please try [ViaFabricPlus](https://github.com/FlorianMichael/ViaFabricPlus) to connect to old servers from a new version client.
-
-## Notes
-
-- GitHub wiki page names do not handle `/` nicely, so the `TrouserOP/Creative` page is titled `TrouserOP-Creative`.
-- This starter wiki focuses on the Home page, the 3 module category pages, and the Commands page.
