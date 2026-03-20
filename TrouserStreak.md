@@ -4,55 +4,52 @@
 
 This page covers the **TrouserStreak** category from the Meteor Client modules menu.
 
-Module descriptions and setting descriptions are pulled from the source where they exist.
-Setting kinds are shown as they appear in practice: toggle, number, dropdown, text, lists, and so on.
-
 ## Index
 
-- [1.17InventoryDupe](#117inventorydupe)
 - [Aim Bot](#aim-bot)
 - [AnHero](#anhero)
-- [AttributeSwap](#attributeswap)
-- [Auto Wither](#auto-wither)
-- [auto-drop](#auto-drop)
-- [auto-tnt](#auto-tnt)
+- [Attribute Swap](#attribute-swap)
+- [AutoDrop](#autodrop)
 - [AutoLavaCaster](#autolavacaster)
 - [AutoMountain](#automountain)
 - [AutoStaircase](#autostaircase)
-- [Better-auto-sign](#better-auto-sign)
-- [betterScaffold](#betterscaffold)
-- [BlockList#MineCommand](#blocklistminecommand)
-- [boat-noclip](#boat-noclip)
+- [AutoTnt](#autotnt)
+- [Auto Wither](#auto-wither)
+- [BetterAutoSign](#betterautosign)
+- [BetterScaffold](#betterscaffold)
+- [BlockListMineCommand](#blocklistminecommand)
 - [BoatKill](#boatkill)
-- [Book-And-Quill-Dupe](#book-and-quill-dupe)
+- [BoatNoclip](#boatnoclip)
+- [Book And Quill Dupe](#book-and-quill-dupe)
 - [BungeeSpoofer](#bungeespoofer)
-- [crossbow-machine-gun](#crossbow-machine-gun)
-- [FlightAntikick](#flightantikick)
+- [Crossbow Machine Gun](#crossbow-machine-gun)
 - [FreeBoatRide](#freeboatride)
-- [infinite-reach](#infinite-reach)
+- [FlightAntikick](#flightantikick)
 - [InfiniteElytra](#infiniteelytra)
+- [Infinite Reach](#infinite-reach)
 - [InfiniteTools](#infinitetools)
+- [Inventory Dupe](#inventory-dupe)
 - [InstaMineNuker](#instaminenuker)
 - [InstaSafetyBox](#instasafetybox)
 - [ItemTractorBeam](#itemtractorbeam)
 - [KnockBackModifier](#knockbackmodifier)
-- [lava-aura](#lava-aura)
+- [LavaAura](#lavaaura)
 - [LecternCrash](#lecterncrash)
 - [MaceKill](#macekill)
-- [multi-use](#multi-use)
-- [packet-delay](#packet-delay)
-- [PlayerAlarms](#playeralarms)
+- [MultiUse](#multiuse)
+- [Packet Delay](#packet-delay)
+- [PlayerJoinedAlarm](#playerjoinedalarm)
 - [PortalGodMode](#portalgodmode)
-- [projectile-teleport](#projectile-teleport)
 - [ProjectileLauncher](#projectilelauncher)
+- [Projectile Teleport](#projectile-teleport)
 - [RedstoneNuker](#redstonenuker)
 - [RemoteEnderChest](#remoteenderchest)
-- [shulker-dupe](#shulker-dupe)
+- [ShulkerDupe](#shulkerdupe)
 - [SpearKill](#spearkill)
 - [StatsHud](#statshud)
-- [Storage-Looter](#storage-looter)
+- [StorageLooter](#storagelooter)
 - [SuperInstaMine](#superinstamine)
-- [teleport](#teleport)
+- [Teleport](#teleport)
 - [TPAura](#tpaura)
 - [TPFly](#tpfly)
 - [TrailMaker](#trailmaker)
@@ -60,28 +57,9 @@ Setting kinds are shown as they appear in practice: toggle, number, dropdown, te
 
 ---
 
-## 1.17InventoryDupe
-
-InventoryDupe only works on servers with the version 1.17. (Not any version after or before.)
-
-_No configurable settings._
-
-[Back to top](#trouserstreak)
-
----
-
 ## Aim Bot
 
-Locks onto the targeted entity while the module is on.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **TargetOnlyPlayers** *(Toggle)* — Only lock onto Player entities. False only targets LivingEntity. _(default: false)_
-- **Seek Target** *(Toggle)* — Waits until you have crosshair on a target to lock on. _(default: true)_
-- **Targeting range** *(Number)* — How far in blocks that targeting is allowed. _(default: 256; min: 0; slider: 0,512)_
-
-</details>
+Locks your view onto the LivingEntity that you were aiming at when the module is activated. (requested by DXRK-0078 in [Issue: 169](https://github.com/etianl/Trouser-Streak/issues/169))
 
 [Back to top](#trouserstreak)
 
@@ -89,14 +67,14 @@ Locks onto the targeted entity while the module is on.
 
 ## AnHero
 
-Become An Hero!
+Become An Hero! (Credits to etianl :D)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **Hero Multiplier** *(Number)* — The multiplier value for how fast to become an hero. _(default: 1; min: 0; slider: 0.5,10)_
-- **SendAMessage** *(Toggle)* — Sends a message before you become an hero. _(default: false)_
-- **TheMessage** *(Text)* — What is said before you become an hero. _(default: "I Regret Nothing.")_
+| Setting | What it changes |
+|---|---|
+| `Hero Multiplier` | **Number** — The multiplier value for how fast to become an hero. |
 
 </details>
 
@@ -104,18 +82,20 @@ Become An Hero!
 
 ---
 
-## AttributeSwap
+## Attribute Swap
 
-Swaps attributes of the main hand item with the target slot on attack
+Swaps the current main hand item with another item on the hotbar for a single tick when you attack an entity. The attributes from the target item you are swapping to will be applied to the item you are swapping from. (Credits to [DonKisser](https://github.com/DonKisser) for this module! Their inspiration was this video: https://www.youtube.com/watch?v=q99eqD_fBqo)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **shield-breaker** *(Toggle)* — Swap to an axe from your hotbar when attacking to disable the shield of someone who is blocking. _(default: false)_
-- **Shield Breaker No Swap** *(Toggle)* — Do not attribute swap to another item after shield is broken _(default: false)_
-- **target-slot** *(Number)* — The hotbar slot to swap to when attacking. _(default: 1; min: 1; slider: 1, 9)_
-- **swap-back** *(Toggle)* — Swap back to the original slot after a short delay. _(default: true)_
-- **swap-back-delay** *(Number)* — Delay in ticks before swapping back to the previous slot. _(default: 1; min: 1; slider: 1, 20)_
+| Setting | What it changes |
+|---|---|
+| `shield-breaker` | **Toggle** — Swap to an axe from your hotbar when attacking to disable the shield of someone who is blocking. |
+| `Shield Breaker No Swap` | **Toggle** — Do not attribute swap to another item after shield is broken |
+| `target-slot` | **Number** — The hotbar slot to swap to when attacking. |
+| `swap-back` | **Toggle** — Swap back to the original slot after a short delay. |
+| `swap-back-delay` | **Number** — Delay in ticks before swapping back to the previous slot. |
 
 </details>
 
@@ -123,69 +103,16 @@ Swaps attributes of the main hand item with the target slot on attack
 
 ---
 
-## Auto Wither
+## AutoDrop
 
-Automatically builds a wither.
-
-<details>
-<summary><strong>sgGeneral</strong></summary>
-
-- **Air Place** *(Toggle)* — Allow air placing. _(default: true)_
-- **Center Skull** *(Toggle)* — Place the skull in the center of the wither. _(default: true)_
-- **Lock Rotation** *(Toggle)* — Locks the rotation of the wither. _(default: false)_
-- **Direction** *(Dropdown)* — The direction to be locked to (North means the withers arms will be west-east) _(default: CardinalDirection.North)_
-
-</details>
-
+Drops the stack in your selected slot, or choose a slot to dump. (Credits to etianl :D)
 
 <details>
-<summary><strong>sgVisuals</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **Preview** *(Toggle)* — If the blocks should be rendered _(default: true)_
-- **Swing** *(Toggle)* — Swing hand. _(default: true)_
-
-</details>
-
-
-<details>
-<summary><strong>sgColors</strong></summary>
-
-- **preview-color** *(Color)* — fill color for the preview.
-- **preview-outline-color** *(Color)* — outline color for the preview.
-
-</details>
-
-[Back to top](#trouserstreak)
-
----
-
-## auto-drop
-
-Drops the stack in your selected slot automatically
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **No Throw Tools** *(Toggle)* — No Throw tools _(default: false)_
-- **SpecifySlotToDrop** *(Toggle)* — Specifies the slot to drop. _(default: false)_
-- **DrotSlot#** *(Number)* — Drops this Slot if items are in it. _(default: 1; min: 1; max: 9; slider: 1,9)_
-
-</details>
-
-[Back to top](#trouserstreak)
-
----
-
-## auto-tnt
-
-Automatically ignites placed TNT with optional tick delay.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **use-tick-delay** *(Toggle)* — Waits a configurable number of ticks before igniting each TNT. _(default: false)_
-- **tick-delay** *(Number)* — Delay in ticks before igniting TNT. _(default: 5; min: 1; slider: 1, 40)_
-- **Reach (blocks)** *(Number)* — Tnt must still be within this range to attempt lighting _(default: 5.5; min: 1; slider: 1, 10)_
+| Setting | What it changes |
+|---|---|
+| `No Throw Tools` | **Toggle** — No Throw tools |
 
 </details>
 
@@ -195,54 +122,32 @@ Automatically ignites placed TNT with optional tick delay.
 
 ## AutoLavaCaster
 
-Make Layers of Cobble on your Stairs! Aim at the top of the block you want to lava on.
+Timer based lavacasting bot. Aim at the top of the block you want to cast on and activate the module. (Credits to etianl :D) 
+
+It places lava, then after an amount of time removes the lava, places the water after a specified delay, removes it after a specified delay, it will build the mountain upward, tower you up and repeat. 
+ 
+**AutoLavaCaster Notes:**\
+By default the timings are based on the last set of stairs made with AutoMountain! (UseLastMountain mode)
+- UseLastMountain timing mode calculates the flow rate correctly if the top of the mountain is a 45 degree angle and the rest is going straight down to the ground.
+- Do not disable AutoMountain before done building the mountain you want to cast on, it can break the timing for the above option. Pause by pressing useKey if you intend to make more stairs on that mountain.
+- The FortyFiveDegreeStairs timing mode estimates based on 45degree stairs down to sealevel(Y63), or down to Y-60 if you are below Y64.
+- The ChooseBottomY timing mode estimates time based on 45degree stairs going down to the Y level you set.
+- If you insist upon **not** starting AutoMountain paused, you can get the correct timing for the UseLastLowestBlockfromAutoMountain in AutoLavaCaster by
+  1: ENABLE ResetLowestBlockOnDEACTIVATE in AutoLavaCaster and
+  2: DISABLE ResetLowestBlockOnACTIVATE in AutoMountain.
+  This will return the lowest block placed with AutoMountain until AutoLavacast is used.
+- You can reset lowestblock after doing the above by enabling and disabling AutoLavaCaster or by pressing the button in AutoMountain options.
+- **Do not use Timer with this module.**
+- Rotating your character will break AutoLavaCaster. Disable rotate options in Freecam, Killaura, and any others that will rotate you when casting.
+- The timing will break if the server is under 15TPS.
+- If using AutoPosition and only slightly standing on a block (as far off the edge as you can get holdingshift) it will break.
 
 <details>
-<summary><strong>Timer Settings</strong></summary>
+<summary><strong>Timer Settings settings</strong></summary>
 
-- **EstimateLavaTimer** *(Toggle)* — ChooseBottomY mode estimates time based stairs going down to the Y level you set in the timer options from your position. _(default: true)_
-- **Timer Estimation Mode** *(Dropdown)* — FortyFiveDegreeStairs estimates based on 45degree stairs down to sealevel(Y63), or down to Y-60 if you are below Y64. Other two options are self-explanatory. _(default: Modes.UseLastMountain)_
-- **BottomYofStairs** *(Number)* — The lowest Y level of your staircase. _(default: 128; slider: -64, 320)_
-- **LavaTimerInSeconds** *(Number)* — The amount of time to let lava flow, in seconds. Use the .lavacalc Command to get a suggested time. Based on 20ticks/second. _(default: 120; min: 10; slider: 15, 900)_
-- **WaterPlaceDelayInTicks** *(Number)* — The amount of time to delay water placement, in ticks. _(default: 65; min: 1; slider: 60, 200)_
-- **PickupWaterDelayInTicks** *(Number)* — The amount of time to delay picking up water, in ticks. _(default: 30; min: 1; slider: 20, 100)_
-- **WaterPlaceDelayAFTERStyleChange** *(Number)* — The amount of time to delay water placement, in ticks. _(default: 115; min: 1; slider: 60, 200)_
-
-</details>
-
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **AutoPosition** *(Toggle)* — Positions you automatically for casting when you are not standing on a block already. May not work correctly in caves. _(default: false)_
-- **SneakWhenActive** *(Toggle)* — Holds sneak key to help you reach the top block of your Staircase. _(default: true)_
-- **YourReach** *(Number)* — Your Reach, in blocks. Maybe turn it down if not using the Reach module. _(default: 4.6)_
-- **ResetLowestBlockOnDEACTIVATE** *(Toggle)* — CHECK for proper timings for UseLastMountain timing mode when NOT clicking to pause with AutoMountain. _(default: false)_
-
-</details>
-
-
-<details>
-<summary><strong>Build Options</strong></summary>
-
-- **IncreaseYlevelPerLayer** *(Toggle)* — Increase Y+1 per flow cycle. Keep Blocks in your hotbar for it to work. _(default: true)_
-- **Blocks to not use** *(Block list)* — Do not use these blocks for mountains.
-- **SwitchBuildStyletoPlusSign** *(Toggle)* — Switches build style to increase flow _(default: true)_
-- **LayersUntilSwitchBuildStyle** *(Number)* — How many layers until a plus sign is placed to help flow. _(default: 2; min: 0; slider: 0,4)_
-- **LayersUntilStop** *(Number)* — How many layers until the bot stops. _(default: 4; min: 1; slider: 1,100)_
-- **Stop at Y level** *(Number)* — Halts bot when you reach this Y level _(default: 319; slider: -63,319)_
-- **MountainsOfLava** *(Toggle)* — Leaves Lava as the last layer on your Mountain, for added danger when the noobs log back in. _(default: false)_
-
-</details>
-
-
-<details>
-<summary><strong>Render</strong></summary>
-
-- **render** *(Toggle)* — Renders a block overlay where the next stair will be placed. _(default: true)_
-- **shape-mode** *(Dropdown)* — How the shapes are rendered. _(default: ShapeMode.Both)_
-- **side-color** *(Color)* — The color of the sides of the blocks being rendered.
-- **line-color** *(Color)* — The color of the lines of the blocks being rendered.
+| Setting | What it changes |
+|---|---|
+| `EstimateLavaTimer` | **Toggle** — ChooseBottomY mode estimates time based stairs going down to the Y level you set in the timer options from your position. |
 
 </details>
 
@@ -252,61 +157,45 @@ Make Layers of Cobble on your Stairs! Aim at the top of the block you want to la
 
 ## AutoMountain
 
-Make Mountains!
+Builds stairs for making lavacasts! (Credits to etianl :D)(Loosely based on the AutoStaircase from [Frostburn Client](https://github.com/evaan/FrostBurn))
+
+Includes a "MountainMakerBot" option! https://www.youtube.com/watch?v=EbZs6FZrNjg
+
+**AutoMountain Controls:**
+- MouseTurn option on by default allows stairs building to be controlled by look direction.
+- UseKey (Right Click) starts and pauses mountain building.
+- Left and RightKeys turn stairs building.
+- ForwardKey makes stairs up, Back Key makes stairs down.
+- JumpKey adjusts spacing of stairs according to the OnDemandSpacing value.
+- Start building, then hold SneakKey and also hold Left or RightKey as well to build stairs diagonally. Release left or right key first to continue building in the direction you were prior.
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>Settings settings</strong></summary>
 
-- **Blocks to not use** *(Block list)* — Do not use these blocks for mountains.
-- **MountainMakerBot** *(Toggle)* — Starts casting on your stairs with AutoLavaCaster when you reach your build limit. Not intended for use in a closed in space. _(default: false)_
-- **MouseTurn** *(Toggle)* — Changes building direction based on your looking direction _(default: true)_
-- **Start Paused** *(Toggle)* — AutoMountain is Paused when module activated, for more control. _(default: true)_
-- **SwapStackonRunOut** *(Toggle)* — Swaps to another stack of blocks in your hotbar when you run out _(default: true)_
-- **Pause On Swap (ticks)** *(Number)* — Pause for this many ticks when a stack runs out of blocks and you are swapping to the next. _(default: 3; min: 1; slider: 1, 60)_
-- **Disable On Disconnect** *(Toggle)* — Toggles the Module off when you disconnect. _(default: false)_
-- **ResetLowestBlockOnACTIVATE** *(Toggle)* — UNCHECK for proper timings for AutoLavaCaster's UseLastLowestBlockfromAutoMountain timing mode if NOT clicking to pause. LOWEST BLOCK ONLY RESET IF AutoLavaCaster is used or button here is pressed. _(default: true)_
+| Setting | What it changes |
+|---|---|
+| `Blocks to not use` | **Block list** — Do not use these blocks for mountains. |
+| `Disable On Disconnect` | **Toggle** — Toggles the Module off when you disconnect. |
 
 </details>
-
-
 <details>
-<summary><strong>Build Options</strong></summary>
+<summary><strong>Timings settings</strong></summary>
 
-- **OnDemandSpacing** *(Number)* — Amount of space in blocks between stairs when pressing jumpKey. _(default: 1; min: 1; max: 2)_
-- **Mountain Height** *(Number)* — Builds stairs up to this many blocks from your starting Y level _(default: 30; slider: 3, 380)_
-- **UpwardBuildLimit** *(Number)* — sets the Y level at which the stairs stop going up _(default: 318; slider: -64, 318)_
-- **DownwardBuildLimit** *(Number)* — sets the Y level at which the stairs stop going down _(default: -64; slider: -64, 318)_
-- **InvertDir@UpwardLimitOrCeiling** *(Toggle)* — Inverts Direction from up to down, shortly before you reach your set limit or a ceiling. _(default: false)_
-- **InvertDir@DownwardLimitOrFloor** *(Toggle)* — Inverts Direction from down to up, shortly before you reach your set limit or a floor. _(default: false)_
+| Setting | What it changes |
+|---|---|
+| `TimerMultiplier` | **Number** — The multiplier value for Timer. |
+| `DiagonalSwitchDelay` | **Number** — Delays switching direction by this many ticks when building diagonally. |
+| `PauseBasedAntiKick` | **Toggle** — Helps if you're flying, or sending too many packets. |
 
 </details>
-
-
 <details>
-<summary><strong>Timings</strong></summary>
+<summary><strong>Build Options settings</strong></summary>
 
-- **TimerMultiplier** *(Number)* — The multiplier value for Timer. _(default: 1; slider: 0.1, 10)_
-- **PlacementTickDelay** *(Number)* — Delay block placement to slow down the builder. _(default: 1; min: 1; slider: 1, 10)_
-- **DiagonalSwitchDelay** *(Number)* — Delays switching direction by this many ticks when building diagonally. _(default: 1; slider: 1,10)_
-- **PauseBasedAntiKick** *(Toggle)* — Helps if you're flying, or sending too many packets. _(default: false)_
-- **PauseForThisAmountOfTicks** *(Number)* — The amount of delay in ticks, when pausing. Useful if you're flying, or sending too many packets. _(default: 5; slider: 0, 100)_
-- **TicksBetweenPause** *(Number)* — The amount of delay, in ticks, between pauses. _(default: 20; slider: 1, 200)_
-- **Pause if Server Lagging** *(Toggle)* — Pause Builder if server is lagging _(default: true)_
-- **How many seconds until pause** *(Number)* — Pause Builder if server is lagging for this many seconds. _(default: 1; min: 0; slider: 0, 10)_
-
-</details>
-
-
-<details>
-<summary><strong>Render</strong></summary>
-
-- **render** *(Toggle)* — Renders a block overlay where the next stair will be placed. _(default: true)_
-- **shape-mode** *(Dropdown)* — How the shapes are rendered. _(default: ShapeMode.Both)_
-- **side-color** *(Color)* — The color of the sides of the blocks being rendered.
-- **line-color** *(Color)* — The color of the lines of the blocks being rendered.
-- **render highest/lowest block** *(Toggle)* — Renders a block overlay where the highest and lowest blocks are. These positions are used for AutoLavacaster timing calculations. _(default: false)_
-- **high/low-block-side-color** *(Color)* — The color of the sides of the blocks being rendered.
-- **high/low-block-line-color** *(Color)* — The color of the lines of the blocks being rendered.
+| Setting | What it changes |
+|---|---|
+| `UpwardBuildLimit` | **Number** — sets the Y level at which the stairs stop going up |
+| `DownwardBuildLimit` | **Number** — sets the Y level at which the stairs stop going down |
+| `InvertDir@UpwardLimitOrCeiling` | **Toggle** — Inverts Direction from up to down, shortly before you reach your set limit or a ceiling. |
 
 </details>
 
@@ -316,14 +205,14 @@ Make Mountains!
 
 ## AutoStaircase
 
-Make stairs!
+Builds stairs upward in the direction you are facing by running forward and jumping. (Credits to [majorsopa](https://github.com/majorsopa) for writing the original in the [Frostburn Client](https://github.com/evaan/FrostBurn). I just made it work good)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **ViewAngle** *(Number)* — Angle of your view _(default: 1; min: 0.1)_
-- **Build Limit** *(Number)* — sets the height at which the stairs stop _(default: 319; slider: -64, 319)_
-- **Timer** *(Number)* — The multiplier value for Staircase speed. _(default: 1; min: 1)_
+| Setting | What it changes |
+|---|---|
+| `ViewAngle` | **Number** — Angle of your view |
 
 </details>
 
@@ -331,161 +220,49 @@ Make stairs!
 
 ---
 
-## Better-auto-sign
+## AutoTnt
 
-Automatically writes signs and can dye them as well. Credits to MeteorTweaks.
-
-<details>
-<summary><strong>Auto Place</strong></summary>
-
-- **auto-place** *(Toggle)* — Places a sign on the last block you placed or interacted with. _(default: false)_
-- **place-delay** *(Number)* — Delay between sign placements in ticks. _(default: 0; min: 0)_
-- **do-not-place-these-signs** *(Item list)* — Which signs to NOT use when auto-placing.
-
-</details>
-
-
-<details>
-<summary><strong>sgExtra</strong></summary>
-
-- **both-sides** *(Toggle)* — Write on the rear of the signs as well. _(default: true)_
-- **Different Text On Rear** *(Toggle)* — Writes different text on the rear of the sign. _(default: false)_
-- **auto-dye** *(Toggle)* — Dye signs that you place _(default: false)_
-- **dye-colors** *(Item list)* — What color dyes to dye the sign with.
-- **auto-glow** *(Toggle)* — Makes your signs glow _(default: false)_
-
-</details>
-
-
-<details>
-<summary><strong>sgSign</strong></summary>
-
-- **line-one** *(Text)* — What to put on the first line of the sign. _(default: "Steve")_
-- **line-two** *(Text)* — What to put on the second line of the sign. _(default: "did")_
-- **line-three** *(Text)* — What to put on the third line of the sign. _(default: "nothing")_
-- **line-four** *(Text)* — What to put on the fourth line of the sign. _(default: "wrong.")_
-- **rear-line-one** *(Text)* — What to put on the first line of the sign. _(default: "WATCH")_
-- **rear-line-two** *(Text)* — What to put on the second line of the sign. _(default: "MOUNTAINS")_
-- **rear-line-three** *(Text)* — What to put on the third line of the sign. _(default: "OF LAVA INC")_
-- **rear-line-four** *(Text)* — What to put on the fourth line of the sign. _(default: "ON YOUTUBE")_
-
-</details>
-
-
-<details>
-<summary><strong>sgHang</strong></summary>
-
-- **line-one** *(Text)* — What to put on the first line of the hanging sign. _(default: "Steve")_
-- **line-two** *(Text)* — What to put on the second line of the hanging sign. _(default: "did")_
-- **line-three** *(Text)* — What to put on the third line of the hanging sign. _(default: "nothing")_
-- **line-four** *(Text)* — What to put on the fourth line of the hanging sign. _(default: "wrong.")_
-- **rear-line-one** *(Text)* — What to put on the first line of the hanging sign. _(default: "WATCH")_
-- **rear-line-two** *(Text)* — What to put on the second line of the hanging sign. _(default: "MOUNTAINS")_
-- **rear-line-three** *(Text)* — What to put on the third line of the hanging sign. _(default: "OF LAVA INC")_
-- **rear-line-four** *(Text)* — What to put on the fourth line of the hanging sign. _(default: "ON YOUTUBE")_
-
-</details>
-
-
-<details>
-<summary><strong>sgSignAura</strong></summary>
-
-- **sign-aura** *(Toggle)* — Automatically edits signs for you _(default: false)_
-- **sign-aura-rotate** *(Toggle)* — Rotates to signs _(default: true)_
-- **sign-aura-range** *(Number)* — The interact range _(default: 4; min: 0; max: 6; slider: 0,6)_
-- **sign-aura-delay** *(Number)* — Delay between editing signs, in ticks _(default: 5)_
-
-</details>
+Automatically ignites tnt you placed. It will either be ignited immediately or after some ticks. (Credits to etianl :D)
 
 [Back to top](#trouserstreak)
 
 ---
 
-## betterScaffold
+## Auto Wither
 
-Automatically places blocks under you. Credits to MeteorTweaks.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **blocks** *(Block list)* — Selected blocks. _(default: Blocks.TNT)_
-- **blocks-filter** *(Dropdown)* — How to use the block list setting _(default: ListMode.Whitelist)_
-- **Placement Mode** *(Dropdown)* — Where the blocks go. _(default: PlaceMode.BelowFeet)_
-- **Keep Y** *(Toggle)* — Only places at the Y level you are at when enabling the module. _(default: false)_
-- **Keep Y Reach** *(Number)* — How far to attempt to place blocks from the character. _(default: 6; min: 0)_
-- **fast-tower** *(Toggle)* — Whether or not to scaffold upwards faster. _(default: false)_
-- **swing** *(Toggle)* — Renders your client-side swing. _(default: false)_
-- **auto-switch** *(Toggle)* — Automatically swaps to a block before placing. _(default: true)_
-- **rotate** *(Toggle)* — Rotates towards the blocks being placed. _(default: true)_
-- **air-place** *(Toggle)* — Allow air place. _(default: true)_
-- **closest-block-range** *(Number)* — How far can scaffold place blocks. _(default: 4; min: 0)_
-- **on-surface** *(Toggle)* — Places horizontal and vertical blocks when already standing on a block. _(default: true)_
-- **horizontal-radius** *(Number)* — How far scaffold should place blocks horizontally. _(default: 1; min: 1)_
-- **vertical-radius** *(Number)* — How far scaffold should place blocks vertically. _(default: 1; min: 1)_
-- **distance-above-head** *(Number)* — How far scaffold should place blocks from the player's head. _(default: 2; min: 1)_
-
-</details>
-
-
-<details>
-<summary><strong>Render</strong></summary>
-
-- **shape-mode** *(Dropdown)* — How the shapes are rendered. _(default: ShapeMode.Both)_
-- **side-color** *(Color)* — The side color of the target block rendering.
-- **line-color** *(Color)* — The line color of the target block rendering.
-
-</details>
+This allows you to build withers with just one click! (Skidded the module from here [Source](https://github.com/Germanminer/MeteorServerUtils/blob/master/src/main/java/com/example/addon/modules/AutoWither.java). Made by [Germanminer](https://github.com/Germanminer)!
+Thank them for their efforts!)
 
 [Back to top](#trouserstreak)
 
 ---
 
-## BlockList#MineCommand
+## BetterAutoSign
 
-Adds a custom #mine command to your message history containing all the blocks in the blocklist that are in the chunk you are in. Press T then up arrow, then ENTER key to execute the command. BETTER CHAT module is recommended for infinitely long commands.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **Unnatural Blocks or Custom Blocklist** *(Dropdown)* — Blocklists. _(default: Modes.UnnaturalBlocks)_
-- **Block Scan Range (vertical)** *(Number)* — How far from the player's Y level to scan for matching blocks in the list. (Will only scan within the game's ) _(default: 30; min: 1; slider: 0, 384)_
-
-</details>
-
-
-<details>
-<summary><strong>Blocks To Mine</strong></summary>
-
-- **Unnatural Blocks)** *(Block list)* — Blocks to add to the #mine command. These blocks never spawn naturally. Edit as needed.
-- **Custom Block List** *(Block list)* — Edit as needed.
-
-</details>
+Automatically writes signs with the text you specify. Includes a "Sign Aura" option which rewrites all the surrounding signs. (Credits to Meteor-Tweaks for BetterAutoSign, and to [stever9487](https://github.com/stever9487) for the Sign Aura based off of Meteor Rejects' Chest Aura.)
 
 [Back to top](#trouserstreak)
 
 ---
 
-## boat-noclip
+## BetterScaffold
 
-Fly through anything using boats | Tested on 1.21.11 paper, might not work on older versions.
+Give you more options for scaffolding such as bigger range. (Credits to Meteor-Tweaks)
 
-<details>
-<summary><strong>Speed</strong></summary>
+[Back to top](#trouserstreak)
 
-- **speed** *(Toggle)* _(default: true)_
-- **horizontal-speed** *(Number)* _(default: 10; min: 0)_
-- **horizontal-speed-inside-blocks** *(Number)* _(default: 5; min: 0)_
-- **vertical-speed** *(Number)* _(default: 6; min: 0)_
+---
 
-</details>
+## BlockListMineCommand
 
+Adds a custom Baritone #mine command to your message history containing all the blocks in a blocklist that are near you. Press T then up arrow, then ENTER key to execute the command. BETTER CHAT module is recommended for infinitely long commands. (Credits to etianl :D)
 
 <details>
-<summary><strong>Flight</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **fall-speed** *(Number)* _(default: 0; min: 0)_
-- **anti-fly-kick** *(Toggle)* _(default: true)_
-- **delay** *(Number)* _(default: 40; min: 1)_
+| Setting | What it changes |
+|---|---|
+| `Block Scan Range (vertical)` | **Number** — How far from the player's Y level to scan for matching blocks in the list. (Will only scan within the game's ) |
 
 </details>
 
@@ -495,29 +272,30 @@ Fly through anything using boats | Tested on 1.21.11 paper, might not work on ol
 
 ## BoatKill
 
-Kills people in a boat using funny packets. Patched in Minecraft 1.21.2
-
-<details>
-<summary><strong>General</strong> — 1 setting</summary>
-
-- **Height** *(Number)* — Height to use for boatKill _(default: 111; min: 1; slider: 1,200)_
-
-</details>
+Kills passengers in a boat using funny packets. Is patched in Minecraft 1.21.2. (Credits to [filepile](https://github.com/not-filepile) for writing this and [Nxyi](https://github.com/Nxyi) for making it only kill the passenger!)
 
 [Back to top](#trouserstreak)
 
 ---
 
-## Book-And-Quill-Dupe
+## BoatNoclip
 
-Overflows data in a book's title to cause dupes and chunk bans. Credits to Thorioum! Only works in servers up to version 1.21, or Vanilla 1.21.1.
+Allows you to disable clipping of blocks when you are in a boat. Currently only tested to be working in Paper servers of Minecraft version 1.21.11. It likely works in more servers too! (Credits to [agreed](https://github.com/aisiaiiad): [PR179](https://github.com/etianl/Trouser-Streak/pull/179)
+
+[Back to top](#trouserstreak)
+
+---
+
+## Book And Quill Dupe
+
+Overflows data in a book's title to cause dupes and chunk bans. (Credits to [Thorioum](https://github.com/Thorioum)!)
 
 <details>
-<summary><strong>Book And Quill Dupe works on server versions 1.20.6+</strong></summary>
+<summary><strong>Book And Quill Dupe works on server versions 1.20.6+ settings</strong></summary>
 
-- **Disable on Disconnect** *(Toggle)* — Disables module on disconnecting _(default: true)_
-- **dont-toss-inventory** *(Toggle)* — Use if you don't want to empty your inventory and just want to kick people in radius. _(default: false)_
-- **create-chunk-ban** *(Toggle)* — Tosses the cursed book on the ground. _(default: false)_
+| Setting | What it changes |
+|---|---|
+| `Disable on Disconnect` | **Toggle** — Disables module on disconnecting |
 
 </details>
 
@@ -527,46 +305,15 @@ Overflows data in a book's title to cause dupes and chunk bans. Credits to Thori
 
 ## BungeeSpoofer
 
-Allows you to join servers with an exposed bungeecord backend. ONLY ENABLE THIS IF YOU ACTUALLY WANT TO JOIN A BUNGEESPOOFABLE SERVER!
-
-<details>
-<summary><strong>Credits to DAMcraft, maker of ServerSeeker.</strong> — 1 setting</summary>
-
-- **spoofed-address** *(Text)* — The spoofed IP address that will be sent to the server. _(default: "127.0.0.1")_
-
-</details>
+Allows you to join servers with an exposed bungeecord backend. (Thank you [DAMcraft](https://github.com/DAMcraft/MeteorServerSeeker))
 
 [Back to top](#trouserstreak)
 
 ---
 
-## crossbow-machine-gun
+## Crossbow Machine Gun
 
-Turns your crossbow into a machine gun. Hold right click to activate! Thank you to agreed!
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **delay** *(Number)* — Delay between shots (in ticks) _(default: 0; min: 0)_
-- **correct-sequence** *(Toggle)* — Use correct sequence. _(default: true)_
-
-</details>
-
-[Back to top](#trouserstreak)
-
----
-
-## FlightAntikick
-
-Moves you down. Only made because Meteor still missing normal mode antikick.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **delay** *(Number)* — The amount of delay, in ticks, between movements _(default: 20; slider: 0, 60)_
-- **off-time** *(Number)* — The amount of delay, in ticks that you are moved down. _(default: 3; slider: 0, 200)_
-
-</details>
+Turns your crossbow into a machine gun. Hold right click to activate! (Credits to [agreed](https://github.com/aisiaiiad) for making this!)
 
 [Back to top](#trouserstreak)
 
@@ -574,65 +321,16 @@ Moves you down. Only made because Meteor still missing normal mode antikick.
 
 ## FreeBoatRide
 
-Works on PAPER servers. Free boat rides for people! It will be fun I promise.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **Come home after the ride** *(Toggle)* _(default: true)_
-- **Boat Rides for Friends** *(Toggle)* _(default: true)_
-- **Distance** *(Number)* _(default: 10; min: 1; slider: 1, 10)_
-
-</details>
+Gives fun boat rides to your passengers. It only works well on Paper servers with no anticheat.\
+**Try giving your friend a boat ride, it will be fun I promise.**
 
 [Back to top](#trouserstreak)
 
 ---
 
-## infinite-reach
+## FlightAntikick
 
-Gives you super long arms. Lets you Mace Smash at long range in Paper servers.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **swing arm** *(Toggle)* _(default: true)_
-- **Home Teleport** *(Toggle)* — Brings you back home so you never knew you teleported. _(default: true)_
-- **Compatibility Mode** *(Dropdown)* — Vanilla = 22 blocks reach, Paper = possible 99 blocks reach, able to send more packets _(default: Mode.Vanilla)_
-- **Clip up** *(Toggle)* — Clips upward to do a Mace Smash and get around obstacles. There isn't enough packets for this in vanilla mode. _(default: true)_
-- **# spam packets to send (VANILLA)** *(Number)* — How many packets to send before actual movements. _(default: 4; min: 1; slider: 1,5)_
-- **Max Distance (VANILLA)** *(Number)* — Maximum range. _(default: 22.0; min: 1.0; slider: 1.0,22.0)_
-- **# spam packets to send (PAPER)** *(Number)* — How many packets to send before actual movements. _(default: 7; min: 1; slider: 1,10)_
-- **Max Distance (PAPER)** *(Number)* — Maximum range. _(default: 59.0; min: 1.0; slider: 1.0,99.0)_
-- **Horizontal Offset** *(Number)* — How much to offset the player after teleports. _(default: 0.05; min: 0.01)_
-- **Y Offset** *(Number)* — How much to offset the player after teleports. _(default: 0.01; min: 0.01)_
-- **Only When Mace** *(Toggle)* — Only execute the reach attack if you are holding a mace and the target is not blocking. _(default: false)_
-- **BoatNoclip skip collision check** *(Toggle)* — If BoatNoclip is on and you are in a boat skip collision checks for blocks. _(default: true)_
-
-</details>
-
-
-<details>
-<summary><strong>Render</strong></summary>
-
-- **Render Entity Box** *(Toggle)* — Render Box around target Entity. _(default: true)_
-- **entity-side-color** *(Color)*
-- **entity-line-color** *(Color)*
-- **Render Block Box** *(Toggle)* — Render Box around target Block. _(default: true)_
-- **block-side-color** *(Color)*
-- **block-line-color** *(Color)*
-
-</details>
-
-
-<details>
-<summary><strong>Delay</strong></summary>
-
-- **mining-packet-delay** *(Number)* — Ticks between mining packets. _(default: 5; min: 1)_
-- **item-use-delay** *(Number)* — Ticks between item uses on blocks. _(default: 5; min: 1)_
-- **attack-delay** *(Number)* — Ticks between entity attacks. _(default: 5; min: 1)_
-
-</details>
+Moves you down on a tick-based timer. Added in due to the lack of a "Normal" mode antikick for velocity Flight in MeteorClient. Bind it to the same key as Flight. (Credits to etianl :D)
 
 [Back to top](#trouserstreak)
 
@@ -640,17 +338,25 @@ Gives you super long arms. Lets you Mace Smash at long range in Paper servers.
 
 ## InfiniteElytra
 
-Automatically toggles Elytra on/off to conserve durability and auto-uses rockets maintaining flight.
+Automatically toggles Elytra on/off to conserve durability and auto-uses rockets maintaining flight. (Written by etianl with inspiration from this video https://www.youtube.com/watch?v=WYIMsWBxIhI)
 
-<details>
-<summary><strong>General</strong></summary>
+[Back to top](#trouserstreak)
 
-- **elytra-on-ticks** *(Number)* — Number of ticks to keep Elytra equipped (on). _(default: 15; min: 1; slider: 1, 200)_
-- **elytra-off-ticks** *(Number)* — Number of ticks to keep Elytra unequipped (off). _(default: 2; min: 1; slider: 1, 200)_
-- **auto-fire-rockets** *(Toggle)* — Number of ticks between rocket fires. _(default: true)_
-- **time-between-rockets** *(Number)* — Number of ticks between rocket fires. _(default: 40; min: 1; slider: 1, 200)_
+---
 
-</details>
+## Infinite Reach
+
+Allows you to do things at a further distance than would normally be allowed. It relys on sending packets to allow you to blink to the target and back while attacking.
+(Thank you to [agreed](https://github.com/aisiaiiad) for the origina! I just added handling for things other than attacking)
+
+**Important notes:**
+- While using this you may rarely take fall damage.
+- If MaceKill is enabled with this you will not blink back to the start position, or it may not work at all if you are attacking with a mace.
+- "Clip up" option is not available with vanilla mode because those servers do not allow enough movement packets.
+- If "Clip up" is enabled and "Home Teleport" is disabled and you are NOT using a Mace you will likely die to fall damage.
+
+**Fall damage while flying can be avoided if attacking with a Mace because it will always Mace Smash when you are flying above the target.**\
+***This allows you to do Mace Smashes from a long range on vanilla servers!***
 
 [Back to top](#trouserstreak)
 
@@ -658,16 +364,17 @@ Automatically toggles Elytra on/off to conserve durability and auto-uses rockets
 
 ## InfiniteTools
 
-Swaps to a junk version of the same tool you are using to conserve durability of the good tool. Stone is recommended for junk tools. Supports Pickaxes, Axes, Shovels, Hoes, and Swords.
+Swaps to a junk version of the same tool you are using to conserve durability. (This was written based on the AttributeSwap module. Thank you to therandomdude for the idea! https://github.com/etianl/Trouser-Streak/issues/134)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **Swap to Weakest Tool** *(Toggle)* — Swaps to the weakest tool on your hotbar of the same variety as what you are using. _(default: true)_
-- **target-slot** *(Number)* — The hotbar slot to swap to when breaking blocks. _(default: 1; min: 1; slider: 1, 9)_
-- **swap-back** *(Toggle)* — Swap back to the original slot after a short delay. _(default: true)_
-- **swap-back-delay** *(Number)* — Delay in ticks before swapping back to the previous slot. _(default: 1; min: 1; slider: 1, 20)_
-- **No swap on these blocks** *(Block list)* — If mining these blocks do not swap tools.
+| Setting | What it changes |
+|---|---|
+| `Swap to Weakest Tool` | **Toggle** — Swaps to the weakest tool on your hotbar of the same variety as what you are using. |
+| `target-slot` | **Number** — The hotbar slot to swap to when breaking blocks. |
+| `swap-back` | **Toggle** — Swap back to the original slot after a short delay. |
+| `swap-back-delay` | **Number** — Delay in ticks before swapping back to the previous slot. |
 
 </details>
 
@@ -675,35 +382,24 @@ Swaps to a junk version of the same tool you are using to conserve durability of
 
 ---
 
+## Inventory Dupe
+
+Enables a Dupe button which duplicates things in your crafting slots. **Only works on Minecraft servers on version 1.17.** (Credit to ItsVen and Da0neDatGotAway for creation of the dupe, and to B2H990 for making the fabric mod.)
+
+[Back to top](#trouserstreak)
+
+---
+
 ## InstaMineNuker
 
-Sends packets to break blocks around you.
+Sends packets to instantly mine the blocks around you until they are gone. There is an option in it to make it only target instamineable blocks. (Credits to etianl and to Meteor Client as well as Meteor Rejects for some borrowed code)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **Break Mode** *(Dropdown)* — the shape of the breaking _(default: Modes.Sphere)_
-- **Only break Instamineable blocks** *(Toggle)* — Only breaks the Instamineable blocks _(default: false)_
-- **List Mode** *(Dropdown)* — Whether to break or not break the block list. _(default: listModes.blacklist)_
-- **Blocks to Skip** *(Block list)* — Skips instamining this block.
-- **Blocks to Break** *(Block list)* — Only instamine these blocks.
-- **Sphere Range** *(Number)* — Your Range, in blocks. _(default: 5; slider: 1,5)_
-- **Box Range** *(Number)* — Your Range, in blocks. _(default: 4; slider: 1,4)_
-- **Don't break below feet** *(Toggle)* — Don't target blocks below feet _(default: true)_
-- **delay** *(Number)* — Delay in ticks between breaking blocks. _(default: 0)_
-- **max-blocks-per-tick** *(Number)* — Maximum blocks to try to break per tick. _(default: 4; min: 1; slider: 1, 100)_
-- **Swing Hand** *(Toggle)* — Do or Do Not swing hand when instamining. _(default: true)_
-- **rotate** *(Toggle)* — Faces the blocks being mined server side. _(default: true)_
-
-</details>
-
-
-<details>
-<summary><strong>Render</strong></summary>
-
-- **nuke-block-mode** *(Dropdown)* — How the shapes for broken blocks are rendered. _(default: ShapeMode.Both)_
-- **side-color** *(Color)* — The side color of the target block rendering.
-- **line-color** *(Color)* — The line color of the target block rendering.
+| Setting | What it changes |
+|---|---|
+| `Only break Instamineable blocks` | **Toggle** — Only breaks the Instamineable blocks |
 
 </details>
 
@@ -713,25 +409,7 @@ Sends packets to break blocks around you.
 
 ## InstaSafetyBox
 
-Makes you safe by building box.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **mode** *(Dropdown)* — the shape of the safety box _(default: Modes.Sphere)_
-- **Blocks to not use** *(Block list)* — Do not use these blocks for building.
-- **Sphere Range** *(Number)* — Your Range, in blocks. _(default: 1; slider: 1,5)_
-- **Box Range** *(Number)* — Your Range, in blocks. _(default: 1; slider: 1,4)_
-- **Blocks per Tick** *(Number)* — How many blocks to place per tick. _(default: 4; slider: 1,10)_
-- **TickDelay** *(Number)* — Delays placement by this many ticks. _(default: 1; slider: 0, 10)_
-- **Rotate Player** *(Toggle)* — Rotates the player to the direction of the blocks being placed. _(default: true)_
-- **Swing Arm** *(Toggle)* — Swings arm or not. _(default: true)_
-- **Always choose hardest block** *(Toggle)* — Always chooses the hardest block even if you are already holding a valid block. _(default: true)_
-- **Toggle on blocks placed** *(Toggle)* — Toggles module when all blocks have been attempted to be placed once. _(default: true)_
-- **Center player** *(Toggle)* — Centers the player or not. _(default: true)_
-- **Sneak on slabs** *(Toggle)* — Makes the player shorter so you can safety box properly when standing on a slab. _(default: true)_
-
-</details>
+Places a box around you for safety using the hardest blocks available in your hotbar. (Credits to etianl :D)
 
 [Back to top](#trouserstreak)
 
@@ -739,14 +417,8 @@ Makes you safe by building box.
 
 ## ItemTractorBeam
 
-Sucks up items from a very far distance using hunger points. Only works well for items on the same Y level. Only works in Vanilla.
-
-<details>
-<summary><strong>General</strong> — 1 setting</summary>
-
-- **Multiplier** *(Number)* — Higher values make success more likely at the cost of more hunger. _(default: 90; min: 1; slider: 1,150)_
-
-</details>
+Sucks up items from a very far distance using hunger points. Only works well for items on the same Y level. (Code based off of the InstaKill by Saturn5Vfive!)\
+**Use this to get your netherite that is floating in lava! You will not burn if lava position is your Y-1.**
 
 [Back to top](#trouserstreak)
 
@@ -755,70 +427,17 @@ Sucks up items from a very far distance using hunger points. Only works well for
 ## KnockBackModifier
 
 Modifies the direction of the knockback that you inflict. Requires you to be sprinting or using a knockback enchanted item.
+This can be used to knock your target towards yourself, or to the side which would greatly affect their accuracy when pvping.
 
-<details>
-<summary><strong>General</strong> — 1 setting</summary>
-
-- **Direction** *(Dropdown)* — Direction of the Knockback that is inflicted _(default: directionMode.TowardSelf)_
-
-</details>
+Made by etianl based on the method described by Marlow here: https://www.youtube.com/watch?v=7t0PyqYsac8
 
 [Back to top](#trouserstreak)
 
 ---
 
-## lava-aura
+## LavaAura
 
-Places lava buckets around you repeatedly.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **mode** *(Dropdown)* — Selects the mode for placing around entities - Lava or Fire. _(default: Mode.LAVA)_
-- **fire-mode** *(Dropdown)* — Selects the fire mode for placing fire - Flint and Steel or Fire Charge. _(default: FireMode.FLINT_AND_STEEL)_
-- **entities** *(Entity list)* — Entities to Lava.
-- **Lava/Burn Friends** *(Toggle)* — Lava bucket your friends too _(default: false)_
-- **range** *(Number)* — Lava/Fire placement range. _(default: 6; min: 2; slider: 2, 10)_
-- **Dont Burn Range** *(Number)* — Range around player to not burn. _(default: 3; min: 0; slider: 0, 10)_
-- **Max Targets** *(Number)* — Maximum targets to lava at a time _(default: 6; min: 1)_
-- **pause-on-lag** *(Toggle)* — Pauses if the server is lagging. _(default: true)_
-
-</details>
-
-
-<details>
-<summary><strong>FIRE Options</strong></summary>
-
-- **No Burn Already Burning** *(Toggle)* — Do not burn already burning entities _(default: true)_
-- **Fire Placement Tick Delay** *(Number)* — Tick Delay for fire placement _(default: 0; min: 0)_
-- **Extinguish Fire** *(Toggle)* — extinguish fire after placing _(default: true)_
-- **Extinguish Fire Tick Delay** *(Number)* — Tick Delay for Extinguish Fire _(default: 5; min: 0)_
-- **No Rotations** *(Toggle)* — do not rotate to the target to burn them _(default: true)_
-- **Ignore Walls** *(Toggle)* — burn things through walls _(default: true)_
-
-</details>
-
-
-<details>
-<summary><strong>LAVA Options</strong></summary>
-
-- **No Lava Already Burning** *(Toggle)* — Do not Lava already burning entities _(default: false)_
-- **Lava Placement Tick Delay** *(Number)* — Tick Delay for lava placement _(default: 0; min: 0)_
-- **Pickup Lava** *(Toggle)* — pickup lava after placing _(default: true)_
-- **Lava Pickup Tick Delay** *(Number)* — Tick Delay for lava pickup _(default: 2; min: 0)_
-
-</details>
-
-
-<details>
-<summary><strong>BurnEverything Options</strong></summary>
-
-- **Lava/Burn-Everything** *(Toggle)* — Lava or set fire to all the blocks. Creative mode recommended. _(default: false)_
-- **Target Flammable Only** *(Toggle)* — Lava or set fire to only the flammable blocks. _(default: true)_
-- **Burn Only Above Player Y Level** *(Toggle)* — Lava or set fire to only the blocks above your Y level. _(default: true)_
-- **Blocks to Skip** *(Block list)* — Skips burning these blocks.
-
-</details>
+Automatically lava buckets an entity's position on a tick delay, or sets the entity on fire. Also has the option of placing on every block face. (Credits to etianl :D)
 
 [Back to top](#trouserstreak)
 
@@ -826,9 +445,7 @@ Places lava buckets around you repeatedly.
 
 ## LecternCrash
 
-CURRENTLY NOT WORKING | Enable/Disable LecternCrash button. Crashes 1.18.X vanilla servers and possibly below
-
-_No configurable settings._
+Crash 1.18.X vanilla servers and possibly below using lecterns. (Credits to Coderx-Gamer)
 
 [Back to top](#trouserstreak)
 
@@ -836,28 +453,24 @@ _No configurable settings._
 
 ## MaceKill
 
-Makes the Mace powerful when swung. Can also bypass totem usage.
+Makes Maces do high damage by spoofing a teleport up then back down. Can also bypass totems! (Credits to etianl :D)
 
 <details>
-<summary><strong>Values higher than 22fall/4spam only work on Paper/Spigot</strong></summary>
+<summary><strong>Values higher than 22fall/4spam only work on Paper/Spigot settings</strong></summary>
 
-- **swing arm** *(Toggle)* _(default: true)_
-- **Disable When Blocked** *(Toggle)* — Does not send movement packets if the attack was blocked. (prevents death) _(default: true)_
-- **Fall height** *(Number)* — Simulates a fall from this distance _(default: 22; min: 1; max: 169; slider: 1, 169)_
-- **# spam packets** *(Number)* — 4 required for max vanilla teleport of 22 blocks. 10 blocks distance per packet allowed in Paper. _(default: 4; min: 1; slider: 1,17)_
-- **Use Offset** *(Toggle)* — Attempts to prevent fall damage even on packet hiccups. _(default: true)_
-- **Horizontal Offset** *(Number)* — How much to offset the player after teleports. _(default: 0.05; min: 0)_
-- **Y Offset** *(Number)* — You need some of this to prevent death. _(default: 0.01; min: 0)_
+| Setting | What it changes |
+|---|---|
+| `swing arm` | **Toggle** — Does not send movement packets if the attack was blocked. (prevents death) |
+| `Fall height` | **Number** — Simulates a fall from this distance |
+| `# spam packets` | **Number** — 4 required for max vanilla teleport of 22 blocks. 10 blocks distance per packet allowed in Paper. |
 
 </details>
-
-
 <details>
-<summary><strong>Totem Bypass (PAPER ONLY)</strong></summary>
+<summary><strong>Totem Bypass (PAPER ONLY) settings</strong></summary>
 
-- **Bypass totems** *(Toggle)* — Max ~9 spam packets for this to work. Settings example: 49 fall height, 8 spam packet, 3 attack, 20 height increase. _(default: false)_
-- **# of Attacks** *(Number)* — This many attacks. _(default: 3; min: 0; slider: 1, 3)_
-- **Height Increase** *(Number)* — Blocks distance to increase from the last attack _(default: 9; min: 1; max: 100; slider: 1, 100)_
+| Setting | What it changes |
+|---|---|
+| `# of Attacks` | **Number** — This many attacks. |
 
 </details>
 
@@ -865,77 +478,40 @@ Makes the Mace powerful when swung. Can also bypass totem usage.
 
 ---
 
-## multi-use
+## MultiUse
 
-Uses an item multiple times per item use
-
-<details>
-<summary><strong>Rate</strong> — 1 setting</summary>
-
-- **Extra uses per use** *(Number)* — Amount of extra uses per use _(default: 1; min: 1)_
-
-</details>
+Does the item use action more than once per item use. (Credits to [maytrixc](https://github.com/maytrixc))
 
 [Back to top](#trouserstreak)
 
 ---
 
-## packet-delay
+## Packet Delay
 
-Allows you to delay certain packets.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **SEND-packets** *(Packet list)* — Client-to-server packets to cancel.
-- **RECEIVE-packets** *(Packet list)* — Server-to-client packets to cancel.
-- **SEND delay (ticks)** *(Number)* — The amount of ticks before packet is sent. _(default: 0; min: 0; slider: 0,100)_
-- **RECEIVE delay (ticks)** *(Number)* — The amount of ticks before packet is received. _(default: 0; min: 0; slider: 0,100)_
-
-</details>
+Delays sent and received packets by a certain amount of ticks. Part of this code was skidded from Meteor Client's Packet Canceller module. (requested by DXRK-0078 in [Issue: 169](https://github.com/etianl/Trouser-Streak/issues/169))
 
 [Back to top](#trouserstreak)
 
 ---
 
-## PlayerAlarms
+## PlayerJoinedAlarm
 
-Plays an alarm sounds when a player joins or is now in render distance.
+Makes noise when a player joins the server or if they enter render distance. (Credits to etianl :D)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>Settings settings</strong></summary>
 
-- **Alarm on Player in Render Distance** *(Toggle)* — rings alarms when player enters render distance _(default: true)_
-- **Alarm on Player Joining Server** *(Toggle)* — rings alarms when player joins server _(default: true)_
+| Setting | What it changes |
+|---|---|
+| `Alarm on Player in Render Distance` | **Toggle** — rings alarms when player enters render distance |
 
 </details>
-
-
 <details>
-<summary><strong>Player Joining Server</strong></summary>
+<summary><strong>Player Entering Render Distance settings</strong></summary>
 
-- **Use Names List** *(Toggle)* — Watch out for these people _(default: false)_
-- **Names To Watch Out For** *(Text list)* — Text lines to display
-- **Amount Of Rings** *(Number)* — How many times the alarm will ring when someone joins. _(default: 5; min: 1; slider: 1, 10)_
-- **Delay Between Rings (ticks)** *(Number)* — The delay between rings (in ticks). _(default: 20; min: 1; slider: 1, 100)_
-- **Volume** *(Number)* — The volume of the sound. _(default: 1.0; slider: 0.0, 1.0)_
-- **Pitch** *(Number)* — The pitch of the sound. _(default: 1.0; slider: 0.5, 2.0)_
-- **Sound to play (pick one)** *(Sound list)* — The sound to play when a player joins. Just pick one.
-
-</details>
-
-
-<details>
-<summary><strong>Player Entering Render Distance</strong></summary>
-
-- **Text Notification** *(Toggle)* — Puts a notification in chat about who came into render distance. _(default: true)_
-- **Use Names List** *(Toggle)* — Watch out for these people _(default: false)_
-- **Names To Watch Out For** *(Text list)* — Text lines to display
-- **Amount Of Rings** *(Number)* — How many times the alarm will ring when someone joins. _(default: 2; min: 1; slider: 1, 10)_
-- **Delay Between Rings (ticks)** *(Number)* — The delay between rings (in ticks). _(default: 20; min: 1; slider: 1, 100)_
-- **Volume** *(Number)* — The volume of the sound. _(default: 1.0; slider: 0.0, 1.0)_
-- **Pitch** *(Number)* — The pitch of the sound. _(default: 1.0; slider: 0.5, 2.0)_
-- **Sound to play (pick one)** *(Sound list)* — The sound to play when a player joins. Just pick one.
+| Setting | What it changes |
+|---|---|
+| `Text Notification` | **Toggle** — Puts a notification in chat about who came into render distance. |
 
 </details>
 
@@ -945,57 +521,7 @@ Plays an alarm sounds when a player joins or is now in render distance.
 
 ## PortalGodMode
 
-Makes you invincible after you walk through a portal. You will not be able to move while invincible until you disable the god mode.
-
-_No configurable settings._
-
-[Back to top](#trouserstreak)
-
----
-
-## projectile-teleport
-
-Teleport to entities to launch a projectile at them with high velocity. Works best on Paper servers.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **projectile-items** *(Item list)* — Which items to apply extra velocity to.
-- **interact-amount** *(Number)* _(default: 1; min: 0)_
-- **BoatNoclip skip collision check** *(Toggle)* — If BoatNoclip is on and you are in a boat skip collision checks for blocks. _(default: true)_
-
-</details>
-
-
-<details>
-<summary><strong>Targeting</strong></summary>
-
-- **entities** *(Entity list)* — Entities to target. _(default: EntityType.PLAYER)_
-- **Attack Friends** *(Toggle)* _(default: false)_
-
-</details>
-
-
-<details>
-<summary><strong>Teleport Options</strong></summary>
-
-- **# spam packets** *(Number)* _(default: 8; min: 0)_
-- **teleport-height** *(Number)* — Teleport you up to this high for increased velocity for projectiles. _(default: 60.0; min: 5.0)_
-- **max-distance** *(Number)* — Teleport you up to this far to targets. _(default: 60.0; min: 5.0)_
-- **Above target offset** *(Number)* — Offset you this much above the target. _(default: 0.01; min: 0)_
-- **Horizontal Offset** *(Number)* — Offset you this much from the start position. _(default: 0.05; min: 0.001)_
-- **Y Offset** *(Number)* — Offset you this much from the start position. _(default: 0.01; min: 0.001)_
-
-</details>
-
-
-<details>
-<summary><strong>Bow Options</strong></summary>
-
-- **Bow Machinegun** *(Toggle)* — Automatically fires arrows while holding bow. _(default: true)_
-- **charge-ticks** *(Number)* — Ticks to charge bow before firing. _(default: 4; min: 4; slider: 4,60)_
-
-</details>
+Makes you invincible after you walk through a portal. You will not be able to move while invincible until you disable the module.
 
 [Back to top](#trouserstreak)
 
@@ -1003,51 +529,24 @@ Teleport to entities to launch a projectile at them with high velocity. Works be
 
 ## ProjectileLauncher
 
-Teleports backward on item use (pearl/potion) to safe furthest position.
+Teleports you behind yourself then back to your original position to apply high velocity to the item you are using.\
+**This allows Bows to instakill once more!**
+You could also use this module to launch an ender pearl **very** far.\
+There is also a **"Bow Machinegun"** option which can turn your your bow into a machinegun for rapid firing of high velocity arrows like bullets!
 
-<details>
-<summary><strong>Legacy Mode (Servers 1.20.6 and below)</strong></summary>
+Thank you to [agreed](https://github.com/aisiaiiad) for demonstrating the increased velocity working and telling me about it which allowed me to recreate it. Also another small thanks to s1arvion from our Discord server for also confirming it's possible.
 
-- **Legacy Mode** *(Toggle)* — Original jitter based BowInstaKill that consumes hunger. DOES NOT WORK ON ALL PAPER SERVERS. May work on super old Paper versions. _(default: false)_
-- **Multiplier** *(Number)* — Higher values make success more likely at the cost of more hunger. _(default: 90; min: 1; slider: 1,300)_
+Thank you to Saturn5Vfive the code for legacy mode. (The original BowInstaKill method)
 
-</details>
+[Back to top](#trouserstreak)
 
+---
 
-<details>
-<summary><strong>General</strong></summary>
+## Projectile Teleport
 
-- **TP Mode** *(Dropdown)* — Send you backwards or forward for the extra velocity. _(default: tpMode.Reverse)_
-- **Compatibility Mode** *(Dropdown)* — Vanilla = 22 blocks, Paper = more blocks _(default: Mode.Vanilla)_
-- **projectile-items** *(Item list)* — Which items to apply extra velocity to.
-- **BoatNoclip skip collision check** *(Toggle)* — If BoatNoclip is on and you are in a boat skip collision checks for blocks. _(default: true)_
+Teleports you above the target's position to launch a projectile at high speed toward the top of their head. It can be used as an instakill aura for bows. Press and/or hold the useKey to launch things at people's positions. Works best on Paper servers.
 
-</details>
-
-
-<details>
-<summary><strong>Teleport Options</strong></summary>
-
-- **Min Distance** *(Number)* — The teleport is only valid if it's this far away. _(default: 2.0; min: 0.5; slider: 0.5,21.9)_
-- **# spam packets (VANILLA)** *(Number)* _(default: 4; min: 1; slider: 1,5)_
-- **Max Distance (VANILLA)** *(Number)* _(default: 21.9; min: 1.0; slider: 1.0,21.9)_
-- **# spam packets (PAPER)** *(Number)* _(default: 15; min: 1; slider: 1,17)_
-- **Max Distance (PAPER)** *(Number)* _(default: 149.0; min: 1.0; slider: 1.0,169.0)_
-- **Horizontal Offset** *(Number)* — Offset you this much from the home position. _(default: 0.05; min: 0)_
-- **Y Offset** *(Number)* — Offset you this much from the home position. _(default: 0.001; min: 0)_
-- **Horizontal Fallback Direction** *(Toggle)* — Use flat horizontal reverse if angled fails (ceiling/floor scenarios). Use forward teleport if reverse fails and vice/versa. _(default: true)_
-- **Opposite Fallback Direction** *(Toggle)* — Use forward teleport if reverse fails and vice/versa. _(default: true)_
-
-</details>
-
-
-<details>
-<summary><strong>Bow Options</strong></summary>
-
-- **Bow Machinegun** *(Toggle)* — Automatically fires arrows while holding bow. _(default: true)_
-- **charge-ticks** *(Number)* — Ticks to charge bow before firing. More ticks adds a little velocity. _(default: 20; min: 4; slider: 4,60)_
-
-</details>
+Thank you to [agreed](https://github.com/aisiaiiad) for making this! I only added a couple small things.
 
 [Back to top](#trouserstreak)
 
@@ -1055,53 +554,7 @@ Teleports backward on item use (pearl/potion) to safe furthest position.
 
 ## RedstoneNuker
 
-Breaks redstone, to keep you safe when placing TNT.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **shape** *(Dropdown)* — The shape of nuking algorithm. _(default: Shape.Sphere)_
-- **mode** *(Dropdown)* — The way the blocks are broken. _(default: Mode.All)_
-- **range** *(Number)* — The break range. _(default: 4; min: 0)_
-- **up** *(Number)* — The break range. _(default: 1; min: 0)_
-- **down** *(Number)* — The break range. _(default: 1; min: 0)_
-- **left** *(Number)* — The break range. _(default: 1; min: 0)_
-- **right** *(Number)* — The break range. _(default: 1; min: 0)_
-- **forward** *(Number)* — The break range. _(default: 1; min: 0)_
-- **back** *(Number)* — The break range. _(default: 1; min: 0)_
-- **delay** *(Number)* — Delay in ticks between breaking blocks. _(default: 0)_
-- **max-blocks-per-tick** *(Number)* — Maximum blocks to try to break per tick. Useful when insta mining. _(default: 1; min: 1; slider: 1, 6)_
-- **sort-mode** *(Dropdown)* — The blocks you want to mine first.
-- **swing-hand** *(Toggle)* — Swing hand client side. _(default: true)_
-- **blocks** *(Block list)* — Blocks to remove.
-
-</details>
-
-
-<details>
-<summary><strong>Render</strong></summary>
-
-- **bounding-box** *(Toggle)* — Enable rendering bounding box for Cube and Uniform Cube. _(default: true)_
-- **nuke-box-mode** *(Dropdown)* — How the shape for the bounding box is rendered. _(default: ShapeMode.Lines)_
-- **side-color** *(Color)* — The side color of the bounding box.
-- **line-color** *(Color)* — The line color of the bounding box.
-- **broken-blocks** *(Toggle)* — Enable rendering bounding box for Cube and Uniform Cube. _(default: true)_
-- **nuke-block-mode** *(Dropdown)* — How the shapes for broken blocks are rendered. _(default: ShapeMode.Both)_
-- **side-color** *(Color)* — The side color of the target block rendering.
-- **line-color** *(Color)* — The line color of the target block rendering.
-
-</details>
-
-
-<details>
-<summary><strong>AutoTool</strong></summary>
-
-- **prefer** *(Dropdown)* — Either to prefer Silk Touch, Fortune, or none. _(default: EnchantPreference.None)_
-- **anti-break** *(Toggle)* — Stops you from breaking your tool. _(default: false)_
-- **anti-break-percentage** *(Number)* — The durability percentage to stop using a tool. _(default: 10; range: 1, 100; slider: 1, 100)_
-- **switch-back** *(Toggle)* — Switches your hand to whatever was selected when releasing your attack key. _(default: false)_
-
-</details>
+It's just the regular Nuker module from Meteor client, customized to only break things that generate redstone signals. Also with included AutoTool. Keeps you safer when placing lots of TNT. (Credits to Meteor Client for the borrowed code.)
 
 [Back to top](#trouserstreak)
 
@@ -1109,42 +562,44 @@ Breaks redstone, to keep you safe when placing TNT.
 
 ## RemoteEnderChest
 
-Access your enderchest anywhere and move freely while it is open.
+This module allows you to store an ender chest GUI far away from the original chest, allowing you to store or take things out wherever. (Thank you to Mr. Skills93 for the idea. Credits to etianl for the module. :D)
 
-<details>
-<summary><strong>EnderChest GUI</strong></summary>
+You can even destroy the ender chest and still retain it's menu!
 
-- **hide-screen** *(Toggle)* — Ender Chest gui is hidden unless holding GUI Key. _(default: true)_
-- **cancel CloseScreenS2CPacket** *(Toggle)* — Cancels CloseScreenS2CPacket when using ender chest. May make the GUI stay open more reliably. _(default: true)_
-- **screen-x** *(Number)* — X offset for ender chest screen. _(default: 0; slider: 0, 1024)_
-- **screen-y** *(Number)* — Y offset for ender chest screen. _(default: 0; slider: 0, 1024)_
+**Opening your inventory, pressing the Escape key, or transitioning through portals will close the GUI and break your link with the Ender Chest!!!**
 
-</details>
+To allow normal player movement many controls had to be routed around this GUI.
+*This can make for some wacky behaviour sometimes*
 
+**Video demonstration: https://www.youtube.com/watch?v=Bv48zq_w58Y**
 
-<details>
-<summary><strong>RemoteEnderChest</strong></summary>
-
-- **Left Mouse button cooldown.** *(Number)* — Restricts button usage to once every this many ticks _(default: 0; min: 0)_
-- **Right Mouse button cooldown.** *(Number)* — Restricts button usage to once every this many ticks _(default: 5; min: 0)_
-- **allow-airplace** *(Toggle)* — Place blocks at the end of your reach when aiming at the air and GUI is open. _(default: false)_
-
-</details>
+**Keys that have been routed past the GUI currently:**
+- Meteor Module hotkeys
+- Attack/Mining
+- Use (kinda janky because we had to implement interactItem/Block/Entity)
+- Forward
+- Back
+- Left
+- Right
+- Jump
+- Sneak
+- Sprint
+- 1-9 keys for hotbar
+- Scroll Wheel up/down hotbar cycling
+  
+**Keys I would like to implement but HAVE NOT:**
+- SwapHand (default F)
+- DropItem (default Q)
+- Chat (default T)
+- Some of the F keys, I noticed F5 doesn't work.
 
 [Back to top](#trouserstreak)
 
 ---
 
-## shulker-dupe
+## ShulkerDupe
 
-ShulkerDupe only works in vanilla, forge, and fabric servers version 1.19 and below.
-
-<details>
-<summary><strong>AutoTool</strong> — 1 setting</summary>
-
-- **UsePickaxeWhenDupe** *(Toggle)* — Uses Pickaxe when breaking shulker. _(default: true)_
-
-</details>
+Duplicate the contents of a shulker when pressing "Dupe" in the shulker menu. Only works on Vanilla, Forge, and Fabric servers 1.19 and below. (Credits to Allah-Hack, I just made the buttons, and make it dupe slot1 as well.)
 
 [Back to top](#trouserstreak)
 
@@ -1152,51 +607,32 @@ ShulkerDupe only works in vanilla, forge, and fabric servers version 1.19 and be
 
 ## SpearKill
 
-Increases spear damage! Lunge mode uses velocity and Blink mode delays packets. Thank you to Kimtaeho for Blink mode!
+Increases spear damage! Lunge mode uses increased velocity and Blink mode delays packets allowing normal movement. Thank you to [Kimtaeho](https://github.com/needitem) for Blink mode! Credits to etianl for the Lunge mode. :D
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>Settings settings</strong></summary>
 
-- **Disable NoFall While Charging** *(Toggle)* — Prevents fall damage when lunging downward quickly. _(default: true)_
-- **Mode** *(Dropdown)* — Lunge=velocity boost, Blink=packet delay. _(default: Mode.Lunge)_
-- **Max Targeting Range** *(Number)* — How far in blocks that entities can still be targeted. _(default: 256; min: 0; slider: 0, 512)_
-- **Target List Mode** *(Dropdown)* — Whitelist = only target these entities, Blacklist = don't target these entities _(default: TargetListMode.Blacklist)_
-- **Target Entities** *(Entity list)* — Entities to whitelist/blacklist
+| Setting | What it changes |
+|---|---|
+| `Disable NoFall While Charging` | **Toggle** — Prevents fall damage when lunging downward quickly. |
+| `Target Entities` | **Entity type list** — Entities to whitelist/blacklist |
 
 </details>
-
-
 <details>
-<summary><strong>Blink Lunge Options</strong></summary>
+<summary><strong>Blink Lunge Options settings</strong></summary>
 
-- **Blink+Lunge** *(Toggle)* — Combine Blink mode with velocity based lunging. _(default: false)_
-- **Lunge Strength** *(Number)* — Velocity applied towards target _(default: 1.0; min: 0.1; slider: 0.1, 2.0)_
-- **Lunge Delay** *(Number)* — Ticks to charge before lunging _(default: 15; min: 1; slider: 1, 30)_
+| Setting | What it changes |
+|---|---|
+| `Blink+Lunge` | **Toggle** — Combine Blink mode with velocity based lunging. |
 
 </details>
-
-
 <details>
-<summary><strong>Blink Options</strong></summary>
+<summary><strong>Blink Options settings</strong></summary>
 
-- **Flush Range** *(Number)* — Distance to target when flush occurs (blocks) _(default: 3.0; min: 1.0; slider: 1.0, 10.0)_
-- **Force Flush Distance** *(Number)* — Distance to force a flush _(default: 9.5; min: 1.0; slider: 1.0, 20.0)_
-- **Aimbot** *(Toggle)* — Lock on to target _(default: true)_
-- **Distance Boost** *(Number)* — Extra blocks to add to start position (extends the travel distance) _(default: 0.0; min: 0.0; slider: 0.0, 10.0)_
-
-</details>
-
-
-<details>
-<summary><strong>Lunge Options</strong></summary>
-
-- **Lunge From Above** *(Toggle)* — Lunge to a point above target first, then to target. _(default: false)_
-- **Above Height** *(Number)* — Blocks above target center. _(default: 10.0; min: 5; slider: 5, 50)_
-- **Above Height Trigger Distance** *(Number)* — If within this distance of the above target position, start the lunge toward the target. _(default: 3.0; min: 1; slider: 1, 10)_
-- **SpearVelocity** *(Number)* — The amount of velocity applied to the player, in the direction of the target. _(default: 5; min: 0; slider: 1, 10)_
-- **Stop on target** *(Toggle)* — Stops the lunge when you reach the target. _(default: true)_
-- **Stop Distance** *(Number)* — Distance between your hitbox and the entities hitbox to attempt to stop at. _(default: 2; min: 0; slider: 0, 10)_
-- **Lunge Delay Modifier** *(Number)* — Wait % amount of time until spear is ready before lunge. _(default: 100; min: 0; slider: 0, 100)_
+| Setting | What it changes |
+|---|---|
+| `Force Flush Distance` | **Number** — Distance to force a flush |
+| `Aimbot` | **Toggle** — Lock on to target |
 
 </details>
 
@@ -1206,66 +642,65 @@ Increases spear damage! Lunge mode uses velocity and Blink mode delays packets. 
 
 ## StatsHud
 
-Displays player statistics on screen.
+Adds a text display on screen detailing some things drawn from the Statistics page.
+
+The stats are pulled from the server you are playing on for the character you are playing, which ensures accuracy. (Credits to etianl :D)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>Settings settings</strong></summary>
 
-- **scale** *(Number)* — Scale of the HUD text (1.0 = normal, 0.5 = half size, 2.0 = double size). _(default: 1.0; min: 0.1; slider: 0.1, 10.0)_
-- **text-color** *(Color)* — Color of the HUD text.
-- **text-shadow** *(Toggle)* _(default: true)_
-- **background** *(Toggle)* — Show a background behind the HUD. _(default: true)_
-- **background-color** *(Color)* — Background color.
-- **padding** *(Number)* — Background padding around text. _(default: 2; min: 0; slider: 0, 10)_
-- **pos-x** *(Number)* — X position of the HUD. _(default: 10; min: 0; slider: 0, 2000)_
-- **pos-y** *(Number)* — Y position of the HUD. _(default: 10; min: 0; slider: 0, 2000)_
-- **update-interval** *(Number)* — Update stats every X ticks (20 ticks = 1 second). _(default: 20; min: 1; slider: 1, 200)_
+| Setting | What it changes |
+|---|---|
+| `scale` | **Number** — Scale of the HUD text (1.0 = normal, 0.5 = half size, 2.0 = double size). |
+| `text-color` | **Color** — Color of the HUD text. |
+| `text-shadow` | **Toggle** |
+| `background` | **Toggle** — Show a background behind the HUD. |
+| `background-color` | **Color** — Background color. |
+| `padding` | **Number** — Background padding around text. |
+| `pos-x` | **Number** — X position of the HUD. |
+| `pos-y` | **Number** — Y position of the HUD. |
+| `update-interval` | **Number** — Update stats every X ticks (20 ticks = 1 second). |
 
 </details>
-
-
 <details>
-<summary><strong>Sync</strong></summary>
+<summary><strong>Sync settings</strong></summary>
 
-- **auto-sync** *(Toggle)* — Automatically request stats from server by sending a packet. _(default: true)_
-- **sync-delay** *(Number)* — Delay between sync packets (seconds). _(default: 5; min: 1; slider: 1, 300)_
+| Setting | What it changes |
+|---|---|
+| `auto-sync` | **Toggle** — Automatically request stats from server by sending a packet. |
+| `sync-delay` | **Number** — Delay between sync packets (seconds). |
 
 </details>
-
-
 <details>
-<summary><strong>Order and Formatting</strong></summary>
+<summary><strong>Order and Formatting settings</strong></summary>
 
-- **stat-order** *(Text list)* — Order stats appear in HUD. Default: playtime, distancetravelled, blocksbroken, mobskilled, playerkills, itemscrafted, itemsused, itemspickedup, deaths, timesincedeath, timesincesleep
-- **hourly-rates** *(Toggle)* — Show hourly rates for stats. Based on total play time. _(default: false)_
+| Setting | What it changes |
+|---|---|
+| `stat-order` | **Text list** — Order stats appear in HUD. Default: playtime, distancetravelled, blocksbroken, mobskilled, playerkills, itemscrafted, itemsused, itemspickedup, deaths, timesincedeath, timesincesleep |
+| `hourly-rates` | **Toggle** — Show hourly rates for stats. Based on total play time. |
 
 </details>
-
-
 <details>
-<summary><strong>Stats</strong></summary>
+<summary><strong>Stats settings</strong></summary>
 
-- **play-time** *(Toggle)* — Show total play time. _(default: true)_
-- **distance-travelled** *(Toggle)* — Show distance travelled. _(default: true)_
-- **blocks-broken** *(Toggle)* — Show blocks broken count. _(default: true)_
-- **blocks-broken-count-mode** *(Dropdown)* — The mode for counting Blocks. _(default: bModes.DoNotCount)_
-- **blocks** *(Block list)*
-- **mobs-killed** *(Toggle)* — Show total mobs killed. _(default: true)_
-- **mobs-killed-count-mode** *(Dropdown)* — The mode for counting Mobs. _(default: eModes.DoNotCount)_
-- **mobs** *(Entity list)*
-- **players-killed** *(Toggle)* _(default: true)_
-- **items-crafted** *(Toggle)* — Show items crafted count. _(default: true)_
-- **items-crafted-count-mode** *(Dropdown)* — The mode for counting crafted Items. _(default: cModes.DoNotCount)_
-- **items-crafted** *(Item list)*
-- **items-used** *(Toggle)* — Show items used count. _(default: true)_
-- **items-used-count-mode** *(Dropdown)* — The mode for counting used Items. _(default: uModes.DoNotCount)_
-- **items-used** *(Item list)*
-- **items-picked-up** *(Toggle)* — Show items picked up count. _(default: true)_
-- **items-picked-up-count-mode** *(Dropdown)* — The mode for counting Items. _(default: iModes.DoNotCount)_
-- **items-picked-up** *(Item list)*
-- **deaths** *(Toggle)* _(default: true)_
-- **time-since-death** *(Toggle)* — Show time since last death. _(default: true)_
-- **time-since-sleep** *(Toggle)* — Show time since last sleep. _(default: true)_
+| Setting | What it changes |
+|---|---|
+| `play-time` | **Toggle** — Show total play time. |
+| `distance-travelled` | **Toggle** — Show distance travelled. |
+| `blocks-broken` | **Toggle** — Show blocks broken count. |
+| `blocks` | **Block list** |
+| `mobs-killed` | **Toggle** — Show total mobs killed. |
+| `mobs` | **Entity type list** |
+| `players-killed` | **Toggle** |
+| `items-crafted` | **Toggle** — Show items crafted count. |
+| `items-crafted` | **Item list** |
+| `items-used` | **Toggle** — Show items used count. |
+| `items-used` | **Item list** |
+| `items-picked-up` | **Toggle** — Show items picked up count. |
+| `items-picked-up` | **Item list** |
+| `deaths` | **Toggle** |
+| `time-since-death` | **Toggle** — Show time since last death. |
+| `time-since-sleep` | **Toggle** — Show time since last sleep. |
 
 </details>
 
@@ -1273,65 +708,52 @@ Displays player statistics on screen.
 
 ---
 
-## Storage-Looter
+## StorageLooter
 
-Steals stuff from containers around you.
+Automatically steals stuff from storage containers, and can put junk items in there too. (Credits to etianl :D)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>Settings settings</strong></summary>
 
-- **Disable on Disconnect** *(Toggle)* — Disables module on disconnecting _(default: true)_
-- **Stop Looting on Full Inv** *(Toggle)* — Disables looting when inventory is full _(default: false)_
-- **Swap Lesser Stacks for Better Stacks** *(Toggle)* — Applies to the Food, Block, And Wood item lists as well as equipment selected in the Items with limits list. _(default: true)_
-- **Move Overlimit Items to Container** *(Toggle)* — If enabled, items over the set limits will be moved to the container if there are empty slots. _(default: true)_
-- **Move Junk Items to Container** *(Toggle)* — If enabled, items over the set limits will be moved to the container if there are empty slots. _(default: true)_
-- **Junk Items** *(Item list)* — Select the items to get rid of.
-- **Items not on a List are Junk** *(Toggle)* — If enabled, items not listed in the item lists (excluding the junk list) are treated as junk items. _(default: false)_
-- **Containers to loot from** *(Item list)* — Select the containers to loot.
-- **Max Clicks Per Tick** *(Number)* — Maximum number of clicks per tick when moving items. _(default: 100; slider: 1, 500)_
+| Setting | What it changes |
+|---|---|
+| `Disable on Disconnect` | **Toggle** — Disables module on disconnecting |
+| `Stop Looting on Full Inv` | **Toggle** — Disables looting when inventory is full |
+| `Swap Lesser Stacks for Better Stacks` | **Toggle** — Applies to the Food, Block, And Wood item lists as well as equipment selected in the Items with limits list. |
+| `Move Overlimit Items to Container` | **Toggle** — If enabled, items over the set limits will be moved to the container if there are empty slots. |
+| `Move Junk Items to Container` | **Toggle** — If enabled, items over the set limits will be moved to the container if there are empty slots. |
+| `Junk Items` | **Item list** — Select the items to get rid of. |
+| `Containers to loot from` | **Item list** — Select the containers to loot. |
+| `Max Clicks Per Tick` | **Number** — Maximum number of clicks per tick when moving items. |
 
 </details>
-
-
 <details>
-<summary><strong>Auto Open Options</strong></summary>
+<summary><strong>Auto Open Options settings</strong></summary>
 
-- **Auto Open Storage Containers** *(Toggle)* — Opens and loots storage containers within reach automatically. _(default: true)_
-- **delay between opens** *(Number)* — Delay in ticks between opening chests. _(default: 5; min: 0; slider: 0, 20)_
-- **held open delay** *(Number)* — Delay in ticks for how long the chest is held open. _(default: 10; min: 0; slider: 0, 20)_
-- **Reach Shape** *(Dropdown)* — the shape of your reach _(default: Modes.Sphere)_
-- **Sphere Range** *(Number)* — Your Range, in blocks. _(default: 5; min: 1; slider: 1, 5)_
-- **Box Range** *(Number)* — Your Range, in blocks. _(default: 4; min: 1; slider: 1, 4)_
-- **Swing Hand** *(Toggle)* — Do or Do Not swing hand when opening chests. _(default: false)_
-- **rotate** *(Toggle)* — Faces the containers being opened server side. _(default: false)_
+| Setting | What it changes |
+|---|---|
+| `Auto Open Storage Containers` | **Toggle** — Opens and loots storage containers within reach automatically. |
+| `delay between opens` | **Number** — Delay in ticks between opening chests. |
+| `held open delay` | **Number** — Delay in ticks for how long the chest is held open. |
+| `Sphere Range` | **Number** — Your Range, in blocks. |
+| `Box Range` | **Number** — Your Range, in blocks. |
+| `Swing Hand` | **Toggle** — Do or Do Not swing hand when opening chests. |
 
 </details>
-
-
 <details>
-<summary><strong>Steal On Tick Options</strong></summary>
+<summary><strong>Steal On Tick Options settings</strong></summary>
 
-- **Steal On Tick** *(Toggle)* — Steals the items on tick from already open containers. _(default: true)_
-- **AutoSteal Delay** *(Number)* — Delay in ticks between stealing items from open containers. _(default: 1; slider: 0, 20)_
+| Setting | What it changes |
+|---|---|
+| `AutoSteal Delay` | **Number** — Delay in ticks between stealing items from open containers. |
 
 </details>
-
-
 <details>
-<summary><strong>Items</strong></summary>
+<summary><strong>Items settings</strong></summary>
 
-- **Min Lootable Stack Size %** *(Number)* — Minimum percentage to a full stack that is eligible for looting (0-100) _(default: 0; slider: 0, 100)_
-- **Items with limits to loot** *(Item list)* — Select the items to loot.
-- **Hide Item Limits Setting** *(Toggle)* — Prevent menu too big. _(default: true)_
-- **Item Limits** *(Text list)* — List of Limits for Items. Order the limits in order of the Loot Items list and put a note with the limit for the item.
-- **Blocks to Loot** *(Item list)* — Select the blocks to loot.
-- **Block Limit** *(Number)* — Limit on amount of blocks to loot. _(default: 384; min: 0; slider: 0, 2304)_
-- **Wood Items to Loot** *(Item list)* — Select the wood items to loot.
-- **Wood Items Limit** *(Number)* — Limit on amount of wood items to loot. _(default: 64; min: 0; slider: 0, 2304)_
-- **Food Items to Loot** *(Item list)* — Select the food items to loot.
-- **Food Items Limit** *(Number)* — Limit on amount of food items to loot. _(default: 64; min: 0; slider: 0, 2304)_
-- **Miscellaneous items to Loot** *(Item list)* — Select the miscellaneous items to loot.
-- **Misc Items Limit** *(Number)* — Limit on amount of misc items to loot. _(default: 64; min: 0; slider: 0, 2304)_
+| Setting | What it changes |
+|---|---|
+| `Min Lootable Stack Size %` | **Number** — Minimum percentage to a full stack that is eligible for looting (0-100) |
 
 </details>
 
@@ -1341,31 +763,14 @@ Steals stuff from containers around you.
 
 ## SuperInstaMine
 
-Attempts to instantly mine blocks. Modified to be able to break many blocks at a time.
+Based on the Meteor Rejects Instamine. I added an option called "Break Modes (Range)" which allows you to break more than one block at a time. (Credits to Meteor Rejects for the original.)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **List Mode** *(Dropdown)* — Whether to break or not break the block list. _(default: listModes.blacklist)_
-- **Blocks to Skip** *(Block list)* — Skips instamining this block.
-- **Blocks to Break** *(Block list)* — Only instamine this block.
-- **Break Modes (Range)** *(Number)* — The range around the center block to break more blocks _(default: 0; min: -1; max: 7; slider: -1,7)_
-- **AutoOrientBreakDirection** *(Toggle)* — For Break Mode 3 and 4. Automatically chooses whether to break upright or horizontal. _(default: true)_
-- **Break Direction Mode** *(Dropdown)* — For Break Mode 3 and 4. Choose whether to break upright or horizontal. _(default: Modes.Vertical)_
-- **delay** *(Number)* — The delay between breaks. _(default: 0; min: 0)_
-- **Swing Hand** *(Toggle)* — Do or Do Not swing hand when instamining. _(default: true)_
-- **rotate** *(Toggle)* — Faces the blocks being mined server side. _(default: true)_
-
-</details>
-
-
-<details>
-<summary><strong>Render</strong></summary>
-
-- **render** *(Toggle)* — Renders a block overlay on the block being broken. _(default: true)_
-- **shape-mode** *(Dropdown)* — How the shapes are rendered. _(default: ShapeMode.Both)_
-- **side-color** *(Color)* — The color of the sides of the blocks being rendered.
-- **line-color** *(Color)* — The color of the lines of the blocks being rendered.
+| Setting | What it changes |
+|---|---|
+| `Blocks to Skip` | **Block list** — Skips instamining this block. |
 
 </details>
 
@@ -1373,29 +778,16 @@ Attempts to instantly mine blocks. Modified to be able to break many blocks at a
 
 ---
 
-## teleport
+## Teleport
 
-Teleports you to where you are aiming.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **reach** *(Number)* — Reach _(default: 48; slider: 8,96)_
-- **timer** *(Number)* — The multiplier value for speed of movement. _(default: 2; slider: 1,10)_
-- **tp-ontop-of-liquid** *(Toggle)* — TP you ontop of, or through the liquids. _(default: true)_
-
-</details>
-
+Long range clickTP. (Credits to etianl :D)
 
 <details>
-<summary><strong>Render</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **render** *(Toggle)* — Renders a block overlay where you will be teleported. _(default: true)_
-- **shape-mode** *(Dropdown)* — How the shapes are rendered. _(default: ShapeMode.Both)_
-- **side-color-solid-block** *(Color)* — The color of the sides of the blocks being rendered.
-- **line-color-solid-block** *(Color)* — The color of the lines of the blocks being rendered.
-- **side-color-non-solid** *(Color)* — The color of the sides of the blocks being rendered.
-- **line-color-non-solid** *(Color)* — The color of the lines of the blocks being rendered.
+| Setting | What it changes |
+|---|---|
+| `reach` | **Number** — Reach |
 
 </details>
 
@@ -1405,41 +797,14 @@ Teleports you to where you are aiming.
 
 ## TPAura
 
-Teleport to entities to attack them.
+Uses the logic from the InfiniteReach module to automatically attack or mace smash the nearest entity to you. (Credits to etianl, and to [agreed](https://github.com/aisiaiiad) for InfiniteReach :D)
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **swing arm** *(Toggle)* _(default: true)_
-- **attack-delay** *(Number)* — Ticks between entity attacks. _(default: 0; min: 0)_
-- **entities** *(Entity list)* — Entities to attack. _(default: EntityType.PLAYER)_
-- **Attack Friends** *(Toggle)* _(default: false)_
-- **Compatibility Mode** *(Dropdown)* — Vanilla = 22 blocks reach, Paper = possible 99 blocks reach, able to send more packets _(default: Mode.Vanilla)_
-- **BoatNoclip skip collision check** *(Toggle)* — If BoatNoclip is on and you are in a boat skip collision checks for blocks. _(default: true)_
-
-</details>
-
-
-<details>
-<summary><strong>Teleport Options</strong></summary>
-
-- **Clip up** *(Toggle)* — Clips upward to do a Mace Smash and get around obstacles. There isn't enough packets for this in vanilla mode. _(default: true)_
-- **# spam packets to send (VANILLA)** *(Number)* — How many packets to send before actual movements. _(default: 4; min: 1; slider: 1,5)_
-- **Max Distance (VANILLA)** *(Number)* — Maximum range. _(default: 22.0; min: 1.0; slider: 1.0,22.0)_
-- **# spam packets to send (PAPER)** *(Number)* — How many packets to send before actual movements. _(default: 8; min: 1; slider: 1,20)_
-- **Max Distance (PAPER)** *(Number)* — Maximum range. _(default: 49.0; min: 1.0; slider: 1.0,99.0)_
-- **Horizontal Offset** *(Number)* — How much to offset the player after teleports. _(default: 0.05; min: 0.001)_
-- **Y Offset** *(Number)* — How much to offset the player after teleports. _(default: 0.01; min: 0.001)_
-
-</details>
-
-
-<details>
-<summary><strong>Totem Bypass (PAPER ONLY)</strong></summary>
-
-- **Bypass totems (Mace)** *(Toggle)* — Teleport pathway is simplified for this to work. Settings example: 49 distance, 8 spam packet, 2 attack, 20 height increase. _(default: false)_
-- **# of Attacks** *(Number)* — This many attacks. 3 attacks may not work due to packet limits _(default: 2; min: 0; slider: 1, 3)_
-- **Height Increase** *(Number)* — Blocks distance to increase from the last attack _(default: 9; min: 1; max: 100; slider: 1, 100)_
+| Setting | What it changes |
+|---|---|
+| `entities` | **Entity type list** — Entities to attack. |
 
 </details>
 
@@ -1449,24 +814,7 @@ Teleport to entities to attack them.
 
 ## TPFly
 
-Teleports you to flyyyyyyyyy!
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **mode** *(Dropdown)* — the mode _(default: Modes.Normal)_
-- **range** *(Number)* — The maximum distance you can teleport. _(default: 5; min: 1)_
-- **UpRange** *(Number)* — UpwardRange _(default: 4; min: 1)_
-- **DownRange** *(Number)* — DownwardRange _(default: 4; min: 1)_
-- **Acceleration** *(Toggle)* — Acceleration on/off _(default: true)_
-- **Acceleration** *(Number)* — The Acceleration. _(default: 1; min: 1)_
-- **UpAcceleration** *(Number)* — The upward Acceleration. _(default: 1; min: 1)_
-- **DownAcceleration** *(Number)* — The downward Acceleration. _(default: 1; min: 1)_
-- **AntiKick** *(Toggle)* — AntiKick on/off _(default: true)_
-- **delay** *(Number)* — The amount of delay, in ticks, between toggles. _(default: 20; slider: 0, 60)_
-- **off-time** *(Number)* — The amount of delay, in ticks, that TPFly is toggled off. _(default: 3; slider: 0, 200)_
-
-</details>
+A purely setPosition based flight. Does not use any added velocity. (Credits to etianl :D)
 
 [Back to top](#trouserstreak)
 
@@ -1474,18 +822,7 @@ Teleports you to flyyyyyyyyy!
 
 ## TrailMaker
 
-Automatically places blocks behind you.
-
-<details>
-<summary><strong>General</strong></summary>
-
-- **Trail Blocks** *(Block list)* — Selected blocks for building trails. If you are holding any of these, they will be placed. _(default: Blocks.TNT)_
-- **Height** *(Number)* — How tall the block placement should go. _(default: 1; min: 1)_
-- **Width** *(Number)* — How wide the block placement should be. _(default: 1; min: 1; slider: 1,4)_
-- **Placement Delay (Seconds)** *(Number)* — How long between placements. _(default: 0; min: 0)_
-- **How Long to Attempt Placement (Ticks)** *(Number)* — How many ticks to attempt block placing at the location _(default: 5; min: 1)_
-
-</details>
+Leaves blocks behind you in a trail. (Credits to etianl :D)
 
 [Back to top](#trouserstreak)
 
@@ -1493,28 +830,16 @@ Automatically places blocks behind you.
 
 ## TrouserBuild
 
-Can build either horizontally and vertically according to a 5x5 grid centered on the block you are aiming at.
+Build according to a 5x5 grid centered on the block you are aiming at. Right click to build. (Credits to etianl, and to Banana for the checkboxes and idea. :D)
+
+---
 
 <details>
-<summary><strong>General</strong></summary>
+<summary><strong>View settings</strong></summary>
 
-- **Blocks to not use** *(Block list)* — Do not use these blocks for building.
-- **AutoOrientation** *(Toggle)* — Automatically chooses whether to build upright or horizontal. _(default: true)_
-- **mode** *(Dropdown)* — the mode _(default: Modes.Vertical)_
-- **Range** *(Number)* — Your Range, in blocks. Do not increase past max. Turn it down if not using the Reach module. _(default: 3; slider: 1,5)_
-- **AttemptPlacementLoops** *(Number)* — Loops placement at the unoccupied block positions this many times to ensure all blocks are placed serverside. _(default: 3; slider: 1, 10)_
-- **TickDelayPerRow** *(Number)* — Delays placement by this many ticks per row from top to bottom. _(default: 1; slider: 0, 10)_
-
-</details>
-
-
-<details>
-<summary><strong>Render</strong></summary>
-
-- **render** *(Toggle)* — Renders a block overlay where the center of the build will be. _(default: true)_
-- **shape-mode** *(Dropdown)* — How the shapes are rendered. _(default: ShapeMode.Both)_
-- **side-color** *(Color)* — The color of the sides of the blocks being rendered.
-- **line-color** *(Color)* — The color of the lines of the blocks being rendered.
+| Setting | What it changes |
+|---|---|
+| `Blocks to not use` | **Block list** — Do not use these blocks for building. |
 
 </details>
 
