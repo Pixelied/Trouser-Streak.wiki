@@ -1,14 +1,24 @@
 # TrouserHunting
 
+> [[Home]] · [[TrouserStreak]] · [[TrouserHunting]] · [[TrouserOP-Creative|TrouserOP/Creative]] · [[Commands]]
+
 This page matches the **TrouserHunting** category in the Meteor Client modules menu.
 
-## Navigation
-- [[Home|Home]]
-- [[TrouserStreak|TrouserStreak]]
-- [[Commands|Commands]]
-- [[TrouserOP-Creative|TrouserOP/Creative]]
+## Index
 
----
+- [ActivatedSpawnerDetector](#activatedspawnerdetector)
+- [AdvancedItemESP](#advanceditemesp)
+- [BaseFinder](#basefinder)
+- [CaveDisturbanceDetector](#cavedisturbancedetector)
+- [CollectibleESP](#collectibleesp)
+- [Hole/Tunnel/StairsESP](#holetunnelstairsesp)
+- [MobGearESP](#mobgearesp)
+- [NewerNewChunks](#newernewchunks)
+- [NoSpawnerDetector](#nospawnerdetector)
+- [OnlinePlayerActivityDetector](#onlineplayeractivitydetector)
+- [PortalPatternFinder](#portalpatternfinder)
+- [PotESP](#potesp)
+- [WaypointCoordExploit](#waypointcoordexploit)
 
 ## ActivatedSpawnerDetector
 
@@ -74,17 +84,17 @@ NewChunks module with new newchunk estimation exploits, and the ability to save 
 
 **There is also detection options for chunks generated in old versions!**
 
-**Default Color Descriptions:**
-**Red:** New chunk, never loaded before.
-**Green:** Old chunk, only loaded in 1.18 or after.
-**Yellow-Green:** Old Generation chunk, only loaded in 1.17 or before for OVERWORLD, 1.13 or before in END, or 1.15 or before in NETHER. Has been visited since the update.
+**Default Color Descriptions:**\
+**Red:** New chunk, never loaded before.\
+**Green:** Old chunk, only loaded in 1.18 or after.\
+**Yellow-Green:** Old Generation chunk, only loaded in 1.17 or before for OVERWORLD, 1.13 or before in END, or 1.15 or before in NETHER. Has been visited since the update.\
 **Orange-Yellow:** Old chunk (1.17 or before) being currently updated to 1.18 or after. You are the first to visit since the update.
 
-**More Detection Methods:**
+**More Detection Methods:**\
 *for use if **PaletteExploit** does not work*
 - The **LiquidExploit** option estimates possible newchunks based on liquid being just starting to flow for the first time.
 - The **BlockUpdateExploit** option helps to estimate possible newchunks based on block update packets. SOME OF THESE CHUNKS MAY BE OLD.
-- The **BlockUpdateExploit** option can produce false positives if you are hanging around in the same location for a while. It's best to keep moving for it to work best.
+- The **BlockUpdateExploit** option can produce false positives if you are hanging around in the same location for a while. It's best to keep moving for it to work best.\
 
 **Chunk Detection Modes:**
 - The **"BlockExploitMode"** will render BlockExploit chunks as their own color instead of a newchunk (Normal mode rendering).
@@ -120,7 +130,5 @@ Detects Decorated Pots with un-natural contents. (Credits to etianl :D)
 ## WaypointCoordExploit
 
 Triangulate player locations with the new waypoint system introduced in Minecraft 1.21.6. Walk perpendicular to the waypoint a bit to get the coordinate. There is also a hud element that you can use to display the coordinates. (Credits to etianl :D)
-
----
 
 ---
