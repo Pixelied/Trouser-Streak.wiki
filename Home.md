@@ -1,4 +1,4 @@
-> [[Home]] · [[TrouserStreak Modules|TrouserStreak]] · [[TrouserHunting Modules|TrouserHunting]] · [[TrouserOP-Creative Modules|TrouserOP/Creative]] · [[Commands]]
+> [[Home]] · [[TrouserStreak Modules]] · [[TrouserHunting Modules]] · [[TrouserOP-Creative Modules]] · [[Commands]]
 
 Use this wiki to quickly find modules by in-game category, keep the original README descriptions and credits close at hand, and check each module’s configurable settings without digging through source files.
 
@@ -6,9 +6,9 @@ Use this wiki to quickly find modules by in-game category, keep the original REA
 
 ### Module categories
 
-- [[TrouserStreak Modules|TrouserStreak]] — module category
-- [[TrouserHunting Modules|TrouserHunting]] — module category
-- [[TrouserOP-Creative Modules|TrouserOP/Creative]] — module category
+- [[TrouserStreak Modules]] — module category
+- [[TrouserHunting Modules]] — module category
+- [[TrouserOP-Creative Modules]] — module category
 
 ### Other pages
 
@@ -36,4 +36,3 @@ Use this wiki to quickly find modules by in-game category, keep the original REA
 - The main module pages match the in-game categories.
 - `TrouserOP/Creative` is written as `TrouserOP-Creative` for the wiki page title.
 - Settings are only listed when they were found in source.
-
