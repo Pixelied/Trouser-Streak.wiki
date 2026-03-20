@@ -1,4 +1,6 @@
-> [[Home]] · [[TrouserStreak Modules|TrouserStreak]] · [[TrouserHunting Modules|TrouserHunting]] · [[TrouserOP-Creative Modules|TrouserOP/Creative]] · [[Commands]]
+# Commands
+
+> [[Home]] · [[TrouserStreak Modules]] · [[TrouserHunting Modules]] · [[TrouserOP-Creative Modules]] · [[Commands]]
 
 This page covers the commands listed in the README and registered in source.
 
