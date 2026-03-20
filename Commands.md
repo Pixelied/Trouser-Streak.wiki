@@ -1,19 +1,22 @@
 # Commands
 
-This page collects the commands listed in the README.
+> [[Home]] · [[TrouserStreak]] · [[TrouserHunting]] · [[TrouserOP-Creative|TrouserOP/Creative]] · [[Commands]]
 
-## Requirements
+This page lists the commands documented in the README.
 
-- Meteor Client https://meteorclient.com/
-- Please try [ViaFabricPlus](https://github.com/FlorianMichael/ViaFabricPlus) to connect to old servers from a new version client.
+## Index
 
-## Navigation
-- [[Home|Home]]
-- [[TrouserStreak|TrouserStreak]]
-- [[TrouserHunting|TrouserHunting]]
-- [[TrouserOP-Creative|TrouserOP/Creative]]
-
----
+- [.autovclip](#autovclip)
+- [.autovaultclip](#autovaultclip)
+- [.autovault-hclip](#autovault-hclip)
+- [.castertimer](#castertimer)
+- [.cleanram](#cleanram)
+- [.crash](#crash)
+- [.lavacalc](#lavacalc)
+- [.text](#text)
+- [.vault-hclip](#vault-hclip)
+- [.viewnbt](#viewnbt)
+- [.world](#world)
 
 ## .autovclip
 
@@ -78,3 +81,7 @@ Selects a position horizontally to clip into. Made by [agreed](https://github.co
 Returns the nbt data for the item in your hand. There is also a Save option that saves the data to a text file. (Credits to etianl :D)
 
 ---
+
+## .world
+
+Tells you some info about the server like world border coordinates, sometimes the players that have played there (does not work on all servers), and other things. (Credits to etianl :D)
