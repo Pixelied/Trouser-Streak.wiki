@@ -1,16 +1,32 @@
-# TrouserOP/Creative
+# TrouserOP-Creative
+
+> [[Home]] · [[TrouserStreak]] · [[TrouserHunting]] · [[TrouserOP-Creative|TrouserOP/Creative]] · [[Commands]]
 
 This page matches the **TrouserOP/Creative** category in the Meteor Client modules menu.
 
-*Everything here requires creative mode or operator status!*
+> Everything here requires creative mode or operator status!
 
-## Navigation
-- [[Home|Home]]
-- [[TrouserStreak|TrouserStreak]]
-- [[TrouserHunting|TrouserHunting]]
-- [[Commands|Commands]]
+## Index
 
----
+- [Airstrike+](#airstrike)
+- [ArmorStandImages](#armorstandimages)
+- [AutoCommand](#autocommand)
+- [AutoDisplays](#autodisplays)
+- [AutoNames](#autonames)
+- [AutoScoreboard](#autoscoreboard)
+- [AutoTexts](#autotexts)
+- [AutoTitles](#autotitles)
+- [Boom+](#boom)
+- [ExplosionAura](#explosionaura)
+- [ForceOPBook](#forceopbook)
+- [ForceOPSign](#forceopsign)
+- [ForceTP](#forcetp)
+- [HandOfGod](#handofgod)
+- [MultiverseAnnihilator](#multiverseannihilator)
+- [NbtEditor](#nbteditor)
+- [OPplayerTPmodule](#opplayertpmodule)
+- [OPServerKillModule](#opserverkillmodule)
+- [Voider+](#voider)
 
 ## Airstrike+
 
@@ -40,9 +56,13 @@ Spams block displays around all player's heads to blind them or text displays ar
 
 ---
 
-## AutoNames** 
+## AutoNames
+
 Change player name colors, prefix, suffix in tab and chat. Credits to [DedicateDev](https://github.com/DedicateDev) **OPERATOR**
-### **AutoScoreboard
+
+---
+
+## AutoScoreboard
 
 Creates a custom scoreboard. Useful for advertising. Credits to [aaaasdfghjkllll](https://github.com/aaaasdfghjkllll) **OPERATOR**
 
@@ -80,7 +100,7 @@ Create malicious books that can execute commands when clicked. Requires creative
 
 ## ForceOPSign
 
-Create malicious signs that can execute commands when clicked. Requires creative mode for you to make them, and requires you to give it to an operator and have them place and click it while they are also in creative mode. The signs placed appear blank and commands executed may not appear in the server chat response for commands.
+Create malicious signs that can execute commands when clicked. Requires creative mode for you to make them, and requires you to give it to an operator and have them place and click it while they are also in creative mode. The signs placed appear blank and commands executed may not appear in the server chat response for commands.\
 (Credits to CrushedPixel for their first implementation of a ForceOP sign module https://www.youtube.com/watch?v=KofDNaPZWfg, and to etianl for writing this implementation.) **CREATIVEMODE**
 
 ---
@@ -126,7 +146,5 @@ Runs a set of operator commands to disable a server and cover up the tracks of t
 ## Voider+
 
 Runs /fill commands from the top down. (Credits to Allah-Hack for the original, modified by etianl) **OPERATOR**
-
----
 
 ---
