@@ -1,10 +1,12 @@
-# TrouserStreak
+# TrouserStreak Modules
 
-> [[Home]] · [[TrouserStreak]] · [[TrouserHunting]] · [[TrouserOP-Creative|TrouserOP/Creative]] · [[Commands]]
+> [[Home]] · [[TrouserStreak Modules|TrouserStreak]] · [[TrouserHunting Modules|TrouserHunting]] · [[TrouserOP-Creative Modules|TrouserOP/Creative]] · [[Commands]]
 
-This page covers the **TrouserStreak** category from the Meteor Client modules menu.
+This page covers the **TrouserStreak** module category from the Meteor Client modules menu.
 
 ## Index
+
+### A–F
 
 - [Aim Bot](#aim-bot)
 - [AnHero](#anhero)
@@ -25,6 +27,9 @@ This page covers the **TrouserStreak** category from the Meteor Client modules m
 - [Crossbow Machine Gun](#crossbow-machine-gun)
 - [FreeBoatRide](#freeboatride)
 - [FlightAntikick](#flightantikick)
+
+### G–M
+
 - [InfiniteElytra](#infiniteelytra)
 - [Infinite Reach](#infinite-reach)
 - [InfiniteTools](#infinitetools)
@@ -37,6 +42,9 @@ This page covers the **TrouserStreak** category from the Meteor Client modules m
 - [LecternCrash](#lecterncrash)
 - [MaceKill](#macekill)
 - [MultiUse](#multiuse)
+
+### N–S
+
 - [Packet Delay](#packet-delay)
 - [PlayerJoinedAlarm](#playerjoinedalarm)
 - [PortalGodMode](#portalgodmode)
@@ -49,6 +57,9 @@ This page covers the **TrouserStreak** category from the Meteor Client modules m
 - [StatsHud](#statshud)
 - [StorageLooter](#storagelooter)
 - [SuperInstaMine](#superinstamine)
+
+### T–Z
+
 - [Teleport](#teleport)
 - [TPAura](#tpaura)
 - [TPFly](#tpfly)
@@ -61,7 +72,7 @@ This page covers the **TrouserStreak** category from the Meteor Client modules m
 
 Locks your view onto the LivingEntity that you were aiming at when the module is activated. (requested by DXRK-0078 in [Issue: 169](https://github.com/etianl/Trouser-Streak/issues/169))
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -78,7 +89,7 @@ Become An Hero! (Credits to etianl :D)
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -99,7 +110,7 @@ Swaps the current main hand item with another item on the hotbar for a single ti
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -116,7 +127,7 @@ Drops the stack in your selected slot, or choose a slot to dump. (Credits to eti
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -143,7 +154,7 @@ By default the timings are based on the last set of stairs made with AutoMountai
 - If using AutoPosition and only slightly standing on a block (as far off the edge as you can get holdingshift) it will break.
 
 <details>
-<summary><strong>Timer Settings settings</strong></summary>
+<summary><strong>Timer Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -151,7 +162,7 @@ By default the timings are based on the last set of stairs made with AutoMountai
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -170,7 +181,7 @@ Includes a "MountainMakerBot" option! https://www.youtube.com/watch?v=EbZs6FZrNj
 - Start building, then hold SneakKey and also hold Left or RightKey as well to build stairs diagonally. Release left or right key first to continue building in the direction you were prior.
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -179,7 +190,7 @@ Includes a "MountainMakerBot" option! https://www.youtube.com/watch?v=EbZs6FZrNj
 
 </details>
 <details>
-<summary><strong>Timings settings</strong></summary>
+<summary><strong>Timings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -189,7 +200,7 @@ Includes a "MountainMakerBot" option! https://www.youtube.com/watch?v=EbZs6FZrNj
 
 </details>
 <details>
-<summary><strong>Build Options settings</strong></summary>
+<summary><strong>Build Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -199,7 +210,7 @@ Includes a "MountainMakerBot" option! https://www.youtube.com/watch?v=EbZs6FZrNj
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -216,7 +227,7 @@ Builds stairs upward in the direction you are facing by running forward and jump
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -224,7 +235,7 @@ Builds stairs upward in the direction you are facing by running forward and jump
 
 Automatically ignites tnt you placed. It will either be ignited immediately or after some ticks. (Credits to etianl :D)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -233,7 +244,7 @@ Automatically ignites tnt you placed. It will either be ignited immediately or a
 This allows you to build withers with just one click! (Skidded the module from here [Source](https://github.com/Germanminer/MeteorServerUtils/blob/master/src/main/java/com/example/addon/modules/AutoWither.java). Made by [Germanminer](https://github.com/Germanminer)!
 Thank them for their efforts!)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -241,7 +252,7 @@ Thank them for their efforts!)
 
 Automatically writes signs with the text you specify. Includes a "Sign Aura" option which rewrites all the surrounding signs. (Credits to Meteor-Tweaks for BetterAutoSign, and to [stever9487](https://github.com/stever9487) for the Sign Aura based off of Meteor Rejects' Chest Aura.)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -249,7 +260,7 @@ Automatically writes signs with the text you specify. Includes a "Sign Aura" opt
 
 Give you more options for scaffolding such as bigger range. (Credits to Meteor-Tweaks)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -266,7 +277,7 @@ Adds a custom Baritone #mine command to your message history containing all the 
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -274,7 +285,7 @@ Adds a custom Baritone #mine command to your message history containing all the 
 
 Kills passengers in a boat using funny packets. Is patched in Minecraft 1.21.2. (Credits to [filepile](https://github.com/not-filepile) for writing this and [Nxyi](https://github.com/Nxyi) for making it only kill the passenger!)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -282,7 +293,7 @@ Kills passengers in a boat using funny packets. Is patched in Minecraft 1.21.2. 
 
 Allows you to disable clipping of blocks when you are in a boat. Currently only tested to be working in Paper servers of Minecraft version 1.21.11. It likely works in more servers too! (Credits to [agreed](https://github.com/aisiaiiad): [PR179](https://github.com/etianl/Trouser-Streak/pull/179)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -291,7 +302,7 @@ Allows you to disable clipping of blocks when you are in a boat. Currently only 
 Overflows data in a book's title to cause dupes and chunk bans. (Credits to [Thorioum](https://github.com/Thorioum)!)
 
 <details>
-<summary><strong>Book And Quill Dupe works on server versions 1.20.6+ settings</strong></summary>
+<summary><strong>Book And Quill Dupe works on server versions 1.20.6+</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -299,7 +310,7 @@ Overflows data in a book's title to cause dupes and chunk bans. (Credits to [Tho
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -307,7 +318,7 @@ Overflows data in a book's title to cause dupes and chunk bans. (Credits to [Tho
 
 Allows you to join servers with an exposed bungeecord backend. (Thank you [DAMcraft](https://github.com/DAMcraft/MeteorServerSeeker))
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -315,7 +326,7 @@ Allows you to join servers with an exposed bungeecord backend. (Thank you [DAMcr
 
 Turns your crossbow into a machine gun. Hold right click to activate! (Credits to [agreed](https://github.com/aisiaiiad) for making this!)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -324,7 +335,7 @@ Turns your crossbow into a machine gun. Hold right click to activate! (Credits t
 Gives fun boat rides to your passengers. It only works well on Paper servers with no anticheat.\
 **Try giving your friend a boat ride, it will be fun I promise.**
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -332,7 +343,7 @@ Gives fun boat rides to your passengers. It only works well on Paper servers wit
 
 Moves you down on a tick-based timer. Added in due to the lack of a "Normal" mode antikick for velocity Flight in MeteorClient. Bind it to the same key as Flight. (Credits to etianl :D)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -340,7 +351,7 @@ Moves you down on a tick-based timer. Added in due to the lack of a "Normal" mod
 
 Automatically toggles Elytra on/off to conserve durability and auto-uses rockets maintaining flight. (Written by etianl with inspiration from this video https://www.youtube.com/watch?v=WYIMsWBxIhI)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -358,7 +369,7 @@ Allows you to do things at a further distance than would normally be allowed. It
 **Fall damage while flying can be avoided if attacking with a Mace because it will always Mace Smash when you are flying above the target.**\
 ***This allows you to do Mace Smashes from a long range on vanilla servers!***
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -378,7 +389,7 @@ Swaps to a junk version of the same tool you are using to conserve durability. (
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -386,7 +397,7 @@ Swaps to a junk version of the same tool you are using to conserve durability. (
 
 Enables a Dupe button which duplicates things in your crafting slots. **Only works on Minecraft servers on version 1.17.** (Credit to ItsVen and Da0neDatGotAway for creation of the dupe, and to B2H990 for making the fabric mod.)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -403,7 +414,7 @@ Sends packets to instantly mine the blocks around you until they are gone. There
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -411,7 +422,7 @@ Sends packets to instantly mine the blocks around you until they are gone. There
 
 Places a box around you for safety using the hardest blocks available in your hotbar. (Credits to etianl :D)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -420,7 +431,7 @@ Places a box around you for safety using the hardest blocks available in your ho
 Sucks up items from a very far distance using hunger points. Only works well for items on the same Y level. (Code based off of the InstaKill by Saturn5Vfive!)\
 **Use this to get your netherite that is floating in lava! You will not burn if lava position is your Y-1.**
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -431,7 +442,7 @@ This can be used to knock your target towards yourself, or to the side which wou
 
 Made by etianl based on the method described by Marlow here: https://www.youtube.com/watch?v=7t0PyqYsac8
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -439,7 +450,7 @@ Made by etianl based on the method described by Marlow here: https://www.youtube
 
 Automatically lava buckets an entity's position on a tick delay, or sets the entity on fire. Also has the option of placing on every block face. (Credits to etianl :D)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -447,7 +458,7 @@ Automatically lava buckets an entity's position on a tick delay, or sets the ent
 
 Crash 1.18.X vanilla servers and possibly below using lecterns. (Credits to Coderx-Gamer)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -456,7 +467,7 @@ Crash 1.18.X vanilla servers and possibly below using lecterns. (Credits to Code
 Makes Maces do high damage by spoofing a teleport up then back down. Can also bypass totems! (Credits to etianl :D)
 
 <details>
-<summary><strong>Values higher than 22fall/4spam only work on Paper/Spigot settings</strong></summary>
+<summary><strong>Values higher than 22fall/4spam only work on Paper/Spigot</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -466,7 +477,7 @@ Makes Maces do high damage by spoofing a teleport up then back down. Can also by
 
 </details>
 <details>
-<summary><strong>Totem Bypass (PAPER ONLY) settings</strong></summary>
+<summary><strong>Totem Bypass (PAPER ONLY)</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -474,7 +485,7 @@ Makes Maces do high damage by spoofing a teleport up then back down. Can also by
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -482,7 +493,7 @@ Makes Maces do high damage by spoofing a teleport up then back down. Can also by
 
 Does the item use action more than once per item use. (Credits to [maytrixc](https://github.com/maytrixc))
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -490,7 +501,7 @@ Does the item use action more than once per item use. (Credits to [maytrixc](htt
 
 Delays sent and received packets by a certain amount of ticks. Part of this code was skidded from Meteor Client's Packet Canceller module. (requested by DXRK-0078 in [Issue: 169](https://github.com/etianl/Trouser-Streak/issues/169))
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -499,7 +510,7 @@ Delays sent and received packets by a certain amount of ticks. Part of this code
 Makes noise when a player joins the server or if they enter render distance. (Credits to etianl :D)
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -507,7 +518,7 @@ Makes noise when a player joins the server or if they enter render distance. (Cr
 
 </details>
 <details>
-<summary><strong>Player Entering Render Distance settings</strong></summary>
+<summary><strong>Player Entering Render Distance</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -515,7 +526,7 @@ Makes noise when a player joins the server or if they enter render distance. (Cr
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -523,7 +534,7 @@ Makes noise when a player joins the server or if they enter render distance. (Cr
 
 Makes you invincible after you walk through a portal. You will not be able to move while invincible until you disable the module.
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -538,7 +549,7 @@ Thank you to [agreed](https://github.com/aisiaiiad) for demonstrating the increa
 
 Thank you to Saturn5Vfive the code for legacy mode. (The original BowInstaKill method)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -548,7 +559,7 @@ Teleports you above the target's position to launch a projectile at high speed t
 
 Thank you to [agreed](https://github.com/aisiaiiad) for making this! I only added a couple small things.
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -556,7 +567,7 @@ Thank you to [agreed](https://github.com/aisiaiiad) for making this! I only adde
 
 It's just the regular Nuker module from Meteor client, customized to only break things that generate redstone signals. Also with included AutoTool. Keeps you safer when placing lots of TNT. (Credits to Meteor Client for the borrowed code.)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -593,7 +604,7 @@ To allow normal player movement many controls had to be routed around this GUI.
 - Chat (default T)
 - Some of the F keys, I noticed F5 doesn't work.
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -601,7 +612,7 @@ To allow normal player movement many controls had to be routed around this GUI.
 
 Duplicate the contents of a shulker when pressing "Dupe" in the shulker menu. Only works on Vanilla, Forge, and Fabric servers 1.19 and below. (Credits to Allah-Hack, I just made the buttons, and make it dupe slot1 as well.)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -610,7 +621,7 @@ Duplicate the contents of a shulker when pressing "Dupe" in the shulker menu. On
 Increases spear damage! Lunge mode uses increased velocity and Blink mode delays packets allowing normal movement. Thank you to [Kimtaeho](https://github.com/needitem) for Blink mode! Credits to etianl for the Lunge mode. :D
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -619,7 +630,7 @@ Increases spear damage! Lunge mode uses increased velocity and Blink mode delays
 
 </details>
 <details>
-<summary><strong>Blink Lunge Options settings</strong></summary>
+<summary><strong>Blink Lunge Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -627,7 +638,7 @@ Increases spear damage! Lunge mode uses increased velocity and Blink mode delays
 
 </details>
 <details>
-<summary><strong>Blink Options settings</strong></summary>
+<summary><strong>Blink Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -636,7 +647,7 @@ Increases spear damage! Lunge mode uses increased velocity and Blink mode delays
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -647,7 +658,7 @@ Adds a text display on screen detailing some things drawn from the Statistics pa
 The stats are pulled from the server you are playing on for the character you are playing, which ensures accuracy. (Credits to etianl :D)
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -663,7 +674,7 @@ The stats are pulled from the server you are playing on for the character you ar
 
 </details>
 <details>
-<summary><strong>Sync settings</strong></summary>
+<summary><strong>Sync</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -672,7 +683,7 @@ The stats are pulled from the server you are playing on for the character you ar
 
 </details>
 <details>
-<summary><strong>Order and Formatting settings</strong></summary>
+<summary><strong>Order and Formatting</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -681,7 +692,7 @@ The stats are pulled from the server you are playing on for the character you ar
 
 </details>
 <details>
-<summary><strong>Stats settings</strong></summary>
+<summary><strong>Stats</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -704,7 +715,7 @@ The stats are pulled from the server you are playing on for the character you ar
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -713,7 +724,7 @@ The stats are pulled from the server you are playing on for the character you ar
 Automatically steals stuff from storage containers, and can put junk items in there too. (Credits to etianl :D)
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -728,7 +739,7 @@ Automatically steals stuff from storage containers, and can put junk items in th
 
 </details>
 <details>
-<summary><strong>Auto Open Options settings</strong></summary>
+<summary><strong>Auto Open Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -741,7 +752,7 @@ Automatically steals stuff from storage containers, and can put junk items in th
 
 </details>
 <details>
-<summary><strong>Steal On Tick Options settings</strong></summary>
+<summary><strong>Steal On Tick Options</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -749,7 +760,7 @@ Automatically steals stuff from storage containers, and can put junk items in th
 
 </details>
 <details>
-<summary><strong>Items settings</strong></summary>
+<summary><strong>Items</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -757,7 +768,7 @@ Automatically steals stuff from storage containers, and can put junk items in th
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -774,7 +785,7 @@ Based on the Meteor Rejects Instamine. I added an option called "Break Modes (Ra
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -791,7 +802,7 @@ Long range clickTP. (Credits to etianl :D)
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -808,7 +819,7 @@ Uses the logic from the InfiniteReach module to automatically attack or mace sma
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -816,7 +827,7 @@ Uses the logic from the InfiniteReach module to automatically attack or mace sma
 
 A purely setPosition based flight. Does not use any added velocity. (Credits to etianl :D)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -824,7 +835,7 @@ A purely setPosition based flight. Does not use any added velocity. (Credits to 
 
 Leaves blocks behind you in a trail. (Credits to etianl :D)
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
 
@@ -843,6 +854,6 @@ Build according to a 5x5 grid centered on the block you are aiming at. Right cli
 
 </details>
 
-[Back to top](#trouserstreak)
+[Back to top](#trouserstreak-modules)
 
 ---
