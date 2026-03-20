@@ -25,6 +25,12 @@ This wiki follows the same category layout used in the Meteor Client modules men
 - Setting names and descriptions are only included when they are present in source.
 - This wiki does not guess missing descriptions or settings.
 
+## Category overview
+
+- **TrouserStreak** — 48 modules
+- **TrouserHunting** — 13 modules
+- **TrouserOP/Creative** — 19 modules
+
 ## Requirements
 
 - Meteor Client https://meteorclient.com/
