@@ -1,514 +1,300 @@
-# TrouserOP-Creative Modules
+# TrouserHunting Modules
 
 > [[Home]] · [[TrouserStreak Modules|TrouserStreak]] · [[TrouserHunting Modules|TrouserHunting]] · [[TrouserOP-Creative Modules|TrouserOP/Creative]] · [[Commands]]
 
-This page covers the **TrouserOP/Creative** module category from the Meteor Client modules menu.
+This page covers the **TrouserHunting** module category from the Meteor Client modules menu.
 
 ## Index
 
 ### A–F
 
-- [Airstrike+](#airstrike)
-- [ArmorStandImages](#armorstandimages)
-- [AutoCommand](#autocommand)
-- [AutoDisplays](#autodisplays)
-- [AutoNames](#autonames)
-- [AutoScoreboard](#autoscoreboard)
-- [AutoTexts](#autotexts)
-- [AutoTitles](#autotitles)
-- [Boom+](#boom)
-- [ExplosionAura](#explosionaura)
-- [ForceOPBook](#forceopbook)
-- [ForceOPSign](#forceopsign)
-- [ForceTP](#forcetp)
+- [ActivatedSpawnerDetector](#activatedspawnerdetector)
+- [AdvancedItemESP](#advanceditemesp)
+- [BaseFinder](#basefinder)
+- [CaveDisturbanceDetector](#cavedisturbancedetector)
+- [CollectibleESP](#collectibleesp)
 
 ### G–M
 
-- [HandOfGod](#handofgod)
-- [MultiverseAnnihilator](#multiverseannihilator)
+- [Hole/Tunnel/StairsESP](#holetunnelstairsesp)
+- [MobGearESP](#mobgearesp)
 
 ### N–S
 
-- [NbtEditor](#nbteditor)
-- [OPplayerTPmodule](#opplayertpmodule)
-- [OPServerKillModule](#opserverkillmodule)
+- [NewerNewChunks](#newernewchunks)
+- [NoSpawnerDetector](#nospawnerdetector)
+- [OnlinePlayerActivityDetector](#onlineplayeractivitydetector)
+- [PortalPatternFinder](#portalpatternfinder)
+- [PotESP](#potesp)
 
 ### T–Z
 
-- [Voider+](#voider)
+- [WaypointCoordExploit](#waypointcoordexploit)
 
 ---
 
-## Airstrike+
+## ActivatedSpawnerDetector
 
-Rains down entities from the sky. (Credits to Allah-Hack for the original, modified by etianl) **CREATIVEMODE**
+Detects if a player was ever near a spawner or trial spawner block. (Credits to etianl :D)
 
 <details>
-<summary><strong>Settings</strong></summary>
+<summary><strong>Location Toggles</strong></summary>
 
 | Setting | What it changes |
 |---|---|
-| `Disable on Disconnect` | **Toggle** — Disables module on disconnecting |
-| `Entity to Spawn` | **Text** — What is created. Ex: fireball, villager, minecart, lightning_bolt, magma_cube, tnt |
-| `Mixer` | **Toggle** — Mixes entities. |
-| `Entity2 to Spawn` | **Text** — What is created. Ex: fireball, villager, minecart, lightning_bolt, magma_cube, tnt |
-| `Random Prefix for Name` | **Toggle** — Makes Boss Stacker module not work. |
-| `Custom Name` | **Text** — Name the Entity |
-| `Rainbow Name Colors` | **Toggle** — Name Colors are randomly selected. |
-| `HeightAboveHead` | **Number** — How far from your Characters Y level to spawn at. |
-| `speed` | **Number** — speed of entities |
-| `delay` | **Number** — its in ticks |
-| `Concurrent Spawns` | **Number** — How many entities to spawn per tick. |
-| `Airstrike Everyone (OP)` | **Toggle** — REQUIRES OP mode. |
-
-</details>
-<details>
-<summary><strong>NORMAL Spawn Egg Options</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `CustomNameVisible` | **Toggle** — CustomNameVisible or not. |
-| `Absorption Points` | **Number** — How much absorption. |
-| `Specify Age` | **Toggle** — Add an Age NBT tag. |
-| `Invulnerable` | **Toggle** — Invulnerable or not |
-| `ExplosionPower/Radius` | **Number** — For Creepers and Fireballs |
-| `Slime/Magma Cube Size` | **Number** — It's size, 100 is really big. |
-| `Specify falling_block` | **Toggle** — Add an NBT tag defining what is the falling block. |
-
-</details>
-<details>
-<summary><strong>AIRSTRIKE EVERYONE Command Options</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `CustomNameVisible` | **Toggle** — CustomNameVisible or not. |
-| `Absorption Points` | **Number** — How much absorption. |
-| `Specify Age` | **Toggle** — Add an Age NBT tag. |
-| `Invulnerable` | **Toggle** — Invulnerable or not |
-| `ExplosionPower/Radius` | **Number** — For Creepers and Fireballs |
-| `Slime/Magma Cube Size` | **Number** — It's size, 100 is really big. |
-| `Specify falling_block` | **Toggle** — Add an NBT tag defining what is the falling block. |
+| `Trial Spawner Detector` | **Toggle** — Detects activated Trial Spawners. |
+| `Enable Dungeon` | **Toggle** — Enable detection for dungeons. |
+| `Enable Mineshaft` | **Toggle** — Enable detection for mineshafts. |
+| `Enable Bastion` | **Toggle** — Enable detection for bastions. |
+| `Enable Woodland Mansion` | **Toggle** — Enable detection for woodland mansions. |
+| `Enable Fortress` | **Toggle** — Enable detection for fortresses. |
+| `Enable Stronghold` | **Toggle** — Enable detection for strongholds. |
 
 </details>
 
-[Back to top](#trouseropcreative)
+[Back to top](#trouserhunting-modules)
 
 ---
 
-## ArmorStandImages
+## AdvancedItemESP
 
-Summon images into your world!
-This module uses commands to summon invisible armor stands that have colored blocks on their head to form the image.
-The image is processed per pixel and similarly colored blocks will be used per pixel.
-
-Made based on code suggested by [Dylanvip2024](https://github.com/Dylanvip2024) **OPERATOR**
-
-[Back to top](#trouseropcreative)
-
----
-
-## AutoCommand
-
-Run a list of operator commands at the push of a button! (Credits to [aaaasdfghjkllll](https://github.com/aaaasdfghjkllll)) **OPERATOR**
-
-[Back to top](#trouseropcreative)
-
----
-
-## AutoDisplays
-
-Spams block displays around all player's heads to blind them or text displays around them for trolling and advertising. (Credits to etianl :D) **OPERATOR**
-
-<details>
-<summary><strong>Settings</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Disable on Disconnect` | **Toggle** — Disables module on disconnecting |
-| `Toggle Module if not OP` | **Toggle** — Turn this off to prevent the bug of module always being turned off when you join server. |
-| `Spawn for yourself` | **Toggle** — Whether or not to summon displays for yourself. |
-| `Kill Entities` | **Toggle** — Whether to remove existing entities before creating new ones. Reduces lag. |
-| `Use Command Delay` | **Toggle** — Adds delay between commands to prevent kicks |
-| `Command Delay` | **Number** — Ticks between each command |
-| `Tick Delay` | **Number** — Delay in ticks before creating block and text displays. |
-| `Kill Delay` | **Number** — Delay in ticks before removing existing entities. |
-| `Compatibility Mode` | **Toggle** — Use spawn eggs instead of commands (creative only, no OP). |
-
-</details>
-<details>
-<summary><strong>Block Display Options</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Block` | **Block** — The block to be displayed. |
-| `Block Brightness` | **Number** — Light level of the entity. |
-
-</details>
-<details>
-<summary><strong>Text Display Options</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Text Brightness` | **Number** — Light level of the entity. |
-| `Background Color` | **Color** — The background color with transparency. |
-
-</details>
-
-[Back to top](#trouseropcreative)
-
----
-
-## AutoNames
-
-Change player name colors, prefix, suffix in tab and chat. Credits to [DedicateDev](https://github.com/DedicateDev) **OPERATOR**
-
-[Back to top](#trouseropcreative)
-
----
-
-## AutoScoreboard
-
-Creates a custom scoreboard. Useful for advertising. Credits to [aaaasdfghjkllll](https://github.com/aaaasdfghjkllll) **OPERATOR**
-
-[Back to top](#trouseropcreative)
-
----
-
-## AutoTexts
-
-Spawns text around you by creating invisible armor stands. Thank you to [DedicateDev](https://github.com/DedicateDev)! **CREATIVEMODE**
-
-<details>
-<summary><strong>Settings</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Disable on Disconnect` | **Toggle** — Disables module on disconnecting |
-
-</details>
-<details>
-<summary><strong>Text Options</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Texts` | **Text list** — Text lines to display |
-| `Rainbow` | **Toggle** — Randomly cycles through all available colors |
-
-</details>
-<details>
-<summary><strong>Spawn Settings</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Radius` | **Number** — Spawn radius |
-| `Height` | **Number** — Base spawn height relative to player |
-| `Height Variation` | **Toggle** — Enable random height variation |
-| `Spawn Delay` | **Number** — Delay between spawns in ticks |
-| `Spawn Count` | **Number** — How many to spawn per tick |
-
-</details>
-<details>
-<summary><strong>Miscellaneous</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Mute Sounds` | **Toggle** — Prevents playing armor stand placement sounds |
-
-</details>
-
-[Back to top](#trouseropcreative)
-
----
-
-## AutoTitles
-
-Displays text across the screen of all the individuals who are online on a server. Thank you [ogmur](https://www.youtube.com/@Ogmur) for figuring out the commands. **OPERATOR**
+Detects any individual item you are searching for. (Made based on the MobGearESP module made by [windoid](https://github.com/windoid))
 
 <details>
 <summary><strong>View settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
-| `Toggle Module if not OP` | **Toggle** — Turn this off to prevent the bug of module always being turned off when you join server. |
-| `FadeIn Seconds` | **Number** — How long for the title to fadein, in seconds |
-| `Duration Seconds` | **Number** — How long for the title to stay for, in seconds |
+| `fill-opacity` | **Number** — The opacity of the shape fill. |
+| `Sword Enchants` | **EnchantmentList** — List of enchantments required. |
+| `Armor Enchants` | **EnchantmentList** — List of enchantments required. |
+| `Mace Enchants` | **EnchantmentList** — List of enchantments required. |
+| `Trident Enchants` | **EnchantmentList** — List of enchantments required. |
 
 </details>
 
-[Back to top](#trouseropcreative)
+[Back to top](#trouserhunting-modules)
 
 ---
 
-## Boom+
+## BaseFinder
 
-Throws entities or spawns them on the targeted block when you click (Credits to Allah-Hack for the original, modified by etianl) **CREATIVEMODE**
+Automatically detects if un-natural things are in a chunk by checking every block and entity. (Credits to etianl :D, and to Meteor-Rejects for some code from newchunks.)
+
+- The Blocks Lists have been tuned to reduce any false positives while throwing the maximum amount of "good" results for builds. Adjust if you feel you need to.
+- The Number of Blocks to Find options is the total amount any of the blocks from one of the lists to find before throwing a base coord.
 
 <details>
 <summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
-| `Entity to Spawn` | **Text** — What is created. Ex: fireball, villager, minecart, lightning_bolt, magma_cube, tnt |
-| `Custom Name` | **Text** — Name the Entity |
-| `OnTarget` | **Toggle** — spawns on target |
-| `speed` | **Number** — fastness of thing |
-| `FULLAUTO` | **Toggle** — FULL AUTO BABY! |
-| `FULLAUTOTickDelay` | **Number** — Tick Delay for FULLAUTO option. |
+| `Chat feedback` | **Toggle** — Displays info for you. |
+| `Detection Y Maximum OffSet` | **Number** — Scans blocks below or at this this many blocks from maximum build limit. |
+| `Base Found Message Tick Delay` | **Number** — Delays the allowance of Base Found messages to reduce spam. |
 
 </details>
 <details>
-<summary><strong>Nbt Options</strong></summary>
+<summary><strong>Block Detectors</strong></summary>
 
 | Setting | What it changes |
 |---|---|
-| `CustomNameVisible` | **Toggle** — CustomNameVisible or not. |
-| `Health Points` | **Number** — How much health. |
-| `Absorption Points` | **Number** — How much absorption. |
-| `Age` | **Number** — It's age, 0 is baby. |
-| `Invulnerable` | **Toggle** — Invulnerable or not |
-| `Never Despawn` | **Toggle** — adds PersistenceRequired tag. |
-| `NoAI` | **Toggle** — NoAI |
-| `HasVisualFire` | **Toggle** — HasVisualFire or not |
-| `NoGravity` | **Toggle** — NoGravity or not |
-| `Silent` | **Toggle** — adds Silent tag. |
-| `Glowing` | **Toggle** — Glowing or not |
-| `Ignited` | **Toggle** — Pre-ignite creeper or not. |
-| `Charged Creeper` | **Toggle** — powered creeper or not. |
-| `Creeper/TNT Fuse` | **Number** — In ticks |
-| `ExplosionPower/Radius` | **Number** — For Creepers and Fireballs |
-| `Slime/Magma Cube Size` | **Number** — It's size, 100 is really big. |
-| `falling_block entity block` | **Block** — What is created when specifying falling_block as the entity. |
+| `Written Sign Finder` | **Toggle** — Finds signs that have text on them because they are not natural. |
+| `Open Portal Finder` | **Toggle** — Finds End/Nether portals that are open because they are usually not natural. |
+| `Bubble Column Finder` | **Toggle** — Finds bubble column blocks made by soul sand because they are not natural. |
+| `Sky Build Finder` | **Toggle** — If Blocks higher than terrain can naturally generate, flag chunk as possible build. |
+| `Sky Build Y Threshold` | **Number** — If Blocks higher than this Y value, flag chunk as possible build. |
+| `Bedrock Finder` | **Toggle** — If Bedrock Blocks higher than they can naturally generate in the Overworld or Nether, flag chunk as possible build. |
+| `Bedrock Y Threshold` | **Number** — If bedrock higher than this many blocks above minimum build limit, flag chunk as possible build. |
+| `Unnatural Spawner Finder` | **Toggle** — If a spawner doesn't have the proper natural companion blocks with it in the chunk, flag as possible build. |
+| `Nether Roof Build Finder` | **Toggle** — If anything but mushrooms on the nether roof, flag as possible build. |
+
+</details>
+<details>
+<summary><strong>Entity Detectors</strong></summary>
+
+| Setting | What it changes |
+|---|---|
+| `Entity Scan Tick Delay` | **Number** — Delay between scanning all the entities within render distance. |
+| `Item Frame Finder` | **Toggle** — Finds item frames that do not contain an elytra because they are not natural. |
+| `Ender Pearl Finder` | **Toggle** — Finds ender pearls entities because they are not natural. |
+| `NameTag Finder` | **Toggle** — Finds mobs with a nametag because they are not natural. |
+| `Villager Finder` | **Toggle** — Finds villagers with a level greater than 1 because they are not natural. |
+| `Boat Finder` | **Toggle** — Finds villagers with a level greater than 1 because they are not natural. |
+| `Entity Cluster Finder` | **Toggle** — Finds clusters of entities per chunk. |
+| `Entities` | **Entity type list** — Select specific entities. |
+
+</details>
+<details>
+<summary><strong>Blocks To Check For</strong></summary>
+
+| Setting | What it changes |
+|---|---|
+| `List #1 Activate` | **Toggle** — Activates checks for List #1 |
+| `Block List #1 (Default)` | **Block list** — If the total amount of any of these found is greater than the Number specified, throw a base location. |
+| `Block List #2 (Default)` | **Block list** — If the total amount of any of these found is greater than the Number specified, throw a base location. |
+| `Block List #3 (Default)` | **Block list** — If the total amount of any of these found is greater than the Number specified, throw a base location. |
+| `Block List #4 (Default)` | **Block list** — If the total amount of any of these found is greater than the Number specified, throw a base location. |
+| `Block List #5 (Default)` | **Block list** — If the total amount of any of these found is greater than the Number specified, throw a base location. |
+| `Block List #6 (Default)` | **Block list** — If the total amount of any of these found is greater than the Number specified, throw a base location. |
+| `Block List #7 (Extra Custom)` | **Block list** — If the total amount of any of these found is greater than the Number specified, throw a base location. |
+| `(List #2) Number Of Blocks to Find` | **Number** — How many blocks it takes, from of any of the listed blocks to throw a base location. |
+| `(List #3) Number Of Blocks to Find` | **Number** — How many blocks it takes, from of any of the listed blocks to throw a base location. |
+| `(List #4) Number Of Blocks to Find` | **Number** — How many blocks it takes, from of any of the listed blocks to throw a base location. |
+| `(List #5) Number Of Blocks to Find` | **Number** — How many blocks it takes, from of any of the listed blocks to throw a base location. |
+| `(List #6) Number Of Blocks to Find` | **Number** — How many blocks it takes, from of any of the listed blocks to throw a base location. |
+| `(List #7) Number Of Blocks to Find` | **Number** — How many blocks it takes, from of any of the listed blocks to throw a base location. |
+
+</details>
+<details>
+<summary><strong>Cached Base Data</strong></summary>
+
+| Setting | What it changes |
+|---|---|
+| `RemoveOnModuleDisabled` | **Toggle** — Removes the cached chunks containing bases when disabling the module. |
 
 </details>
 
-[Back to top](#trouseropcreative)
+[Back to top](#trouserhunting-modules)
 
 ---
 
-## ExplosionAura
+## CaveDisturbanceDetector
 
-Spawns creepers at your position as you move that explode instantly. (Credits to etianl :D) **CREATIVEMODE**
+Scans for single air blocks within the cave air blocks found in caves and underground structures in 1.13+ chunks. (Credits to etianl :D)
+
+[Back to top](#trouserhunting-modules)
+
+---
+
+## CollectibleESP
+
+Highlights collectible items in item frames and banners! (Credits to [xqyet](https://github.com/xqyet), modified by etianl)
 
 <details>
 <summary><strong>View settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
-| `ExplosionTickDelayAroundPlayer` | **Number** — Tick Delay for exploding around the player. |
-| `ClickExplosion` | **Toggle** — spawns on target |
+| `Find Banners` | **Toggle** — highlights banners. |
+| `Sword Enchants` | **EnchantmentList** — List of enchantments required. |
+| `Armor Enchants` | **EnchantmentList** — List of enchantments required. |
+| `Mace Enchants` | **EnchantmentList** — List of enchantments required. |
+| `Trident Enchants` | **EnchantmentList** — List of enchantments required. |
 
 </details>
 
-[Back to top](#trouseropcreative)
+[Back to top](#trouserhunting-modules)
 
 ---
 
-## ForceOPBook
+## Hole/Tunnel/StairsESP
 
-Create malicious books that can execute commands when clicked. Requires creative mode for you to make them, and requires you to give it to an operator and have them click it. (This is an old method, but credits to etianl for writing this implementation.) **CREATIVEMODE**
+Detects 1x1 holes going straight down, horizontal tunnels, and staircase tunnels. (Thank you to Meteor Client for some code from TunnelESP)
 
-[Back to top](#trouseropcreative)
-
----
-
-## ForceOPSign
-
-Create malicious signs that can execute commands when clicked. Requires creative mode for you to make them, and requires you to give it to an operator and have them place and click it while they are also in creative mode. The signs placed appear blank and commands executed may not appear in the server chat response for commands.\
-(Credits to CrushedPixel for their first implementation of a ForceOP sign module https://www.youtube.com/watch?v=KofDNaPZWfg, and to etianl for writing this implementation.) **CREATIVEMODE**
-
-<details>
-<summary><strong>Command Modes</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Version Warning` | **Toggle** — Warns you about the module not working in MC server versions less than 1.20.5. |
-
-</details>
-<details>
-<summary><strong>Command Parameters</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Clone Sign Y Level` | **Number** — Clones the sign to this Y level above the sign. |
-| `TerminationTop PLAYERS` | **Number** — Height /fill'd around Players |
-
-</details>
-
-[Back to top](#trouseropcreative)
+[Back to top](#trouserhunting-modules)
 
 ---
 
-## ForceTP
+## MobGearESP
 
-Forcibly teleport any entity you desire.
-You can teleport them to wherever you click, to the void, or even to another player's location (if within render distance).
-You can also choose to teleport everyone on the server. (Credits to etianl :D) **CREATIVEMODE**
-
-<details>
-<summary><strong>UUID Options. Right Click entity to get UUID, or choose playername.</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `All Players` | **Toggle** — Spawn pearls for all players in tab list instead of single target. |
-| `Player Name` | **Text** — Player name to get UUID from |
-
-</details>
-
-[Back to top](#trouseropcreative)
-
----
-
-## HandOfGod
-
-Runs the "/fill" command in many different ways. Destroy worlds with ease! (Credits to etianl :D) **OPERATOR**
-
-<details>
-<summary><strong>Settings</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Disable on Disconnect` | **Toggle** — Disables module on disconnecting |
-| `Permission Level Hold` | **Toggle** — Prevents the code running until you get the correct permission level. |
-
-</details>
-<details>
-<summary><strong>Click Options</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `ClickBlock` | **Block** — What is created when clicking (Default: Lava) |
-| `Replace Blocks` | **Toggle** — Replace certain blocks in the selection instead of all blocks |
-| `ClickWidth` | **Number** — The width of the click fill |
-| `ClickHeight` | **Number** — The height of the click fill |
-| `ClickDepth` | **Number** — The depth of the click fill |
-| `Lightning` | **Toggle** — Lightning on/off |
-| `SweepAwayRadius` | **Number** — radius |
-| `SweepAwayStartingDistance` | **Number** — Starting distance from character for the sweeper. |
-
-</details>
-<details>
-<summary><strong>Player-Centered Options</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Replace Blocks` | **Toggle** — Replace certain blocks in the selection instead of all blocks |
-| `Replacement Block` | **Block** — What is put in place of the replaced blocks (Default: Lava) |
-| `NukeAroundPlayer` | **Toggle** — Runs /fill air around you every tick. |
-| `MagicEraserDistance` | **Number** — Distance from player which the layer is /fill'ed |
-| `VoiderAura` | **Toggle** — Runs /fill on a single layer to your specified radius in a range from above your head to beneath your feet. |
-| `VerticalRange` | **Number** — How Far vertically from player to void. |
-| `Roofer` | **Toggle** — Runs /fill on the world at a set height |
-| `radius` | **Number** — radius |
-| `height` | **Number** — height |
-| `TickDelay` | **Number** — Tick Delay for running /fill. |
-
-</details>
-<details>
-<summary><strong>Troll Other Players!</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Replace Blocks` | **Toggle** — Replace certain blocks in the selection instead of all blocks |
-| `OtherPlayerWidth` | **Number** — Width /fill'd around player |
-
-</details>
-<details>
-<summary><strong>Troll Non-Player Entities!</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Replace Blocks` | **Toggle** — Replace certain blocks in the selection instead of all blocks |
-
-</details>
-
-[Back to top](#trouseropcreative)
-
----
-
-## MultiverseAnnihilator
-
-Deletes every world listed on a server that has the Multiverse plugin installed. (credits to [ogmur](https://www.youtube.com/@Ogmur) for writing this) **OPERATOR**
-
-[Back to top](#trouseropcreative)
-
----
-
-## NbtEditor
-
-Generates items with modified NBT data.  (Credits to etianl :D) **CREATIVEMODE**
-
-<details>
-<summary><strong>Nbt Options</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Copy Itemstack` | **Toggle** — Copies the item as well as NBT data. |
-| `Entity to Spawn` | **Text** — What is created. Ex: fireball, villager, minecart, lightning_bolt, magma cube, area effect cloud |
-| `Item to create.` | **Item** — Pick one. If you aren't already holding an item this is what you get. |
-| `CustomNameVisible` | **Toggle** — CustomNameVisible or not. |
-| `Absorption Points` | **Number** — How much absorption. |
-| `Age` | **Number** — It's age, 0 is baby. |
-| `Invulnerable` | **Toggle** — Invulnerable or not |
-| `ExplosionPower/Radius` | **Number** — For Creepers and Fireballs |
-| `Slime/Magma Cube Size` | **Number** — It's size, 100 is really big. |
-| `Effects` | **Status effect list** — List of potion effects. |
-| `Potion Duration(ticks)` | **Number** — Potion Duration in ticks |
-| `Potion Amplifier` | **Number** — Potion Amplifier |
-| `Enchants` | **EnchantmentList** — List of enchantments. |
-| `Enchantment Level` | **Number** — Enchantment Level. |
-
-</details>
-<details>
-<summary><strong>Area Effect Cloud Options</strong></summary>
-
-| Setting | What it changes |
-|---|---|
-| `Cloud Duration(ticks)` | **Number** — Cloud Duration in ticks |
-| `Cloud Radius` | **Number** — Cloud Radius in blocks |
-| `Cloud Particle` | **Text** — Cloud particles. Examples: note, flame, block cobblestone, item apple, item lava_bucket, block_marker dirt, falling_dust sand |
-
-</details>
-
-[Back to top](#trouseropcreative)
-
----
-
-## OPplayerTPmodule
-
-Uses operator commands to teleport you to each player online one by one at the push of a button, or those players to you one by one. (Thank you to [ogmur](https://www.youtube.com/@Ogmur) for the idea.) **OPERATOR**
-
-[Back to top](#trouseropcreative)
-
----
-
-## OPServerKillModule
-
-Runs a set of operator commands to disable a server and cover up the tracks of the kill command. (Credits to etianl :D) **OPERATOR**
-
-[Back to top](#trouseropcreative)
-
----
-
-## Voider+
-
-Runs /fill commands from the top down. (Credits to Allah-Hack for the original, modified by etianl) **OPERATOR**
-
----
+ESP Module that highlights mobs likely wearing player gear. (Thank you to [windoid](https://github.com/windoid) for this!)
 
 <details>
 <summary><strong>View settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
-| `Disable on Disconnect` | **Toggle** — Disables module on disconnecting |
-| `Toggle Module if not OP` | **Toggle** — Turn this off to prevent the bug of module always being turned off when you join server. |
-| `radius` | **Number** — radius |
-| `UsePlayerY` | **Toggle** — Use the player's Y level for calculating where voider will start. |
-| `maxheight` | **Number** — maxheight |
-| `minheight` | **Number** — minheight |
+| `fill-opacity` | **Number** — The opacity of the shape fill. |
+| `Sword Enchants` | **EnchantmentList** — List of enchantments required. |
+| `Armor Enchants` | **EnchantmentList** — List of enchantments required. |
+| `Mace Enchants` | **EnchantmentList** — List of enchantments required. |
+| `Trident Enchants` | **EnchantmentList** — List of enchantments required. |
 
 </details>
 
-[Back to top](#trouseropcreative)
+[Back to top](#trouserhunting-modules)
+
+---
+
+## NewerNewChunks
+
+NewChunks module with new newchunk estimation exploits, and the ability to save chunk data for later! Comes with several new homebrewed newchunks methods made by yours truly. (Credits to Meteor Rejects, and BleachHack from where it was ported, and to etianl for updating it and adding new things! :D.)
+
+***NewerNewChunks Notes:***
+- NewerNewChunks stores your NewChunks data as text files seperately per server and per dimension in the TrouserStreak/NewChunks folder in your Minecraft folder. This enables you to chunk trace multiple different servers and dimensions without mixing NewChunks data.
+- If the game crashes, chunk data is saved! No loss in tracing progress.
+
+**Palette Exploit Notes:**
+- The **PaletteExploit** option enabled by default detects new chunks by scanning the order of chunk section palettes.
+- It also highlights chunks that are being updated from an old version of minecraft.
+- Chunk are sometimes defined as "Old" by the server in an area a little larger than the render distance sent to the client. 
+- Chunks appear to be defined as new until the person who generated them has unrendered them.
+- The chunks that stay loaded due to the spawn chunk region always show up as new for some reason.
+- In the Overworld dimension there are rare false positives.
+- **PaletteExploit** does not work in Minecraft servers where their version is less than 1.18! For those servers, disable **PaletteExploit** and enable Liquid flow and BlockExploit.
+
+**There is also detection options for chunks generated in old versions!**
+
+**Default Color Descriptions:**\
+**Red:** New chunk, never loaded before.\
+**Green:** Old chunk, only loaded in 1.18 or after.\
+**Yellow-Green:** Old Generation chunk, only loaded in 1.17 or before for OVERWORLD, 1.13 or before in END, or 1.15 or before in NETHER. Has been visited since the update.\
+**Orange-Yellow:** Old chunk (1.17 or before) being currently updated to 1.18 or after. You are the first to visit since the update.
+
+**More Detection Methods:**\
+*for use if **PaletteExploit** does not work*
+- The **LiquidExploit** option estimates possible newchunks based on liquid being just starting to flow for the first time.
+- The **BlockUpdateExploit** option helps to estimate possible newchunks based on block update packets. SOME OF THESE CHUNKS MAY BE OLD.
+- The **BlockUpdateExploit** option can produce false positives if you are hanging around in the same location for a while. It's best to keep moving for it to work best.\
+
+**Chunk Detection Modes:**
+- The **"BlockExploitMode"** will render BlockExploit chunks as their own color instead of a newchunk (Normal mode rendering).
+- When using BlockExploitMode mode if the BlockUpdateExploit chunks appear infrequently and are combined with Old Chunks, then the chunks you are in are OLD. If there is alot of BlockUpdateExploit chunks appearing and/or they are mixed with NewChunks then the chunks are NEW.
+- The **"IgnoreBlockExploit"** will render BlockExploit chunks as an oldchunk instead of a newchunk.
+
+[Back to top](#trouserhunting-modules)
+
+---
+
+## NoSpawnerDetector
+
+Detect Dungeons and Mineshafts which have had their spawners removed. (Credits to etianl :D)
+
+[Back to top](#trouserhunting-modules)
+
+---
+
+## OnlinePlayerActivityDetector
+
+Detects if an online player is nearby if there are blocks missing from a BlockState palette and your render distances are overlapping. It can detect players that are outside of render distance. (Credits to etianl :D)
+
+[Back to top](#trouserhunting-modules)
+
+---
+
+## PortalPatternFinder
+
+Scans for the imprints of Nether Portals within the cave air blocks found in caves and underground structures in 1.13+ chunks. **May be useful for finding portal skips in the Nether**. (Credits to etianl :D)
+
+[Back to top](#trouserhunting-modules)
+
+---
+
+## PotESP
+
+Detects Decorated Pots with un-natural contents. (Credits to etianl :D)
+
+[Back to top](#trouserhunting-modules)
+
+---
+
+## WaypointCoordExploit
+
+Triangulate player locations with the new waypoint system introduced in Minecraft 1.21.6. Walk perpendicular to the waypoint a bit to get the coordinate. There is also a hud element that you can use to display the coordinates. (Credits to etianl :D)
+
+---
+
+[Back to top](#trouserhunting-modules)
 
 ---
