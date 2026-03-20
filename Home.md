@@ -2,13 +2,7 @@
 
 > [[Home]] · [[TrouserStreak Modules|TrouserStreak]] · [[TrouserHunting Modules|TrouserHunting]] · [[TrouserOP-Creative Modules|TrouserOP/Creative]] · [[Commands]]
 
-This wiki follows the same category layout used in the Meteor Client modules menu. Module descriptions use the README wording where it exists, including credits and notes. Settings are pulled from source and placed under each module when available.
-
-## About
-
-**Trouser-Streak** is a compilation of modules for **[Meteor Client](https://meteorclient.com/)**.
-
-**Updated to the latest version and optimized for maximum grief!**
+Use this wiki to quickly find modules by in-game category, keep the original README descriptions and credits close at hand, and check each module’s configurable settings without digging through source files.
 
 ## Start here
 
@@ -27,6 +21,12 @@ This wiki follows the same category layout used in the Meteor Client modules men
 - **TrouserStreak** — 48 modules
 - **TrouserHunting** — 13 modules
 - **TrouserOP/Creative** — 19 modules
+
+## About
+
+**Trouser-Streak** is a compilation of modules for **[Meteor Client](https://meteorclient.com/)**.
+
+**Updated to the latest version and optimized for maximum grief!**
 
 ## Requirements
 
