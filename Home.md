@@ -2,6 +2,12 @@
 
 Use this wiki to quickly find modules by in-game category, keep the original README descriptions and credits close at hand, and check each module’s configurable settings without digging through source files.
 
+## About
+
+**Trouser-Streak** is a compilation of modules for **[Meteor Client](https://meteorclient.com/)**.
+
+**Updated to the latest version and optimized for maximum grief!**
+
 ## Start here
 
 ### Module categories
@@ -19,12 +25,6 @@ Use this wiki to quickly find modules by in-game category, keep the original REA
 - **TrouserStreak** — 48 modules
 - **TrouserHunting** — 13 modules
 - **TrouserOP/Creative** — 19 modules
-
-## About
-
-**Trouser-Streak** is a compilation of modules for **[Meteor Client](https://meteorclient.com/)**.
-
-**Updated to the latest version and optimized for maximum grief!**
 
 ## Requirements
 
