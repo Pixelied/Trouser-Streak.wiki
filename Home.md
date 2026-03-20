@@ -1,27 +1,37 @@
-# Trouser-Streak Wiki
+# Home
 
-This wiki follows the same category layout used in the Meteor Client modules menu so modules are easy to find and the structure stays consistent with the repo.
+> [[Home]] · [[TrouserStreak]] · [[TrouserHunting]] · [[TrouserOP-Creative|TrouserOP/Creative]] · [[Commands]]
 
-## Start here
+Trouser-Streak is a Meteor Client addon with three module categories:
+
+- [[TrouserStreak]]
+- [[TrouserHunting]]
+- [[TrouserOP-Creative|TrouserOP/Creative]]
+
+It also adds [[Commands]].
+
+## What changed in this version of the wiki
+
+- Module descriptions now use the in-client source descriptions where available.
+- Module settings are listed directly on the category pages instead of hidden in foldouts.
+- Setting descriptions are pulled from source where they exist.
+- Modules with no exposed settings are marked clearly.
+
+## Category overview
+
+- **TrouserStreak** — 48 modules
+- **TrouserHunting** — 13 modules
+- **TrouserOP/Creative** — 19 modules
+
+## Notes
+
+- Page title note: the wiki page is named `TrouserOP-Creative` so the page name stays clean in GitHub Wiki.
+- Some modules have very large settings menus. Those are kept in grouped tables so they stay readable.
+- This wiki only lists what is present in source. It does not guess missing descriptions or settings.
+
+## Quick links
 
 - [[TrouserStreak]]
 - [[TrouserHunting]]
 - [[TrouserOP-Creative|TrouserOP/Creative]]
 - [[Commands]]
-
-## What is included here
-
-- Module descriptions pulled from the README where available.
-- Control names and control descriptions pulled from the module source where available.
-- The main pages match the in-game module categories.
-
-## Notes
-
-- Not every module exposes settings.
-- Some modules have a lot of options. Those are kept inside expandable **Controls** sections to keep pages readable.
-- GitHub wiki page names do not handle `/` nicely, so the `TrouserOP/Creative` page is titled `TrouserOP-Creative`.
-
-## Requirements
-
-- Meteor Client https://meteorclient.com/
-- Please try [ViaFabricPlus](https://github.com/FlorianMichael/ViaFabricPlus) to connect to old servers from a new version client.
