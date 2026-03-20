@@ -2,7 +2,7 @@
 
 > [[Home]] · [[TrouserStreak Modules]] · [[TrouserHunting Modules]] · [[TrouserOP-Creative Modules]] · [[Commands]]
 
-This page covers the commands listed in the README and registered in source.
+This page covers the available commands, what they do, and any usage notes that are helpful.
 
 ## Index
 
