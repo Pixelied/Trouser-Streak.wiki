@@ -1,8 +1,8 @@
 # Trouser-Streak Wiki
 
-This wiki is organized to match the categories in the Meteor Client modules menu so it is easy to browse and easy to maintain.
+This wiki follows the same category layout used in the Meteor Client modules menu so modules are easy to find and the structure stays consistent with the repo.
 
-## Pages
+## Start here
 
 - [[TrouserStreak]]
 - [[TrouserHunting]]
@@ -17,9 +17,9 @@ This wiki is organized to match the categories in the Meteor Client modules menu
 
 ## How this wiki is organized
 
-- The main module pages follow the same category names used in the mod menu.
-- Module descriptions are taken directly from the README so the wording stays consistent with the repo.
-- Longer notes are only kept where they are already useful in the README.
+- The main pages match the in-game module categories.
+- Module and command descriptions are taken directly from the README so the wording stays consistent.
+- Longer notes are kept for modules and commands that already have them in the README.
 
 ## Requirements
 
@@ -28,5 +28,5 @@ This wiki is organized to match the categories in the Meteor Client modules menu
 
 ## Notes
 
-- GitHub wiki page names do not handle `/` nicely, so `TrouserOP/Creative` is titled `TrouserOP-Creative` as a page name.
-- This starter wiki focuses on the Home page, the 3 module-category pages, and the Commands page.
+- GitHub wiki page names do not handle `/` nicely, so the `TrouserOP/Creative` page is titled `TrouserOP-Creative`.
+- This starter wiki focuses on the Home page, the 3 module category pages, and the Commands page.
