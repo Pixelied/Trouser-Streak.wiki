@@ -1,14 +1,59 @@
 # TrouserStreak
 
+> [[Home]] · [[TrouserStreak]] · [[TrouserHunting]] · [[TrouserOP-Creative|TrouserOP/Creative]] · [[Commands]]
+
 This page matches the **TrouserStreak** category in the Meteor Client modules menu.
 
-## Navigation
-- [[Home|Home]]
-- [[TrouserHunting|TrouserHunting]]
-- [[Commands|Commands]]
-- [[TrouserOP-Creative|TrouserOP/Creative]]
+## Index
 
----
+- [Aim Bot](#aim-bot)
+- [AnHero](#anhero)
+- [Attribute Swap](#attribute-swap)
+- [AutoDrop](#autodrop)
+- [AutoLavaCaster](#autolavacaster)
+- [AutoMountain](#automountain)
+- [AutoStaircase](#autostaircase)
+- [AutoTnt](#autotnt)
+- [Auto Wither](#auto-wither)
+- [BetterAutoSign](#betterautosign)
+- [BetterScaffold](#betterscaffold)
+- [BlockListMineCommand](#blocklistminecommand)
+- [BoatKill](#boatkill)
+- [BoatNoclip](#boatnoclip)
+- [Book And Quill Dupe](#book-and-quill-dupe)
+- [BungeeSpoofer](#bungeespoofer)
+- [Crossbow Machine Gun](#crossbow-machine-gun)
+- [FreeBoatRide](#freeboatride)
+- [FlightAntikick](#flightantikick)
+- [InfiniteElytra](#infiniteelytra)
+- [Infinite Reach](#infinite-reach)
+- [InfiniteTools](#infinitetools)
+- [Inventory Dupe](#inventory-dupe)
+- [InstaMineNuker](#instaminenuker)
+- [InstaSafetyBox](#instasafetybox)
+- [ItemTractorBeam](#itemtractorbeam)
+- [KnockBackModifier](#knockbackmodifier)
+- [LavaAura](#lavaaura)
+- [LecternCrash](#lecterncrash)
+- [MaceKill](#macekill)
+- [MultiUse](#multiuse)
+- [Packet Delay](#packet-delay)
+- [PlayerJoinedAlarm](#playerjoinedalarm)
+- [PortalGodMode](#portalgodmode)
+- [ProjectileLauncher](#projectilelauncher)
+- [Projectile Teleport](#projectile-teleport)
+- [RedstoneNuker](#redstonenuker)
+- [RemoteEnderChest](#remoteenderchest)
+- [ShulkerDupe](#shulkerdupe)
+- [SpearKill](#spearkill)
+- [StatsHud](#statshud)
+- [StorageLooter](#storagelooter)
+- [SuperInstaMine](#superinstamine)
+- [Teleport](#teleport)
+- [TPAura](#tpaura)
+- [TPFly](#tpfly)
+- [TrailMaker](#trailmaker)
+- [TrouserBuild](#trouserbuild)
 
 ## Aim Bot
 
@@ -40,7 +85,7 @@ Timer based lavacasting bot. Aim at the top of the block you want to cast on and
 
 It places lava, then after an amount of time removes the lava, places the water after a specified delay, removes it after a specified delay, it will build the mountain upward, tower you up and repeat. 
  
-**AutoLavaCaster Notes:**
+**AutoLavaCaster Notes:**\
 By default the timings are based on the last set of stairs made with AutoMountain! (UseLastMountain mode)
 - UseLastMountain timing mode calculates the flow rate correctly if the top of the mountain is a 45 degree angle and the rest is going straight down to the ground.
 - Do not disable AutoMountain before done building the mountain you want to cast on, it can break the timing for the above option. Pause by pressing useKey if you intend to make more stairs on that mountain.
@@ -143,7 +188,7 @@ Turns your crossbow into a machine gun. Hold right click to activate! (Credits t
 
 ## FreeBoatRide
 
-Gives fun boat rides to your passengers. It only works well on Paper servers with no anticheat.
+Gives fun boat rides to your passengers. It only works well on Paper servers with no anticheat.\
 **Try giving your friend a boat ride, it will be fun I promise.**
 
 ---
@@ -171,7 +216,7 @@ Allows you to do things at a further distance than would normally be allowed. It
 - "Clip up" option is not available with vanilla mode because those servers do not allow enough movement packets.
 - If "Clip up" is enabled and "Home Teleport" is disabled and you are NOT using a Mace you will likely die to fall damage.
 
-**Fall damage while flying can be avoided if attacking with a Mace because it will always Mace Smash when you are flying above the target.**
+**Fall damage while flying can be avoided if attacking with a Mace because it will always Mace Smash when you are flying above the target.**\
 ***This allows you to do Mace Smashes from a long range on vanilla servers!***
 
 ---
@@ -179,7 +224,11 @@ Allows you to do things at a further distance than would normally be allowed. It
 ## InfiniteTools
 
 Swaps to a junk version of the same tool you are using to conserve durability. (This was written based on the AttributeSwap module. Thank you to therandomdude for the idea! https://github.com/etianl/Trouser-Streak/issues/134)
-###  **Inventory Dupe:** 
+
+---
+
+## Inventory Dupe
+
 Enables a Dupe button which duplicates things in your crafting slots. **Only works on Minecraft servers on version 1.17.** (Credit to ItsVen and Da0neDatGotAway for creation of the dupe, and to B2H990 for making the fabric mod.)
 
 ---
@@ -198,7 +247,7 @@ Places a box around you for safety using the hardest blocks available in your ho
 
 ## ItemTractorBeam
 
-Sucks up items from a very far distance using hunger points. Only works well for items on the same Y level. (Code based off of the InstaKill by Saturn5Vfive!)
+Sucks up items from a very far distance using hunger points. Only works well for items on the same Y level. (Code based off of the InstaKill by Saturn5Vfive!)\
 **Use this to get your netherite that is floating in lava! You will not burn if lava position is your Y-1.**
 
 ---
@@ -256,9 +305,9 @@ Makes you invincible after you walk through a portal. You will not be able to mo
 
 ## ProjectileLauncher
 
-Teleports you behind yourself then back to your original position to apply high velocity to the item you are using.
+Teleports you behind yourself then back to your original position to apply high velocity to the item you are using.\
 **This allows Bows to instakill once more!**
-You could also use this module to launch an ender pearl **very** far.
+You could also use this module to launch an ender pearl **very** far.\
 There is also a **"Bow Machinegun"** option which can turn your your bow into a machinegun for rapid firing of high velocity arrows like bullets!
 
 Thank you to [agreed](https://github.com/aisiaiiad) for demonstrating the increased velocity working and telling me about it which allowed me to recreate it. Also another small thanks to s1arvion from our Discord server for also confirming it's possible.
@@ -375,7 +424,5 @@ Leaves blocks behind you in a trail. (Credits to etianl :D)
 ## TrouserBuild
 
 Build according to a 5x5 grid centered on the block you are aiming at. Right click to build. (Credits to etianl, and to Banana for the checkboxes and idea. :D)
-
----
 
 ---
