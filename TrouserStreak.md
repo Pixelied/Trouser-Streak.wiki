@@ -75,15 +75,16 @@ No exposed settings were found in this module.
 
 Locks onto the targeted entity while the module is on.
 
-**Settings:** General: 3
+**Settings groups:** General: 3
 
-### General
+<details>
+<summary><strong>General</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| TargetOnlyPlayers | Toggle | Only lock onto Player entities. False only targets LivingEntity. | default: false |
-| Seek Target | Toggle | Waits until you have crosshair on a target to lock on. | default: true |
-| Targeting range | Number | How far in blocks that targeting is allowed. | default: 256; min: 0; slider: 0,512 |
+- **TargetOnlyPlayers** *(Toggle)* — Only lock onto Player entities. False only targets LivingEntity. _( default: false )_
+- **Seek Target** *(Toggle)* — Waits until you have crosshair on a target to lock on. _( default: true )_
+- **Targeting range** *(Number)* — How far in blocks that targeting is allowed. _( default: 256; min: 0; slider: 0,512 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -94,15 +95,16 @@ Locks onto the targeted entity while the module is on.
 
 Become An Hero!
 
-**Settings:** General: 3
+**Settings groups:** General: 3
 
-### General
+<details>
+<summary><strong>General</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Hero Multiplier | Number | The multiplier value for how fast to become an hero. | default: 1; min: 0; slider: 0.5,10 |
-| SendAMessage | Toggle | Sends a message before you become an hero. | default: false |
-| TheMessage | Text | What is said before you become an hero. | default: "I Regret Nothing." |
+- **Hero Multiplier** *(Number)* — The multiplier value for how fast to become an hero. _( default: 1; min: 0; slider: 0.5,10 )_
+- **SendAMessage** *(Toggle)* — Sends a message before you become an hero. _( default: false )_
+- **TheMessage** *(Text)* — What is said before you become an hero. _( default: "I Regret Nothing." )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -113,17 +115,18 @@ Become An Hero!
 
 Swaps attributes of the main hand item with the target slot on attack
 
-**Settings:** General: 5
+**Settings groups:** General: 5
 
-### General
+<details>
+<summary><strong>General</strong> — 5 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| shield-breaker | Toggle | Swap to an axe from your hotbar when attacking to disable the shield of someone who is blocking. | default: false |
-| Shield Breaker No Swap | Toggle | Do not attribute swap to another item after shield is broken | default: false |
-| target-slot | Number | The hotbar slot to swap to when attacking. | default: 1; min: 1; slider: 1, 9 |
-| swap-back | Toggle | Swap back to the original slot after a short delay. | default: true |
-| swap-back-delay | Number | Delay in ticks before swapping back to the previous slot. | default: 1; min: 1; slider: 1, 20 |
+- **shield-breaker** *(Toggle)* — Swap to an axe from your hotbar when attacking to disable the shield of someone who is blocking. _( default: false )_
+- **Shield Breaker No Swap** *(Toggle)* — Do not attribute swap to another item after shield is broken _( default: false )_
+- **target-slot** *(Number)* — The hotbar slot to swap to when attacking. _( default: 1; min: 1; slider: 1, 9 )_
+- **swap-back** *(Toggle)* — Swap back to the original slot after a short delay. _( default: true )_
+- **swap-back-delay** *(Number)* — Delay in ticks before swapping back to the previous slot. _( default: 1; min: 1; slider: 1, 20 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -134,32 +137,35 @@ Swaps attributes of the main hand item with the target slot on attack
 
 Automatically builds a wither.
 
-**Settings:** sgGeneral: 4, sgVisuals: 2, sgColors: 2
+**Settings groups:** sgGeneral: 4, sgVisuals: 2, sgColors: 2
 
-### sgGeneral
+<details>
+<summary><strong>sgGeneral</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Air Place | Toggle | Allow air placing. | default: true |
-| Center Skull | Toggle | Place the skull in the center of the wither. | default: true |
-| Lock Rotation | Toggle | Locks the rotation of the wither. | default: false |
-| Direction | Dropdown | The direction to be locked to (North means the withers arms will be west-east) | default: CardinalDirection.North |
+- **Air Place** *(Toggle)* — Allow air placing. _( default: true )_
+- **Center Skull** *(Toggle)* — Place the skull in the center of the wither. _( default: true )_
+- **Lock Rotation** *(Toggle)* — Locks the rotation of the wither. _( default: false )_
+- **Direction** *(Dropdown)* — The direction to be locked to (North means the withers arms will be west-east) _( default: CardinalDirection.North )_
 
-
-### sgVisuals
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Preview | Toggle | If the blocks should be rendered | default: true |
-| Swing | Toggle | Swing hand. | default: true |
+</details>
 
 
-### sgColors
+<details>
+<summary><strong>sgVisuals</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| preview-color | Color | fill color for the preview. | — |
-| preview-outline-color | Color | outline color for the preview. | — |
+- **Preview** *(Toggle)* — If the blocks should be rendered _( default: true )_
+- **Swing** *(Toggle)* — Swing hand. _( default: true )_
+
+</details>
+
+
+<details>
+<summary><strong>sgColors</strong> — 2 settings</summary>
+
+- **preview-color** *(Color)* — fill color for the preview.
+- **preview-outline-color** *(Color)* — outline color for the preview.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -170,15 +176,16 @@ Automatically builds a wither.
 
 Drops the stack in your selected slot automatically
 
-**Settings:** General: 3
+**Settings groups:** General: 3
 
-### General
+<details>
+<summary><strong>General</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| No Throw Tools | Toggle | No Throw tools | default: false |
-| SpecifySlotToDrop | Toggle | Specifies the slot to drop. | default: false |
-| DrotSlot# | Number | Drops this Slot if items are in it. | default: 1; min: 1; max: 9; slider: 1,9 |
+- **No Throw Tools** *(Toggle)* — No Throw tools _( default: false )_
+- **SpecifySlotToDrop** *(Toggle)* — Specifies the slot to drop. _( default: false )_
+- **DrotSlot#** *(Number)* — Drops this Slot if items are in it. _( default: 1; min: 1; max: 9; slider: 1,9 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -189,15 +196,16 @@ Drops the stack in your selected slot automatically
 
 Automatically ignites placed TNT with optional tick delay.
 
-**Settings:** General: 3
+**Settings groups:** General: 3
 
-### General
+<details>
+<summary><strong>General</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| use-tick-delay | Toggle | Waits a configurable number of ticks before igniting each TNT. | default: false |
-| tick-delay | Number | Delay in ticks before igniting TNT. | default: 5; min: 1; slider: 1, 40 |
-| Reach (blocks) | Number | Tnt must still be within this range to attempt lighting | default: 5.5; min: 1; slider: 1, 10 |
+- **use-tick-delay** *(Toggle)* — Waits a configurable number of ticks before igniting each TNT. _( default: false )_
+- **tick-delay** *(Number)* — Delay in ticks before igniting TNT. _( default: 5; min: 1; slider: 1, 40 )_
+- **Reach (blocks)** *(Number)* — Tnt must still be within this range to attempt lighting _( default: 5.5; min: 1; slider: 1, 10 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -208,52 +216,56 @@ Automatically ignites placed TNT with optional tick delay.
 
 Make Layers of Cobble on your Stairs! Aim at the top of the block you want to lava on.
 
-**Settings:** Timer Settings: 7, General: 4, Build Options: 7, Render: 4
+**Settings groups:** Timer Settings: 7, General: 4, Build Options: 7, Render: 4
 
-### Timer Settings
+<details>
+<summary><strong>Timer Settings</strong> — 7 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| EstimateLavaTimer | Toggle | ChooseBottomY mode estimates time based stairs going down to the Y level you set in the timer options from your position. | default: true |
-| Timer Estimation Mode | Dropdown | FortyFiveDegreeStairs estimates based on 45degree stairs down to sealevel(Y63), or down to Y-60 if you are below Y64. Other two options are self-explanatory. | default: Modes.UseLastMountain |
-| BottomYofStairs | Number | The lowest Y level of your staircase. | default: 128; slider: -64, 320 |
-| LavaTimerInSeconds | Number | The amount of time to let lava flow, in seconds. Use the .lavacalc Command to get a suggested time. Based on 20ticks/second. | default: 120; min: 10; slider: 15, 900 |
-| WaterPlaceDelayInTicks | Number | The amount of time to delay water placement, in ticks. | default: 65; min: 1; slider: 60, 200 |
-| PickupWaterDelayInTicks | Number | The amount of time to delay picking up water, in ticks. | default: 30; min: 1; slider: 20, 100 |
-| WaterPlaceDelayAFTERStyleChange | Number | The amount of time to delay water placement, in ticks. | default: 115; min: 1; slider: 60, 200 |
+- **EstimateLavaTimer** *(Toggle)* — ChooseBottomY mode estimates time based stairs going down to the Y level you set in the timer options from your position. _( default: true )_
+- **Timer Estimation Mode** *(Dropdown)* — FortyFiveDegreeStairs estimates based on 45degree stairs down to sealevel(Y63), or down to Y-60 if you are below Y64. Other two options are self-explanatory. _( default: Modes.UseLastMountain )_
+- **BottomYofStairs** *(Number)* — The lowest Y level of your staircase. _( default: 128; slider: -64, 320 )_
+- **LavaTimerInSeconds** *(Number)* — The amount of time to let lava flow, in seconds. Use the .lavacalc Command to get a suggested time. Based on 20ticks/second. _( default: 120; min: 10; slider: 15, 900 )_
+- **WaterPlaceDelayInTicks** *(Number)* — The amount of time to delay water placement, in ticks. _( default: 65; min: 1; slider: 60, 200 )_
+- **PickupWaterDelayInTicks** *(Number)* — The amount of time to delay picking up water, in ticks. _( default: 30; min: 1; slider: 20, 100 )_
+- **WaterPlaceDelayAFTERStyleChange** *(Number)* — The amount of time to delay water placement, in ticks. _( default: 115; min: 1; slider: 60, 200 )_
 
-
-### General
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| AutoPosition | Toggle | Positions you automatically for casting when you are not standing on a block already. May not work correctly in caves. | default: false |
-| SneakWhenActive | Toggle | Holds sneak key to help you reach the top block of your Staircase. | default: true |
-| YourReach | Number | Your Reach, in blocks. Maybe turn it down if not using the Reach module. | default: 4.6 |
-| ResetLowestBlockOnDEACTIVATE | Toggle | CHECK for proper timings for UseLastMountain timing mode when NOT clicking to pause with AutoMountain. | default: false |
+</details>
 
 
-### Build Options
+<details>
+<summary><strong>General</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| IncreaseYlevelPerLayer | Toggle | Increase Y+1 per flow cycle. Keep Blocks in your hotbar for it to work. | default: true |
-| Blocks to not use | Block list | Do not use these blocks for mountains. | — |
-| SwitchBuildStyletoPlusSign | Toggle | Switches build style to increase flow | default: true |
-| LayersUntilSwitchBuildStyle | Number | How many layers until a plus sign is placed to help flow. | default: 2; min: 0; slider: 0,4 |
-| LayersUntilStop | Number | How many layers until the bot stops. | default: 4; min: 1; slider: 1,100 |
-| Stop at Y level | Number | Halts bot when you reach this Y level | default: 319; slider: -63,319 |
-| MountainsOfLava | Toggle | Leaves Lava as the last layer on your Mountain, for added danger when the noobs log back in. | default: false |
+- **AutoPosition** *(Toggle)* — Positions you automatically for casting when you are not standing on a block already. May not work correctly in caves. _( default: false )_
+- **SneakWhenActive** *(Toggle)* — Holds sneak key to help you reach the top block of your Staircase. _( default: true )_
+- **YourReach** *(Number)* — Your Reach, in blocks. Maybe turn it down if not using the Reach module. _( default: 4.6 )_
+- **ResetLowestBlockOnDEACTIVATE** *(Toggle)* — CHECK for proper timings for UseLastMountain timing mode when NOT clicking to pause with AutoMountain. _( default: false )_
+
+</details>
 
 
-### Render
+<details>
+<summary><strong>Build Options</strong> — 7 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| render | Toggle | Renders a block overlay where the next stair will be placed. | default: true |
-| shape-mode | Dropdown | How the shapes are rendered. | default: ShapeMode.Both |
-| side-color | Color | The color of the sides of the blocks being rendered. | — |
-| line-color | Color | The color of the lines of the blocks being rendered. | — |
+- **IncreaseYlevelPerLayer** *(Toggle)* — Increase Y+1 per flow cycle. Keep Blocks in your hotbar for it to work. _( default: true )_
+- **Blocks to not use** *(Block list)* — Do not use these blocks for mountains.
+- **SwitchBuildStyletoPlusSign** *(Toggle)* — Switches build style to increase flow _( default: true )_
+- **LayersUntilSwitchBuildStyle** *(Number)* — How many layers until a plus sign is placed to help flow. _( default: 2; min: 0; slider: 0,4 )_
+- **LayersUntilStop** *(Number)* — How many layers until the bot stops. _( default: 4; min: 1; slider: 1,100 )_
+- **Stop at Y level** *(Number)* — Halts bot when you reach this Y level _( default: 319; slider: -63,319 )_
+- **MountainsOfLava** *(Toggle)* — Leaves Lava as the last layer on your Mountain, for added danger when the noobs log back in. _( default: false )_
+
+</details>
+
+
+<details>
+<summary><strong>Render</strong> — 4 settings</summary>
+
+- **render** *(Toggle)* — Renders a block overlay where the next stair will be placed. _( default: true )_
+- **shape-mode** *(Dropdown)* — How the shapes are rendered. _( default: ShapeMode.Both )_
+- **side-color** *(Color)* — The color of the sides of the blocks being rendered.
+- **line-color** *(Color)* — The color of the lines of the blocks being rendered.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -264,59 +276,63 @@ Make Layers of Cobble on your Stairs! Aim at the top of the block you want to la
 
 Make Mountains!
 
-**Settings:** General: 8, Build Options: 6, Timings: 8, Render: 7
+**Settings groups:** General: 8, Build Options: 6, Timings: 8, Render: 7
 
-### General
+<details>
+<summary><strong>General</strong> — 8 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Blocks to not use | Block list | Do not use these blocks for mountains. | — |
-| MountainMakerBot | Toggle | Starts casting on your stairs with AutoLavaCaster when you reach your build limit. Not intended for use in a closed in space. | default: false |
-| MouseTurn | Toggle | Changes building direction based on your looking direction | default: true |
-| Start Paused | Toggle | AutoMountain is Paused when module activated, for more control. | default: true |
-| SwapStackonRunOut | Toggle | Swaps to another stack of blocks in your hotbar when you run out | default: true |
-| Pause On Swap (ticks) | Number | Pause for this many ticks when a stack runs out of blocks and you are swapping to the next. | default: 3; min: 1; slider: 1, 60 |
-| Disable On Disconnect | Toggle | Toggles the Module off when you disconnect. | default: false |
-| ResetLowestBlockOnACTIVATE | Toggle | UNCHECK for proper timings for AutoLavaCaster's UseLastLowestBlockfromAutoMountain timing mode if NOT clicking to pause. LOWEST BLOCK ONLY RESET IF AutoLavaCaster is used or button here is pressed. | default: true |
+- **Blocks to not use** *(Block list)* — Do not use these blocks for mountains.
+- **MountainMakerBot** *(Toggle)* — Starts casting on your stairs with AutoLavaCaster when you reach your build limit. Not intended for use in a closed in space. _( default: false )_
+- **MouseTurn** *(Toggle)* — Changes building direction based on your looking direction _( default: true )_
+- **Start Paused** *(Toggle)* — AutoMountain is Paused when module activated, for more control. _( default: true )_
+- **SwapStackonRunOut** *(Toggle)* — Swaps to another stack of blocks in your hotbar when you run out _( default: true )_
+- **Pause On Swap (ticks)** *(Number)* — Pause for this many ticks when a stack runs out of blocks and you are swapping to the next. _( default: 3; min: 1; slider: 1, 60 )_
+- **Disable On Disconnect** *(Toggle)* — Toggles the Module off when you disconnect. _( default: false )_
+- **ResetLowestBlockOnACTIVATE** *(Toggle)* — UNCHECK for proper timings for AutoLavaCaster's UseLastLowestBlockfromAutoMountain timing mode if NOT clicking to pause. LOWEST BLOCK ONLY RESET IF AutoLavaCaster is used or button here is pressed. _( default: true )_
 
-
-### Build Options
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| OnDemandSpacing | Number | Amount of space in blocks between stairs when pressing jumpKey. | default: 1; min: 1; max: 2 |
-| Mountain Height | Number | Builds stairs up to this many blocks from your starting Y level | default: 30; slider: 3, 380 |
-| UpwardBuildLimit | Number | sets the Y level at which the stairs stop going up | default: 318; slider: -64, 318 |
-| DownwardBuildLimit | Number | sets the Y level at which the stairs stop going down | default: -64; slider: -64, 318 |
-| InvertDir@UpwardLimitOrCeiling | Toggle | Inverts Direction from up to down, shortly before you reach your set limit or a ceiling. | default: false |
-| InvertDir@DownwardLimitOrFloor | Toggle | Inverts Direction from down to up, shortly before you reach your set limit or a floor. | default: false |
+</details>
 
 
-### Timings
+<details>
+<summary><strong>Build Options</strong> — 6 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| TimerMultiplier | Number | The multiplier value for Timer. | default: 1; slider: 0.1, 10 |
-| PlacementTickDelay | Number | Delay block placement to slow down the builder. | default: 1; min: 1; slider: 1, 10 |
-| DiagonalSwitchDelay | Number | Delays switching direction by this many ticks when building diagonally. | default: 1; slider: 1,10 |
-| PauseBasedAntiKick | Toggle | Helps if you're flying, or sending too many packets. | default: false |
-| PauseForThisAmountOfTicks | Number | The amount of delay in ticks, when pausing. Useful if you're flying, or sending too many packets. | default: 5; slider: 0, 100 |
-| TicksBetweenPause | Number | The amount of delay, in ticks, between pauses. | default: 20; slider: 1, 200 |
-| Pause if Server Lagging | Toggle | Pause Builder if server is lagging | default: true |
-| How many seconds until pause | Number | Pause Builder if server is lagging for this many seconds. | default: 1; min: 0; slider: 0, 10 |
+- **OnDemandSpacing** *(Number)* — Amount of space in blocks between stairs when pressing jumpKey. _( default: 1; min: 1; max: 2 )_
+- **Mountain Height** *(Number)* — Builds stairs up to this many blocks from your starting Y level _( default: 30; slider: 3, 380 )_
+- **UpwardBuildLimit** *(Number)* — sets the Y level at which the stairs stop going up _( default: 318; slider: -64, 318 )_
+- **DownwardBuildLimit** *(Number)* — sets the Y level at which the stairs stop going down _( default: -64; slider: -64, 318 )_
+- **InvertDir@UpwardLimitOrCeiling** *(Toggle)* — Inverts Direction from up to down, shortly before you reach your set limit or a ceiling. _( default: false )_
+- **InvertDir@DownwardLimitOrFloor** *(Toggle)* — Inverts Direction from down to up, shortly before you reach your set limit or a floor. _( default: false )_
+
+</details>
 
 
-### Render
+<details>
+<summary><strong>Timings</strong> — 8 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| render | Toggle | Renders a block overlay where the next stair will be placed. | default: true |
-| shape-mode | Dropdown | How the shapes are rendered. | default: ShapeMode.Both |
-| side-color | Color | The color of the sides of the blocks being rendered. | — |
-| line-color | Color | The color of the lines of the blocks being rendered. | — |
-| render highest/lowest block | Toggle | Renders a block overlay where the highest and lowest blocks are. These positions are used for AutoLavacaster timing calculations. | default: false |
-| high/low-block-side-color | Color | The color of the sides of the blocks being rendered. | — |
-| high/low-block-line-color | Color | The color of the lines of the blocks being rendered. | — |
+- **TimerMultiplier** *(Number)* — The multiplier value for Timer. _( default: 1; slider: 0.1, 10 )_
+- **PlacementTickDelay** *(Number)* — Delay block placement to slow down the builder. _( default: 1; min: 1; slider: 1, 10 )_
+- **DiagonalSwitchDelay** *(Number)* — Delays switching direction by this many ticks when building diagonally. _( default: 1; slider: 1,10 )_
+- **PauseBasedAntiKick** *(Toggle)* — Helps if you're flying, or sending too many packets. _( default: false )_
+- **PauseForThisAmountOfTicks** *(Number)* — The amount of delay in ticks, when pausing. Useful if you're flying, or sending too many packets. _( default: 5; slider: 0, 100 )_
+- **TicksBetweenPause** *(Number)* — The amount of delay, in ticks, between pauses. _( default: 20; slider: 1, 200 )_
+- **Pause if Server Lagging** *(Toggle)* — Pause Builder if server is lagging _( default: true )_
+- **How many seconds until pause** *(Number)* — Pause Builder if server is lagging for this many seconds. _( default: 1; min: 0; slider: 0, 10 )_
+
+</details>
+
+
+<details>
+<summary><strong>Render</strong> — 7 settings</summary>
+
+- **render** *(Toggle)* — Renders a block overlay where the next stair will be placed. _( default: true )_
+- **shape-mode** *(Dropdown)* — How the shapes are rendered. _( default: ShapeMode.Both )_
+- **side-color** *(Color)* — The color of the sides of the blocks being rendered.
+- **line-color** *(Color)* — The color of the lines of the blocks being rendered.
+- **render highest/lowest block** *(Toggle)* — Renders a block overlay where the highest and lowest blocks are. These positions are used for AutoLavacaster timing calculations. _( default: false )_
+- **high/low-block-side-color** *(Color)* — The color of the sides of the blocks being rendered.
+- **high/low-block-line-color** *(Color)* — The color of the lines of the blocks being rendered.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -327,15 +343,16 @@ Make Mountains!
 
 Make stairs!
 
-**Settings:** General: 3
+**Settings groups:** General: 3
 
-### General
+<details>
+<summary><strong>General</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| ViewAngle | Number | Angle of your view | default: 1; min: 0.1 |
-| Build Limit | Number | sets the height at which the stairs stop | default: 319; slider: -64, 319 |
-| Timer | Number | The multiplier value for Staircase speed. | default: 1; min: 1 |
+- **ViewAngle** *(Number)* — Angle of your view _( default: 1; min: 0.1 )_
+- **Build Limit** *(Number)* — sets the height at which the stairs stop _( default: 319; slider: -64, 319 )_
+- **Timer** *(Number)* — The multiplier value for Staircase speed. _( default: 1; min: 1 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -346,64 +363,69 @@ Make stairs!
 
 Automatically writes signs and can dye them as well. Credits to MeteorTweaks.
 
-**Settings:** Auto Place: 3, sgExtra: 5, sgSign: 8, sgHang: 8, sgSignAura: 4
+**Settings groups:** Auto Place: 3, sgExtra: 5, sgSign: 8, sgHang: 8, sgSignAura: 4
 
-### Auto Place
+<details>
+<summary><strong>Auto Place</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| auto-place | Toggle | Places a sign on the last block you placed or interacted with. | default: false |
-| place-delay | Number | Delay between sign placements in ticks. | default: 0; min: 0 |
-| do-not-place-these-signs | Item list | Which signs to NOT use when auto-placing. | — |
+- **auto-place** *(Toggle)* — Places a sign on the last block you placed or interacted with. _( default: false )_
+- **place-delay** *(Number)* — Delay between sign placements in ticks. _( default: 0; min: 0 )_
+- **do-not-place-these-signs** *(Item list)* — Which signs to NOT use when auto-placing.
 
-
-### sgExtra
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| both-sides | Toggle | Write on the rear of the signs as well. | default: true |
-| Different Text On Rear | Toggle | Writes different text on the rear of the sign. | default: false |
-| auto-dye | Toggle | Dye signs that you place | default: false |
-| dye-colors | Item list | What color dyes to dye the sign with. | — |
-| auto-glow | Toggle | Makes your signs glow | default: false |
+</details>
 
 
-### sgSign
+<details>
+<summary><strong>sgExtra</strong> — 5 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| line-one | Text | What to put on the first line of the sign. | default: "Steve" |
-| line-two | Text | What to put on the second line of the sign. | default: "did" |
-| line-three | Text | What to put on the third line of the sign. | default: "nothing" |
-| line-four | Text | What to put on the fourth line of the sign. | default: "wrong." |
-| rear-line-one | Text | What to put on the first line of the sign. | default: "WATCH" |
-| rear-line-two | Text | What to put on the second line of the sign. | default: "MOUNTAINS" |
-| rear-line-three | Text | What to put on the third line of the sign. | default: "OF LAVA INC" |
-| rear-line-four | Text | What to put on the fourth line of the sign. | default: "ON YOUTUBE" |
+- **both-sides** *(Toggle)* — Write on the rear of the signs as well. _( default: true )_
+- **Different Text On Rear** *(Toggle)* — Writes different text on the rear of the sign. _( default: false )_
+- **auto-dye** *(Toggle)* — Dye signs that you place _( default: false )_
+- **dye-colors** *(Item list)* — What color dyes to dye the sign with.
+- **auto-glow** *(Toggle)* — Makes your signs glow _( default: false )_
+
+</details>
 
 
-### sgHang
+<details>
+<summary><strong>sgSign</strong> — 8 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| line-one | Text | What to put on the first line of the hanging sign. | default: "Steve" |
-| line-two | Text | What to put on the second line of the hanging sign. | default: "did" |
-| line-three | Text | What to put on the third line of the hanging sign. | default: "nothing" |
-| line-four | Text | What to put on the fourth line of the hanging sign. | default: "wrong." |
-| rear-line-one | Text | What to put on the first line of the hanging sign. | default: "WATCH" |
-| rear-line-two | Text | What to put on the second line of the hanging sign. | default: "MOUNTAINS" |
-| rear-line-three | Text | What to put on the third line of the hanging sign. | default: "OF LAVA INC" |
-| rear-line-four | Text | What to put on the fourth line of the hanging sign. | default: "ON YOUTUBE" |
+- **line-one** *(Text)* — What to put on the first line of the sign. _( default: "Steve" )_
+- **line-two** *(Text)* — What to put on the second line of the sign. _( default: "did" )_
+- **line-three** *(Text)* — What to put on the third line of the sign. _( default: "nothing" )_
+- **line-four** *(Text)* — What to put on the fourth line of the sign. _( default: "wrong." )_
+- **rear-line-one** *(Text)* — What to put on the first line of the sign. _( default: "WATCH" )_
+- **rear-line-two** *(Text)* — What to put on the second line of the sign. _( default: "MOUNTAINS" )_
+- **rear-line-three** *(Text)* — What to put on the third line of the sign. _( default: "OF LAVA INC" )_
+- **rear-line-four** *(Text)* — What to put on the fourth line of the sign. _( default: "ON YOUTUBE" )_
+
+</details>
 
 
-### sgSignAura
+<details>
+<summary><strong>sgHang</strong> — 8 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| sign-aura | Toggle | Automatically edits signs for you | default: false |
-| sign-aura-rotate | Toggle | Rotates to signs | default: true |
-| sign-aura-range | Number | The interact range | default: 4; min: 0; max: 6; slider: 0,6 |
-| sign-aura-delay | Number | Delay between editing signs, in ticks | default: 5 |
+- **line-one** *(Text)* — What to put on the first line of the hanging sign. _( default: "Steve" )_
+- **line-two** *(Text)* — What to put on the second line of the hanging sign. _( default: "did" )_
+- **line-three** *(Text)* — What to put on the third line of the hanging sign. _( default: "nothing" )_
+- **line-four** *(Text)* — What to put on the fourth line of the hanging sign. _( default: "wrong." )_
+- **rear-line-one** *(Text)* — What to put on the first line of the hanging sign. _( default: "WATCH" )_
+- **rear-line-two** *(Text)* — What to put on the second line of the hanging sign. _( default: "MOUNTAINS" )_
+- **rear-line-three** *(Text)* — What to put on the third line of the hanging sign. _( default: "OF LAVA INC" )_
+- **rear-line-four** *(Text)* — What to put on the fourth line of the hanging sign. _( default: "ON YOUTUBE" )_
+
+</details>
+
+
+<details>
+<summary><strong>sgSignAura</strong> — 4 settings</summary>
+
+- **sign-aura** *(Toggle)* — Automatically edits signs for you _( default: false )_
+- **sign-aura-rotate** *(Toggle)* — Rotates to signs _( default: true )_
+- **sign-aura-range** *(Number)* — The interact range _( default: 4; min: 0; max: 6; slider: 0,6 )_
+- **sign-aura-delay** *(Number)* — Delay between editing signs, in ticks _( default: 5 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -414,36 +436,38 @@ Automatically writes signs and can dye them as well. Credits to MeteorTweaks.
 
 Automatically places blocks under you. Credits to MeteorTweaks.
 
-**Settings:** General: 15, Render: 3
+**Settings groups:** General: 15, Render: 3
 
-### General
+<details>
+<summary><strong>General</strong> — 15 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| blocks | Block list | Selected blocks. | default: Blocks.TNT |
-| blocks-filter | Dropdown | How to use the block list setting | default: ListMode.Whitelist |
-| Placement Mode | Dropdown | Where the blocks go. | default: PlaceMode.BelowFeet |
-| Keep Y | Toggle | Only places at the Y level you are at when enabling the module. | default: false |
-| Keep Y Reach | Number | How far to attempt to place blocks from the character. | default: 6; min: 0 |
-| fast-tower | Toggle | Whether or not to scaffold upwards faster. | default: false |
-| swing | Toggle | Renders your client-side swing. | default: false |
-| auto-switch | Toggle | Automatically swaps to a block before placing. | default: true |
-| rotate | Toggle | Rotates towards the blocks being placed. | default: true |
-| air-place | Toggle | Allow air place. | default: true |
-| closest-block-range | Number | How far can scaffold place blocks. | default: 4; min: 0 |
-| on-surface | Toggle | Places horizontal and vertical blocks when already standing on a block. | default: true |
-| horizontal-radius | Number | How far scaffold should place blocks horizontally. | default: 1; min: 1 |
-| vertical-radius | Number | How far scaffold should place blocks vertically. | default: 1; min: 1 |
-| distance-above-head | Number | How far scaffold should place blocks from the player's head. | default: 2; min: 1 |
+- **blocks** *(Block list)* — Selected blocks. _( default: Blocks.TNT )_
+- **blocks-filter** *(Dropdown)* — How to use the block list setting _( default: ListMode.Whitelist )_
+- **Placement Mode** *(Dropdown)* — Where the blocks go. _( default: PlaceMode.BelowFeet )_
+- **Keep Y** *(Toggle)* — Only places at the Y level you are at when enabling the module. _( default: false )_
+- **Keep Y Reach** *(Number)* — How far to attempt to place blocks from the character. _( default: 6; min: 0 )_
+- **fast-tower** *(Toggle)* — Whether or not to scaffold upwards faster. _( default: false )_
+- **swing** *(Toggle)* — Renders your client-side swing. _( default: false )_
+- **auto-switch** *(Toggle)* — Automatically swaps to a block before placing. _( default: true )_
+- **rotate** *(Toggle)* — Rotates towards the blocks being placed. _( default: true )_
+- **air-place** *(Toggle)* — Allow air place. _( default: true )_
+- **closest-block-range** *(Number)* — How far can scaffold place blocks. _( default: 4; min: 0 )_
+- **on-surface** *(Toggle)* — Places horizontal and vertical blocks when already standing on a block. _( default: true )_
+- **horizontal-radius** *(Number)* — How far scaffold should place blocks horizontally. _( default: 1; min: 1 )_
+- **vertical-radius** *(Number)* — How far scaffold should place blocks vertically. _( default: 1; min: 1 )_
+- **distance-above-head** *(Number)* — How far scaffold should place blocks from the player's head. _( default: 2; min: 1 )_
+
+</details>
 
 
-### Render
+<details>
+<summary><strong>Render</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| shape-mode | Dropdown | How the shapes are rendered. | default: ShapeMode.Both |
-| side-color | Color | The side color of the target block rendering. | — |
-| line-color | Color | The line color of the target block rendering. | — |
+- **shape-mode** *(Dropdown)* — How the shapes are rendered. _( default: ShapeMode.Both )_
+- **side-color** *(Color)* — The side color of the target block rendering.
+- **line-color** *(Color)* — The line color of the target block rendering.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -454,22 +478,24 @@ Automatically places blocks under you. Credits to MeteorTweaks.
 
 Adds a custom #mine command to your message history containing all the blocks in the blocklist that are in the chunk you are in. Press T then up arrow, then ENTER key to execute the command. BETTER CHAT module is recommended for infinitely long commands.
 
-**Settings:** General: 2, Blocks To Mine: 2
+**Settings groups:** General: 2, Blocks To Mine: 2
 
-### General
+<details>
+<summary><strong>General</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Unnatural Blocks or Custom Blocklist | Dropdown | Blocklists. | default: Modes.UnnaturalBlocks |
-| Block Scan Range (vertical) | Number | How far from the player's Y level to scan for matching blocks in the list. (Will only scan within the game's ) | default: 30; min: 1; slider: 0, 384 |
+- **Unnatural Blocks or Custom Blocklist** *(Dropdown)* — Blocklists. _( default: Modes.UnnaturalBlocks )_
+- **Block Scan Range (vertical)** *(Number)* — How far from the player's Y level to scan for matching blocks in the list. (Will only scan within the game's ) _( default: 30; min: 1; slider: 0, 384 )_
+
+</details>
 
 
-### Blocks To Mine
+<details>
+<summary><strong>Blocks To Mine</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Unnatural Blocks) | Block list | Blocks to add to the #mine command. These blocks never spawn naturally. Edit as needed. | — |
-| Custom Block List | Block list | Edit as needed. | — |
+- **Unnatural Blocks)** *(Block list)* — Blocks to add to the #mine command. These blocks never spawn naturally. Edit as needed.
+- **Custom Block List** *(Block list)* — Edit as needed.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -480,25 +506,27 @@ Adds a custom #mine command to your message history containing all the blocks in
 
 Fly through anything using boats | Tested on 1.21.11 paper, might not work on older versions.
 
-**Settings:** Speed: 4, Flight: 3
+**Settings groups:** Speed: 4, Flight: 3
 
-### Speed
+<details>
+<summary><strong>Speed</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| speed | Toggle | — | default: true |
-| horizontal-speed | Number | — | default: 10; min: 0 |
-| horizontal-speed-inside-blocks | Number | — | default: 5; min: 0 |
-| vertical-speed | Number | — | default: 6; min: 0 |
+- **speed** *(Toggle)* _( default: true )_
+- **horizontal-speed** *(Number)* _( default: 10; min: 0 )_
+- **horizontal-speed-inside-blocks** *(Number)* _( default: 5; min: 0 )_
+- **vertical-speed** *(Number)* _( default: 6; min: 0 )_
+
+</details>
 
 
-### Flight
+<details>
+<summary><strong>Flight</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| fall-speed | Number | — | default: 0; min: 0 |
-| anti-fly-kick | Toggle | — | default: true |
-| delay | Number | — | default: 40; min: 1 |
+- **fall-speed** *(Number)* _( default: 0; min: 0 )_
+- **anti-fly-kick** *(Toggle)* _( default: true )_
+- **delay** *(Number)* _( default: 40; min: 1 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -509,13 +537,14 @@ Fly through anything using boats | Tested on 1.21.11 paper, might not work on ol
 
 Kills people in a boat using funny packets. Patched in Minecraft 1.21.2
 
-**Settings:** General: 1
+**Settings groups:** General: 1
 
-### General
+<details>
+<summary><strong>General</strong> — 1 setting</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Height | Number | Height to use for boatKill | default: 111; min: 1; slider: 1,200 |
+- **Height** *(Number)* — Height to use for boatKill _( default: 111; min: 1; slider: 1,200 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -526,15 +555,16 @@ Kills people in a boat using funny packets. Patched in Minecraft 1.21.2
 
 Overflows data in a book's title to cause dupes and chunk bans. Credits to Thorioum! Only works in servers up to version 1.21, or Vanilla 1.21.1.
 
-**Settings:** Book And Quill Dupe works on server versions 1.20.6+: 3
+**Settings groups:** Book And Quill Dupe works on server versions 1.20.6+: 3
 
-### Book And Quill Dupe works on server versions 1.20.6+
+<details>
+<summary><strong>Book And Quill Dupe works on server versions 1.20.6+</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Disable on Disconnect | Toggle | Disables module on disconnecting | default: true |
-| dont-toss-inventory | Toggle | Use if you don't want to empty your inventory and just want to kick people in radius. | default: false |
-| create-chunk-ban | Toggle | Tosses the cursed book on the ground. | default: false |
+- **Disable on Disconnect** *(Toggle)* — Disables module on disconnecting _( default: true )_
+- **dont-toss-inventory** *(Toggle)* — Use if you don't want to empty your inventory and just want to kick people in radius. _( default: false )_
+- **create-chunk-ban** *(Toggle)* — Tosses the cursed book on the ground. _( default: false )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -545,13 +575,14 @@ Overflows data in a book's title to cause dupes and chunk bans. Credits to Thori
 
 Allows you to join servers with an exposed bungeecord backend. ONLY ENABLE THIS IF YOU ACTUALLY WANT TO JOIN A BUNGEESPOOFABLE SERVER!
 
-**Settings:** Credits to DAMcraft, maker of ServerSeeker.: 1
+**Settings groups:** Credits to DAMcraft, maker of ServerSeeker.: 1
 
-### Credits to DAMcraft, maker of ServerSeeker.
+<details>
+<summary><strong>Credits to DAMcraft, maker of ServerSeeker.</strong> — 1 setting</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| spoofed-address | Text | The spoofed IP address that will be sent to the server. | default: "127.0.0.1" |
+- **spoofed-address** *(Text)* — The spoofed IP address that will be sent to the server. _( default: "127.0.0.1" )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -562,14 +593,15 @@ Allows you to join servers with an exposed bungeecord backend. ONLY ENABLE THIS 
 
 Turns your crossbow into a machine gun. Hold right click to activate! Thank you to agreed!
 
-**Settings:** General: 2
+**Settings groups:** General: 2
 
-### General
+<details>
+<summary><strong>General</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| delay | Number | Delay between shots (in ticks) | default: 0; min: 0 |
-| correct-sequence | Toggle | Use correct sequence. | default: true |
+- **delay** *(Number)* — Delay between shots (in ticks) _( default: 0; min: 0 )_
+- **correct-sequence** *(Toggle)* — Use correct sequence. _( default: true )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -580,14 +612,15 @@ Turns your crossbow into a machine gun. Hold right click to activate! Thank you 
 
 Moves you down. Only made because Meteor still missing normal mode antikick.
 
-**Settings:** General: 2
+**Settings groups:** General: 2
 
-### General
+<details>
+<summary><strong>General</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| delay | Number | The amount of delay, in ticks, between movements | default: 20; slider: 0, 60 |
-| off-time | Number | The amount of delay, in ticks that you are moved down. | default: 3; slider: 0, 200 |
+- **delay** *(Number)* — The amount of delay, in ticks, between movements _( default: 20; slider: 0, 60 )_
+- **off-time** *(Number)* — The amount of delay, in ticks that you are moved down. _( default: 3; slider: 0, 200 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -598,15 +631,16 @@ Moves you down. Only made because Meteor still missing normal mode antikick.
 
 Works on PAPER servers. Free boat rides for people! It will be fun I promise.
 
-**Settings:** General: 3
+**Settings groups:** General: 3
 
-### General
+<details>
+<summary><strong>General</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Come home after the ride | Toggle | — | default: true |
-| Boat Rides for Friends | Toggle | — | default: true |
-| Distance | Number | — | default: 10; min: 1; slider: 1, 10 |
+- **Come home after the ride** *(Toggle)* _( default: true )_
+- **Boat Rides for Friends** *(Toggle)* _( default: true )_
+- **Distance** *(Number)* _( default: 10; min: 1; slider: 1, 10 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -617,45 +651,48 @@ Works on PAPER servers. Free boat rides for people! It will be fun I promise.
 
 Gives you super long arms. Lets you Mace Smash at long range in Paper servers.
 
-**Settings:** General: 12, Render: 6, Delay: 3
+**Settings groups:** General: 12, Render: 6, Delay: 3
 
-### General
+<details>
+<summary><strong>General</strong> — 12 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| swing arm | Toggle | — | default: true |
-| Home Teleport | Toggle | Brings you back home so you never knew you teleported. | default: true |
-| Compatibility Mode | Dropdown | Vanilla = 22 blocks reach, Paper = possible 99 blocks reach, able to send more packets | default: Mode.Vanilla |
-| Clip up | Toggle | Clips upward to do a Mace Smash and get around obstacles. There isn't enough packets for this in vanilla mode. | default: true |
-| # spam packets to send (VANILLA) | Number | How many packets to send before actual movements. | default: 4; min: 1; slider: 1,5 |
-| Max Distance (VANILLA) | Number | Maximum range. | default: 22.0; min: 1.0; slider: 1.0,22.0 |
-| # spam packets to send (PAPER) | Number | How many packets to send before actual movements. | default: 7; min: 1; slider: 1,10 |
-| Max Distance (PAPER) | Number | Maximum range. | default: 59.0; min: 1.0; slider: 1.0,99.0 |
-| Horizontal Offset | Number | How much to offset the player after teleports. | default: 0.05; min: 0.01 |
-| Y Offset | Number | How much to offset the player after teleports. | default: 0.01; min: 0.01 |
-| Only When Mace | Toggle | Only execute the reach attack if you are holding a mace and the target is not blocking. | default: false |
-| BoatNoclip skip collision check | Toggle | If BoatNoclip is on and you are in a boat skip collision checks for blocks. | default: true |
+- **swing arm** *(Toggle)* _( default: true )_
+- **Home Teleport** *(Toggle)* — Brings you back home so you never knew you teleported. _( default: true )_
+- **Compatibility Mode** *(Dropdown)* — Vanilla = 22 blocks reach, Paper = possible 99 blocks reach, able to send more packets _( default: Mode.Vanilla )_
+- **Clip up** *(Toggle)* — Clips upward to do a Mace Smash and get around obstacles. There isn't enough packets for this in vanilla mode. _( default: true )_
+- **# spam packets to send (VANILLA)** *(Number)* — How many packets to send before actual movements. _( default: 4; min: 1; slider: 1,5 )_
+- **Max Distance (VANILLA)** *(Number)* — Maximum range. _( default: 22.0; min: 1.0; slider: 1.0,22.0 )_
+- **# spam packets to send (PAPER)** *(Number)* — How many packets to send before actual movements. _( default: 7; min: 1; slider: 1,10 )_
+- **Max Distance (PAPER)** *(Number)* — Maximum range. _( default: 59.0; min: 1.0; slider: 1.0,99.0 )_
+- **Horizontal Offset** *(Number)* — How much to offset the player after teleports. _( default: 0.05; min: 0.01 )_
+- **Y Offset** *(Number)* — How much to offset the player after teleports. _( default: 0.01; min: 0.01 )_
+- **Only When Mace** *(Toggle)* — Only execute the reach attack if you are holding a mace and the target is not blocking. _( default: false )_
+- **BoatNoclip skip collision check** *(Toggle)* — If BoatNoclip is on and you are in a boat skip collision checks for blocks. _( default: true )_
 
-
-### Render
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Render Entity Box | Toggle | Render Box around target Entity. | default: true |
-| entity-side-color | Color | — | — |
-| entity-line-color | Color | — | — |
-| Render Block Box | Toggle | Render Box around target Block. | default: true |
-| block-side-color | Color | — | — |
-| block-line-color | Color | — | — |
+</details>
 
 
-### Delay
+<details>
+<summary><strong>Render</strong> — 6 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| mining-packet-delay | Number | Ticks between mining packets. | default: 5; min: 1 |
-| item-use-delay | Number | Ticks between item uses on blocks. | default: 5; min: 1 |
-| attack-delay | Number | Ticks between entity attacks. | default: 5; min: 1 |
+- **Render Entity Box** *(Toggle)* — Render Box around target Entity. _( default: true )_
+- **entity-side-color** *(Color)*
+- **entity-line-color** *(Color)*
+- **Render Block Box** *(Toggle)* — Render Box around target Block. _( default: true )_
+- **block-side-color** *(Color)*
+- **block-line-color** *(Color)*
+
+</details>
+
+
+<details>
+<summary><strong>Delay</strong> — 3 settings</summary>
+
+- **mining-packet-delay** *(Number)* — Ticks between mining packets. _( default: 5; min: 1 )_
+- **item-use-delay** *(Number)* — Ticks between item uses on blocks. _( default: 5; min: 1 )_
+- **attack-delay** *(Number)* — Ticks between entity attacks. _( default: 5; min: 1 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -666,16 +703,17 @@ Gives you super long arms. Lets you Mace Smash at long range in Paper servers.
 
 Automatically toggles Elytra on/off to conserve durability and auto-uses rockets maintaining flight.
 
-**Settings:** General: 4
+**Settings groups:** General: 4
 
-### General
+<details>
+<summary><strong>General</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| elytra-on-ticks | Number | Number of ticks to keep Elytra equipped (on). | default: 15; min: 1; slider: 1, 200 |
-| elytra-off-ticks | Number | Number of ticks to keep Elytra unequipped (off). | default: 2; min: 1; slider: 1, 200 |
-| auto-fire-rockets | Toggle | Number of ticks between rocket fires. | default: true |
-| time-between-rockets | Number | Number of ticks between rocket fires. | default: 40; min: 1; slider: 1, 200 |
+- **elytra-on-ticks** *(Number)* — Number of ticks to keep Elytra equipped (on). _( default: 15; min: 1; slider: 1, 200 )_
+- **elytra-off-ticks** *(Number)* — Number of ticks to keep Elytra unequipped (off). _( default: 2; min: 1; slider: 1, 200 )_
+- **auto-fire-rockets** *(Toggle)* — Number of ticks between rocket fires. _( default: true )_
+- **time-between-rockets** *(Number)* — Number of ticks between rocket fires. _( default: 40; min: 1; slider: 1, 200 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -686,17 +724,18 @@ Automatically toggles Elytra on/off to conserve durability and auto-uses rockets
 
 Swaps to a junk version of the same tool you are using to conserve durability of the good tool. Stone is recommended for junk tools. Supports Pickaxes, Axes, Shovels, Hoes, and Swords.
 
-**Settings:** General: 5
+**Settings groups:** General: 5
 
-### General
+<details>
+<summary><strong>General</strong> — 5 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Swap to Weakest Tool | Toggle | Swaps to the weakest tool on your hotbar of the same variety as what you are using. | default: true |
-| target-slot | Number | The hotbar slot to swap to when breaking blocks. | default: 1; min: 1; slider: 1, 9 |
-| swap-back | Toggle | Swap back to the original slot after a short delay. | default: true |
-| swap-back-delay | Number | Delay in ticks before swapping back to the previous slot. | default: 1; min: 1; slider: 1, 20 |
-| No swap on these blocks | Block list | If mining these blocks do not swap tools. | — |
+- **Swap to Weakest Tool** *(Toggle)* — Swaps to the weakest tool on your hotbar of the same variety as what you are using. _( default: true )_
+- **target-slot** *(Number)* — The hotbar slot to swap to when breaking blocks. _( default: 1; min: 1; slider: 1, 9 )_
+- **swap-back** *(Toggle)* — Swap back to the original slot after a short delay. _( default: true )_
+- **swap-back-delay** *(Number)* — Delay in ticks before swapping back to the previous slot. _( default: 1; min: 1; slider: 1, 20 )_
+- **No swap on these blocks** *(Block list)* — If mining these blocks do not swap tools.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -707,33 +746,35 @@ Swaps to a junk version of the same tool you are using to conserve durability of
 
 Sends packets to break blocks around you.
 
-**Settings:** General: 12, Render: 3
+**Settings groups:** General: 12, Render: 3
 
-### General
+<details>
+<summary><strong>General</strong> — 12 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Break Mode | Dropdown | the shape of the breaking | default: Modes.Sphere |
-| Only break Instamineable blocks | Toggle | Only breaks the Instamineable blocks | default: false |
-| List Mode | Dropdown | Whether to break or not break the block list. | default: listModes.blacklist |
-| Blocks to Skip | Block list | Skips instamining this block. | — |
-| Blocks to Break | Block list | Only instamine these blocks. | — |
-| Sphere Range | Number | Your Range, in blocks. | default: 5; slider: 1,5 |
-| Box Range | Number | Your Range, in blocks. | default: 4; slider: 1,4 |
-| Don't break below feet | Toggle | Don't target blocks below feet | default: true |
-| delay | Number | Delay in ticks between breaking blocks. | default: 0 |
-| max-blocks-per-tick | Number | Maximum blocks to try to break per tick. | default: 4; min: 1; slider: 1, 100 |
-| Swing Hand | Toggle | Do or Do Not swing hand when instamining. | default: true |
-| rotate | Toggle | Faces the blocks being mined server side. | default: true |
+- **Break Mode** *(Dropdown)* — the shape of the breaking _( default: Modes.Sphere )_
+- **Only break Instamineable blocks** *(Toggle)* — Only breaks the Instamineable blocks _( default: false )_
+- **List Mode** *(Dropdown)* — Whether to break or not break the block list. _( default: listModes.blacklist )_
+- **Blocks to Skip** *(Block list)* — Skips instamining this block.
+- **Blocks to Break** *(Block list)* — Only instamine these blocks.
+- **Sphere Range** *(Number)* — Your Range, in blocks. _( default: 5; slider: 1,5 )_
+- **Box Range** *(Number)* — Your Range, in blocks. _( default: 4; slider: 1,4 )_
+- **Don't break below feet** *(Toggle)* — Don't target blocks below feet _( default: true )_
+- **delay** *(Number)* — Delay in ticks between breaking blocks. _( default: 0 )_
+- **max-blocks-per-tick** *(Number)* — Maximum blocks to try to break per tick. _( default: 4; min: 1; slider: 1, 100 )_
+- **Swing Hand** *(Toggle)* — Do or Do Not swing hand when instamining. _( default: true )_
+- **rotate** *(Toggle)* — Faces the blocks being mined server side. _( default: true )_
+
+</details>
 
 
-### Render
+<details>
+<summary><strong>Render</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| nuke-block-mode | Dropdown | How the shapes for broken blocks are rendered. | default: ShapeMode.Both |
-| side-color | Color | The side color of the target block rendering. | — |
-| line-color | Color | The line color of the target block rendering. | — |
+- **nuke-block-mode** *(Dropdown)* — How the shapes for broken blocks are rendered. _( default: ShapeMode.Both )_
+- **side-color** *(Color)* — The side color of the target block rendering.
+- **line-color** *(Color)* — The line color of the target block rendering.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -744,24 +785,25 @@ Sends packets to break blocks around you.
 
 Makes you safe by building box.
 
-**Settings:** General: 12
+**Settings groups:** General: 12
 
-### General
+<details>
+<summary><strong>General</strong> — 12 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| mode | Dropdown | the shape of the safety box | default: Modes.Sphere |
-| Blocks to not use | Block list | Do not use these blocks for building. | — |
-| Sphere Range | Number | Your Range, in blocks. | default: 1; slider: 1,5 |
-| Box Range | Number | Your Range, in blocks. | default: 1; slider: 1,4 |
-| Blocks per Tick | Number | How many blocks to place per tick. | default: 4; slider: 1,10 |
-| TickDelay | Number | Delays placement by this many ticks. | default: 1; slider: 0, 10 |
-| Rotate Player | Toggle | Rotates the player to the direction of the blocks being placed. | default: true |
-| Swing Arm | Toggle | Swings arm or not. | default: true |
-| Always choose hardest block | Toggle | Always chooses the hardest block even if you are already holding a valid block. | default: true |
-| Toggle on blocks placed | Toggle | Toggles module when all blocks have been attempted to be placed once. | default: true |
-| Center player | Toggle | Centers the player or not. | default: true |
-| Sneak on slabs | Toggle | Makes the player shorter so you can safety box properly when standing on a slab. | default: true |
+- **mode** *(Dropdown)* — the shape of the safety box _( default: Modes.Sphere )_
+- **Blocks to not use** *(Block list)* — Do not use these blocks for building.
+- **Sphere Range** *(Number)* — Your Range, in blocks. _( default: 1; slider: 1,5 )_
+- **Box Range** *(Number)* — Your Range, in blocks. _( default: 1; slider: 1,4 )_
+- **Blocks per Tick** *(Number)* — How many blocks to place per tick. _( default: 4; slider: 1,10 )_
+- **TickDelay** *(Number)* — Delays placement by this many ticks. _( default: 1; slider: 0, 10 )_
+- **Rotate Player** *(Toggle)* — Rotates the player to the direction of the blocks being placed. _( default: true )_
+- **Swing Arm** *(Toggle)* — Swings arm or not. _( default: true )_
+- **Always choose hardest block** *(Toggle)* — Always chooses the hardest block even if you are already holding a valid block. _( default: true )_
+- **Toggle on blocks placed** *(Toggle)* — Toggles module when all blocks have been attempted to be placed once. _( default: true )_
+- **Center player** *(Toggle)* — Centers the player or not. _( default: true )_
+- **Sneak on slabs** *(Toggle)* — Makes the player shorter so you can safety box properly when standing on a slab. _( default: true )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -772,13 +814,14 @@ Makes you safe by building box.
 
 Sucks up items from a very far distance using hunger points. Only works well for items on the same Y level. Only works in Vanilla.
 
-**Settings:** General: 1
+**Settings groups:** General: 1
 
-### General
+<details>
+<summary><strong>General</strong> — 1 setting</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Multiplier | Number | Higher values make success more likely at the cost of more hunger. | default: 90; min: 1; slider: 1,150 |
+- **Multiplier** *(Number)* — Higher values make success more likely at the cost of more hunger. _( default: 90; min: 1; slider: 1,150 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -789,13 +832,14 @@ Sucks up items from a very far distance using hunger points. Only works well for
 
 Modifies the direction of the knockback that you inflict. Requires you to be sprinting or using a knockback enchanted item.
 
-**Settings:** General: 1
+**Settings groups:** General: 1
 
-### General
+<details>
+<summary><strong>General</strong> — 1 setting</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Direction | Dropdown | Direction of the Knockback that is inflicted | default: directionMode.TowardSelf |
+- **Direction** *(Dropdown)* — Direction of the Knockback that is inflicted _( default: directionMode.TowardSelf )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -806,52 +850,56 @@ Modifies the direction of the knockback that you inflict. Requires you to be spr
 
 Places lava buckets around you repeatedly.
 
-**Settings:** General: 8, FIRE Options: 6, LAVA Options: 4, BurnEverything Options: 4
+**Settings groups:** General: 8, FIRE Options: 6, LAVA Options: 4, BurnEverything Options: 4
 
-### General
+<details>
+<summary><strong>General</strong> — 8 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| mode | Dropdown | Selects the mode for placing around entities - Lava or Fire. | default: Mode.LAVA |
-| fire-mode | Dropdown | Selects the fire mode for placing fire - Flint and Steel or Fire Charge. | default: FireMode.FLINT_AND_STEEL |
-| entities | Entity list | Entities to Lava. | — |
-| Lava/Burn Friends | Toggle | Lava bucket your friends too | default: false |
-| range | Number | Lava/Fire placement range. | default: 6; min: 2; slider: 2, 10 |
-| Dont Burn Range | Number | Range around player to not burn. | default: 3; min: 0; slider: 0, 10 |
-| Max Targets | Number | Maximum targets to lava at a time | default: 6; min: 1 |
-| pause-on-lag | Toggle | Pauses if the server is lagging. | default: true |
+- **mode** *(Dropdown)* — Selects the mode for placing around entities - Lava or Fire. _( default: Mode.LAVA )_
+- **fire-mode** *(Dropdown)* — Selects the fire mode for placing fire - Flint and Steel or Fire Charge. _( default: FireMode.FLINT_AND_STEEL )_
+- **entities** *(Entity list)* — Entities to Lava.
+- **Lava/Burn Friends** *(Toggle)* — Lava bucket your friends too _( default: false )_
+- **range** *(Number)* — Lava/Fire placement range. _( default: 6; min: 2; slider: 2, 10 )_
+- **Dont Burn Range** *(Number)* — Range around player to not burn. _( default: 3; min: 0; slider: 0, 10 )_
+- **Max Targets** *(Number)* — Maximum targets to lava at a time _( default: 6; min: 1 )_
+- **pause-on-lag** *(Toggle)* — Pauses if the server is lagging. _( default: true )_
 
-
-### FIRE Options
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| No Burn Already Burning | Toggle | Do not burn already burning entities | default: true |
-| Fire Placement Tick Delay | Number | Tick Delay for fire placement | default: 0; min: 0 |
-| Extinguish Fire | Toggle | extinguish fire after placing | default: true |
-| Extinguish Fire Tick Delay | Number | Tick Delay for Extinguish Fire | default: 5; min: 0 |
-| No Rotations | Toggle | do not rotate to the target to burn them | default: true |
-| Ignore Walls | Toggle | burn things through walls | default: true |
+</details>
 
 
-### LAVA Options
+<details>
+<summary><strong>FIRE Options</strong> — 6 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| No Lava Already Burning | Toggle | Do not Lava already burning entities | default: false |
-| Lava Placement Tick Delay | Number | Tick Delay for lava placement | default: 0; min: 0 |
-| Pickup Lava | Toggle | pickup lava after placing | default: true |
-| Lava Pickup Tick Delay | Number | Tick Delay for lava pickup | default: 2; min: 0 |
+- **No Burn Already Burning** *(Toggle)* — Do not burn already burning entities _( default: true )_
+- **Fire Placement Tick Delay** *(Number)* — Tick Delay for fire placement _( default: 0; min: 0 )_
+- **Extinguish Fire** *(Toggle)* — extinguish fire after placing _( default: true )_
+- **Extinguish Fire Tick Delay** *(Number)* — Tick Delay for Extinguish Fire _( default: 5; min: 0 )_
+- **No Rotations** *(Toggle)* — do not rotate to the target to burn them _( default: true )_
+- **Ignore Walls** *(Toggle)* — burn things through walls _( default: true )_
+
+</details>
 
 
-### BurnEverything Options
+<details>
+<summary><strong>LAVA Options</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Lava/Burn-Everything | Toggle | Lava or set fire to all the blocks. Creative mode recommended. | default: false |
-| Target Flammable Only | Toggle | Lava or set fire to only the flammable blocks. | default: true |
-| Burn Only Above Player Y Level | Toggle | Lava or set fire to only the blocks above your Y level. | default: true |
-| Blocks to Skip | Block list | Skips burning these blocks. | — |
+- **No Lava Already Burning** *(Toggle)* — Do not Lava already burning entities _( default: false )_
+- **Lava Placement Tick Delay** *(Number)* — Tick Delay for lava placement _( default: 0; min: 0 )_
+- **Pickup Lava** *(Toggle)* — pickup lava after placing _( default: true )_
+- **Lava Pickup Tick Delay** *(Number)* — Tick Delay for lava pickup _( default: 2; min: 0 )_
+
+</details>
+
+
+<details>
+<summary><strong>BurnEverything Options</strong> — 4 settings</summary>
+
+- **Lava/Burn-Everything** *(Toggle)* — Lava or set fire to all the blocks. Creative mode recommended. _( default: false )_
+- **Target Flammable Only** *(Toggle)* — Lava or set fire to only the flammable blocks. _( default: true )_
+- **Burn Only Above Player Y Level** *(Toggle)* — Lava or set fire to only the blocks above your Y level. _( default: true )_
+- **Blocks to Skip** *(Block list)* — Skips burning these blocks.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -873,28 +921,30 @@ No exposed settings were found in this module.
 
 Makes the Mace powerful when swung. Can also bypass totem usage.
 
-**Settings:** Values higher than 22fall/4spam only work on Paper/Spigot: 7, Totem Bypass (PAPER ONLY): 3
+**Settings groups:** Values higher than 22fall/4spam only work on Paper/Spigot: 7, Totem Bypass (PAPER ONLY): 3
 
-### Values higher than 22fall/4spam only work on Paper/Spigot
+<details>
+<summary><strong>Values higher than 22fall/4spam only work on Paper/Spigot</strong> — 7 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| swing arm | Toggle | — | default: true |
-| Disable When Blocked | Toggle | Does not send movement packets if the attack was blocked. (prevents death) | default: true |
-| Fall height | Number | Simulates a fall from this distance | default: 22; min: 1; max: 169; slider: 1, 169 |
-| # spam packets | Number | 4 required for max vanilla teleport of 22 blocks. 10 blocks distance per packet allowed in Paper. | default: 4; min: 1; slider: 1,17 |
-| Use Offset | Toggle | Attempts to prevent fall damage even on packet hiccups. | default: true |
-| Horizontal Offset | Number | How much to offset the player after teleports. | default: 0.05; min: 0 |
-| Y Offset | Number | You need some of this to prevent death. | default: 0.01; min: 0 |
+- **swing arm** *(Toggle)* _( default: true )_
+- **Disable When Blocked** *(Toggle)* — Does not send movement packets if the attack was blocked. (prevents death) _( default: true )_
+- **Fall height** *(Number)* — Simulates a fall from this distance _( default: 22; min: 1; max: 169; slider: 1, 169 )_
+- **# spam packets** *(Number)* — 4 required for max vanilla teleport of 22 blocks. 10 blocks distance per packet allowed in Paper. _( default: 4; min: 1; slider: 1,17 )_
+- **Use Offset** *(Toggle)* — Attempts to prevent fall damage even on packet hiccups. _( default: true )_
+- **Horizontal Offset** *(Number)* — How much to offset the player after teleports. _( default: 0.05; min: 0 )_
+- **Y Offset** *(Number)* — You need some of this to prevent death. _( default: 0.01; min: 0 )_
+
+</details>
 
 
-### Totem Bypass (PAPER ONLY)
+<details>
+<summary><strong>Totem Bypass (PAPER ONLY)</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Bypass totems | Toggle | Max ~9 spam packets for this to work. Settings example: 49 fall height, 8 spam packet, 3 attack, 20 height increase. | default: false |
-| # of Attacks | Number | This many attacks. | default: 3; min: 0; slider: 1, 3 |
-| Height Increase | Number | Blocks distance to increase from the last attack | default: 9; min: 1; max: 100; slider: 1, 100 |
+- **Bypass totems** *(Toggle)* — Max ~9 spam packets for this to work. Settings example: 49 fall height, 8 spam packet, 3 attack, 20 height increase. _( default: false )_
+- **# of Attacks** *(Number)* — This many attacks. _( default: 3; min: 0; slider: 1, 3 )_
+- **Height Increase** *(Number)* — Blocks distance to increase from the last attack _( default: 9; min: 1; max: 100; slider: 1, 100 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -905,13 +955,14 @@ Makes the Mace powerful when swung. Can also bypass totem usage.
 
 Uses an item multiple times per item use
 
-**Settings:** Rate: 1
+**Settings groups:** Rate: 1
 
-### Rate
+<details>
+<summary><strong>Rate</strong> — 1 setting</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Extra uses per use | Number | Amount of extra uses per use | default: 1; min: 1 |
+- **Extra uses per use** *(Number)* — Amount of extra uses per use _( default: 1; min: 1 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -922,16 +973,17 @@ Uses an item multiple times per item use
 
 Allows you to delay certain packets.
 
-**Settings:** General: 4
+**Settings groups:** General: 4
 
-### General
+<details>
+<summary><strong>General</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| SEND-packets | Packet list | Client-to-server packets to cancel. | — |
-| RECEIVE-packets | Packet list | Server-to-client packets to cancel. | — |
-| SEND delay (ticks) | Number | The amount of ticks before packet is sent. | default: 0; min: 0; slider: 0,100 |
-| RECEIVE delay (ticks) | Number | The amount of ticks before packet is received. | default: 0; min: 0; slider: 0,100 |
+- **SEND-packets** *(Packet list)* — Client-to-server packets to cancel.
+- **RECEIVE-packets** *(Packet list)* — Server-to-client packets to cancel.
+- **SEND delay (ticks)** *(Number)* — The amount of ticks before packet is sent. _( default: 0; min: 0; slider: 0,100 )_
+- **RECEIVE delay (ticks)** *(Number)* — The amount of ticks before packet is received. _( default: 0; min: 0; slider: 0,100 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -942,41 +994,44 @@ Allows you to delay certain packets.
 
 Plays an alarm sounds when a player joins or is now in render distance.
 
-**Settings:** General: 2, Player Joining Server: 7, Player Entering Render Distance: 8
+**Settings groups:** General: 2, Player Joining Server: 7, Player Entering Render Distance: 8
 
-### General
+<details>
+<summary><strong>General</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Alarm on Player in Render Distance | Toggle | rings alarms when player enters render distance | default: true |
-| Alarm on Player Joining Server | Toggle | rings alarms when player joins server | default: true |
+- **Alarm on Player in Render Distance** *(Toggle)* — rings alarms when player enters render distance _( default: true )_
+- **Alarm on Player Joining Server** *(Toggle)* — rings alarms when player joins server _( default: true )_
 
-
-### Player Joining Server
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Use Names List | Toggle | Watch out for these people | default: false |
-| Names To Watch Out For | Text list | Text lines to display | — |
-| Amount Of Rings | Number | How many times the alarm will ring when someone joins. | default: 5; min: 1; slider: 1, 10 |
-| Delay Between Rings (ticks) | Number | The delay between rings (in ticks). | default: 20; min: 1; slider: 1, 100 |
-| Volume | Number | The volume of the sound. | default: 1.0; slider: 0.0, 1.0 |
-| Pitch | Number | The pitch of the sound. | default: 1.0; slider: 0.5, 2.0 |
-| Sound to play (pick one) | Sound list | The sound to play when a player joins. Just pick one. | — |
+</details>
 
 
-### Player Entering Render Distance
+<details>
+<summary><strong>Player Joining Server</strong> — 7 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Text Notification | Toggle | Puts a notification in chat about who came into render distance. | default: true |
-| Use Names List | Toggle | Watch out for these people | default: false |
-| Names To Watch Out For | Text list | Text lines to display | — |
-| Amount Of Rings | Number | How many times the alarm will ring when someone joins. | default: 2; min: 1; slider: 1, 10 |
-| Delay Between Rings (ticks) | Number | The delay between rings (in ticks). | default: 20; min: 1; slider: 1, 100 |
-| Volume | Number | The volume of the sound. | default: 1.0; slider: 0.0, 1.0 |
-| Pitch | Number | The pitch of the sound. | default: 1.0; slider: 0.5, 2.0 |
-| Sound to play (pick one) | Sound list | The sound to play when a player joins. Just pick one. | — |
+- **Use Names List** *(Toggle)* — Watch out for these people _( default: false )_
+- **Names To Watch Out For** *(Text list)* — Text lines to display
+- **Amount Of Rings** *(Number)* — How many times the alarm will ring when someone joins. _( default: 5; min: 1; slider: 1, 10 )_
+- **Delay Between Rings (ticks)** *(Number)* — The delay between rings (in ticks). _( default: 20; min: 1; slider: 1, 100 )_
+- **Volume** *(Number)* — The volume of the sound. _( default: 1.0; slider: 0.0, 1.0 )_
+- **Pitch** *(Number)* — The pitch of the sound. _( default: 1.0; slider: 0.5, 2.0 )_
+- **Sound to play (pick one)** *(Sound list)* — The sound to play when a player joins. Just pick one.
+
+</details>
+
+
+<details>
+<summary><strong>Player Entering Render Distance</strong> — 8 settings</summary>
+
+- **Text Notification** *(Toggle)* — Puts a notification in chat about who came into render distance. _( default: true )_
+- **Use Names List** *(Toggle)* — Watch out for these people _( default: false )_
+- **Names To Watch Out For** *(Text list)* — Text lines to display
+- **Amount Of Rings** *(Number)* — How many times the alarm will ring when someone joins. _( default: 2; min: 1; slider: 1, 10 )_
+- **Delay Between Rings (ticks)** *(Number)* — The delay between rings (in ticks). _( default: 20; min: 1; slider: 1, 100 )_
+- **Volume** *(Number)* — The volume of the sound. _( default: 1.0; slider: 0.0, 1.0 )_
+- **Pitch** *(Number)* — The pitch of the sound. _( default: 1.0; slider: 0.5, 2.0 )_
+- **Sound to play (pick one)** *(Sound list)* — The sound to play when a player joins. Just pick one.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -998,43 +1053,47 @@ No exposed settings were found in this module.
 
 Teleport to entities to launch a projectile at them with high velocity. Works best on Paper servers.
 
-**Settings:** General: 3, Targeting: 2, Teleport Options: 6, Bow Options: 2
+**Settings groups:** General: 3, Targeting: 2, Teleport Options: 6, Bow Options: 2
 
-### General
+<details>
+<summary><strong>General</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| projectile-items | Item list | Which items to apply extra velocity to. | — |
-| interact-amount | Number | — | default: 1; min: 0 |
-| BoatNoclip skip collision check | Toggle | If BoatNoclip is on and you are in a boat skip collision checks for blocks. | default: true |
+- **projectile-items** *(Item list)* — Which items to apply extra velocity to.
+- **interact-amount** *(Number)* _( default: 1; min: 0 )_
+- **BoatNoclip skip collision check** *(Toggle)* — If BoatNoclip is on and you are in a boat skip collision checks for blocks. _( default: true )_
 
-
-### Targeting
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| entities | Entity list | Entities to target. | default: EntityType.PLAYER |
-| Attack Friends | Toggle | — | default: false |
+</details>
 
 
-### Teleport Options
+<details>
+<summary><strong>Targeting</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| # spam packets | Number | — | default: 8; min: 0 |
-| teleport-height | Number | Teleport you up to this high for increased velocity for projectiles. | default: 60.0; min: 5.0 |
-| max-distance | Number | Teleport you up to this far to targets. | default: 60.0; min: 5.0 |
-| Above target offset | Number | Offset you this much above the target. | default: 0.01; min: 0 |
-| Horizontal Offset | Number | Offset you this much from the start position. | default: 0.05; min: 0.001 |
-| Y Offset | Number | Offset you this much from the start position. | default: 0.01; min: 0.001 |
+- **entities** *(Entity list)* — Entities to target. _( default: EntityType.PLAYER )_
+- **Attack Friends** *(Toggle)* _( default: false )_
+
+</details>
 
 
-### Bow Options
+<details>
+<summary><strong>Teleport Options</strong> — 6 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Bow Machinegun | Toggle | Automatically fires arrows while holding bow. | default: true |
-| charge-ticks | Number | Ticks to charge bow before firing. | default: 4; min: 4; slider: 4,60 |
+- **# spam packets** *(Number)* _( default: 8; min: 0 )_
+- **teleport-height** *(Number)* — Teleport you up to this high for increased velocity for projectiles. _( default: 60.0; min: 5.0 )_
+- **max-distance** *(Number)* — Teleport you up to this far to targets. _( default: 60.0; min: 5.0 )_
+- **Above target offset** *(Number)* — Offset you this much above the target. _( default: 0.01; min: 0 )_
+- **Horizontal Offset** *(Number)* — Offset you this much from the start position. _( default: 0.05; min: 0.001 )_
+- **Y Offset** *(Number)* — Offset you this much from the start position. _( default: 0.01; min: 0.001 )_
+
+</details>
+
+
+<details>
+<summary><strong>Bow Options</strong> — 2 settings</summary>
+
+- **Bow Machinegun** *(Toggle)* — Automatically fires arrows while holding bow. _( default: true )_
+- **charge-ticks** *(Number)* — Ticks to charge bow before firing. _( default: 4; min: 4; slider: 4,60 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1045,47 +1104,51 @@ Teleport to entities to launch a projectile at them with high velocity. Works be
 
 Teleports backward on item use (pearl/potion) to safe furthest position.
 
-**Settings:** Legacy Mode (Servers 1.20.6 and below): 2, General: 4, Teleport Options: 9, Bow Options: 2
+**Settings groups:** Legacy Mode (Servers 1.20.6 and below): 2, General: 4, Teleport Options: 9, Bow Options: 2
 
-### Legacy Mode (Servers 1.20.6 and below)
+<details>
+<summary><strong>Legacy Mode (Servers 1.20.6 and below)</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Legacy Mode | Toggle | Original jitter based BowInstaKill that consumes hunger. DOES NOT WORK ON ALL PAPER SERVERS. May work on super old Paper versions. | default: false |
-| Multiplier | Number | Higher values make success more likely at the cost of more hunger. | default: 90; min: 1; slider: 1,300 |
+- **Legacy Mode** *(Toggle)* — Original jitter based BowInstaKill that consumes hunger. DOES NOT WORK ON ALL PAPER SERVERS. May work on super old Paper versions. _( default: false )_
+- **Multiplier** *(Number)* — Higher values make success more likely at the cost of more hunger. _( default: 90; min: 1; slider: 1,300 )_
 
-
-### General
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| TP Mode | Dropdown | Send you backwards or forward for the extra velocity. | default: tpMode.Reverse |
-| Compatibility Mode | Dropdown | Vanilla = 22 blocks, Paper = more blocks | default: Mode.Vanilla |
-| projectile-items | Item list | Which items to apply extra velocity to. | — |
-| BoatNoclip skip collision check | Toggle | If BoatNoclip is on and you are in a boat skip collision checks for blocks. | default: true |
+</details>
 
 
-### Teleport Options
+<details>
+<summary><strong>General</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Min Distance | Number | The teleport is only valid if it's this far away. | default: 2.0; min: 0.5; slider: 0.5,21.9 |
-| # spam packets (VANILLA) | Number | — | default: 4; min: 1; slider: 1,5 |
-| Max Distance (VANILLA) | Number | — | default: 21.9; min: 1.0; slider: 1.0,21.9 |
-| # spam packets (PAPER) | Number | — | default: 15; min: 1; slider: 1,17 |
-| Max Distance (PAPER) | Number | — | default: 149.0; min: 1.0; slider: 1.0,169.0 |
-| Horizontal Offset | Number | Offset you this much from the home position. | default: 0.05; min: 0 |
-| Y Offset | Number | Offset you this much from the home position. | default: 0.001; min: 0 |
-| Horizontal Fallback Direction | Toggle | Use flat horizontal reverse if angled fails (ceiling/floor scenarios). Use forward teleport if reverse fails and vice/versa. | default: true |
-| Opposite Fallback Direction | Toggle | Use forward teleport if reverse fails and vice/versa. | default: true |
+- **TP Mode** *(Dropdown)* — Send you backwards or forward for the extra velocity. _( default: tpMode.Reverse )_
+- **Compatibility Mode** *(Dropdown)* — Vanilla = 22 blocks, Paper = more blocks _( default: Mode.Vanilla )_
+- **projectile-items** *(Item list)* — Which items to apply extra velocity to.
+- **BoatNoclip skip collision check** *(Toggle)* — If BoatNoclip is on and you are in a boat skip collision checks for blocks. _( default: true )_
+
+</details>
 
 
-### Bow Options
+<details>
+<summary><strong>Teleport Options</strong> — 9 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Bow Machinegun | Toggle | Automatically fires arrows while holding bow. | default: true |
-| charge-ticks | Number | Ticks to charge bow before firing. More ticks adds a little velocity. | default: 20; min: 4; slider: 4,60 |
+- **Min Distance** *(Number)* — The teleport is only valid if it's this far away. _( default: 2.0; min: 0.5; slider: 0.5,21.9 )_
+- **# spam packets (VANILLA)** *(Number)* _( default: 4; min: 1; slider: 1,5 )_
+- **Max Distance (VANILLA)** *(Number)* _( default: 21.9; min: 1.0; slider: 1.0,21.9 )_
+- **# spam packets (PAPER)** *(Number)* _( default: 15; min: 1; slider: 1,17 )_
+- **Max Distance (PAPER)** *(Number)* _( default: 149.0; min: 1.0; slider: 1.0,169.0 )_
+- **Horizontal Offset** *(Number)* — Offset you this much from the home position. _( default: 0.05; min: 0 )_
+- **Y Offset** *(Number)* — Offset you this much from the home position. _( default: 0.001; min: 0 )_
+- **Horizontal Fallback Direction** *(Toggle)* — Use flat horizontal reverse if angled fails (ceiling/floor scenarios). Use forward teleport if reverse fails and vice/versa. _( default: true )_
+- **Opposite Fallback Direction** *(Toggle)* — Use forward teleport if reverse fails and vice/versa. _( default: true )_
+
+</details>
+
+
+<details>
+<summary><strong>Bow Options</strong> — 2 settings</summary>
+
+- **Bow Machinegun** *(Toggle)* — Automatically fires arrows while holding bow. _( default: true )_
+- **charge-ticks** *(Number)* — Ticks to charge bow before firing. More ticks adds a little velocity. _( default: 20; min: 4; slider: 4,60 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1096,50 +1159,53 @@ Teleports backward on item use (pearl/potion) to safe furthest position.
 
 Breaks redstone, to keep you safe when placing TNT.
 
-**Settings:** General: 14, Render: 8, AutoTool: 4
+**Settings groups:** General: 14, Render: 8, AutoTool: 4
 
-### General
+<details>
+<summary><strong>General</strong> — 14 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| shape | Dropdown | The shape of nuking algorithm. | default: Shape.Sphere |
-| mode | Dropdown | The way the blocks are broken. | default: Mode.All |
-| range | Number | The break range. | default: 4; min: 0 |
-| up | Number | The break range. | default: 1; min: 0 |
-| down | Number | The break range. | default: 1; min: 0 |
-| left | Number | The break range. | default: 1; min: 0 |
-| right | Number | The break range. | default: 1; min: 0 |
-| forward | Number | The break range. | default: 1; min: 0 |
-| back | Number | The break range. | default: 1; min: 0 |
-| delay | Number | Delay in ticks between breaking blocks. | default: 0 |
-| max-blocks-per-tick | Number | Maximum blocks to try to break per tick. Useful when insta mining. | default: 1; min: 1; slider: 1, 6 |
-| sort-mode | Dropdown | The blocks you want to mine first. | — |
-| swing-hand | Toggle | Swing hand client side. | default: true |
-| blocks | Block list | Blocks to remove. | — |
+- **shape** *(Dropdown)* — The shape of nuking algorithm. _( default: Shape.Sphere )_
+- **mode** *(Dropdown)* — The way the blocks are broken. _( default: Mode.All )_
+- **range** *(Number)* — The break range. _( default: 4; min: 0 )_
+- **up** *(Number)* — The break range. _( default: 1; min: 0 )_
+- **down** *(Number)* — The break range. _( default: 1; min: 0 )_
+- **left** *(Number)* — The break range. _( default: 1; min: 0 )_
+- **right** *(Number)* — The break range. _( default: 1; min: 0 )_
+- **forward** *(Number)* — The break range. _( default: 1; min: 0 )_
+- **back** *(Number)* — The break range. _( default: 1; min: 0 )_
+- **delay** *(Number)* — Delay in ticks between breaking blocks. _( default: 0 )_
+- **max-blocks-per-tick** *(Number)* — Maximum blocks to try to break per tick. Useful when insta mining. _( default: 1; min: 1; slider: 1, 6 )_
+- **sort-mode** *(Dropdown)* — The blocks you want to mine first.
+- **swing-hand** *(Toggle)* — Swing hand client side. _( default: true )_
+- **blocks** *(Block list)* — Blocks to remove.
 
-
-### Render
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| bounding-box | Toggle | Enable rendering bounding box for Cube and Uniform Cube. | default: true |
-| nuke-box-mode | Dropdown | How the shape for the bounding box is rendered. | default: ShapeMode.Lines |
-| side-color | Color | The side color of the bounding box. | — |
-| line-color | Color | The line color of the bounding box. | — |
-| broken-blocks | Toggle | Enable rendering bounding box for Cube and Uniform Cube. | default: true |
-| nuke-block-mode | Dropdown | How the shapes for broken blocks are rendered. | default: ShapeMode.Both |
-| side-color | Color | The side color of the target block rendering. | — |
-| line-color | Color | The line color of the target block rendering. | — |
+</details>
 
 
-### AutoTool
+<details>
+<summary><strong>Render</strong> — 8 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| prefer | Dropdown | Either to prefer Silk Touch, Fortune, or none. | default: EnchantPreference.None |
-| anti-break | Toggle | Stops you from breaking your tool. | default: false |
-| anti-break-percentage | Number | The durability percentage to stop using a tool. | default: 10; range: 1, 100; slider: 1, 100 |
-| switch-back | Toggle | Switches your hand to whatever was selected when releasing your attack key. | default: false |
+- **bounding-box** *(Toggle)* — Enable rendering bounding box for Cube and Uniform Cube. _( default: true )_
+- **nuke-box-mode** *(Dropdown)* — How the shape for the bounding box is rendered. _( default: ShapeMode.Lines )_
+- **side-color** *(Color)* — The side color of the bounding box.
+- **line-color** *(Color)* — The line color of the bounding box.
+- **broken-blocks** *(Toggle)* — Enable rendering bounding box for Cube and Uniform Cube. _( default: true )_
+- **nuke-block-mode** *(Dropdown)* — How the shapes for broken blocks are rendered. _( default: ShapeMode.Both )_
+- **side-color** *(Color)* — The side color of the target block rendering.
+- **line-color** *(Color)* — The line color of the target block rendering.
+
+</details>
+
+
+<details>
+<summary><strong>AutoTool</strong> — 4 settings</summary>
+
+- **prefer** *(Dropdown)* — Either to prefer Silk Touch, Fortune, or none. _( default: EnchantPreference.None )_
+- **anti-break** *(Toggle)* — Stops you from breaking your tool. _( default: false )_
+- **anti-break-percentage** *(Number)* — The durability percentage to stop using a tool. _( default: 10; range: 1, 100; slider: 1, 100 )_
+- **switch-back** *(Toggle)* — Switches your hand to whatever was selected when releasing your attack key. _( default: false )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1150,25 +1216,27 @@ Breaks redstone, to keep you safe when placing TNT.
 
 Access your enderchest anywhere and move freely while it is open.
 
-**Settings:** EnderChest GUI: 4, RemoteEnderChest: 3
+**Settings groups:** EnderChest GUI: 4, RemoteEnderChest: 3
 
-### EnderChest GUI
+<details>
+<summary><strong>EnderChest GUI</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| hide-screen | Toggle | Ender Chest gui is hidden unless holding GUI Key. | default: true |
-| cancel CloseScreenS2CPacket | Toggle | Cancels CloseScreenS2CPacket when using ender chest. May make the GUI stay open more reliably. | default: true |
-| screen-x | Number | X offset for ender chest screen. | default: 0; slider: 0, 1024 |
-| screen-y | Number | Y offset for ender chest screen. | default: 0; slider: 0, 1024 |
+- **hide-screen** *(Toggle)* — Ender Chest gui is hidden unless holding GUI Key. _( default: true )_
+- **cancel CloseScreenS2CPacket** *(Toggle)* — Cancels CloseScreenS2CPacket when using ender chest. May make the GUI stay open more reliably. _( default: true )_
+- **screen-x** *(Number)* — X offset for ender chest screen. _( default: 0; slider: 0, 1024 )_
+- **screen-y** *(Number)* — Y offset for ender chest screen. _( default: 0; slider: 0, 1024 )_
+
+</details>
 
 
-### RemoteEnderChest
+<details>
+<summary><strong>RemoteEnderChest</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Left Mouse button cooldown. | Number | Restricts button usage to once every this many ticks | default: 0; min: 0 |
-| Right Mouse button cooldown. | Number | Restricts button usage to once every this many ticks | default: 5; min: 0 |
-| allow-airplace | Toggle | Place blocks at the end of your reach when aiming at the air and GUI is open. | default: false |
+- **Left Mouse button cooldown.** *(Number)* — Restricts button usage to once every this many ticks _( default: 0; min: 0 )_
+- **Right Mouse button cooldown.** *(Number)* — Restricts button usage to once every this many ticks _( default: 5; min: 0 )_
+- **allow-airplace** *(Toggle)* — Place blocks at the end of your reach when aiming at the air and GUI is open. _( default: false )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1179,13 +1247,14 @@ Access your enderchest anywhere and move freely while it is open.
 
 ShulkerDupe only works in vanilla, forge, and fabric servers version 1.19 and below.
 
-**Settings:** AutoTool: 1
+**Settings groups:** AutoTool: 1
 
-### AutoTool
+<details>
+<summary><strong>AutoTool</strong> — 1 setting</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| UsePickaxeWhenDupe | Toggle | Uses Pickaxe when breaking shulker. | default: true |
+- **UsePickaxeWhenDupe** *(Toggle)* — Uses Pickaxe when breaking shulker. _( default: true )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1196,49 +1265,53 @@ ShulkerDupe only works in vanilla, forge, and fabric servers version 1.19 and be
 
 Increases spear damage! Lunge mode uses velocity and Blink mode delays packets. Thank you to Kimtaeho for Blink mode!
 
-**Settings:** General: 5, Blink Lunge Options: 3, Blink Options: 4, Lunge Options: 7
+**Settings groups:** General: 5, Blink Lunge Options: 3, Blink Options: 4, Lunge Options: 7
 
-### General
+<details>
+<summary><strong>General</strong> — 5 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Disable NoFall While Charging | Toggle | Prevents fall damage when lunging downward quickly. | default: true |
-| Mode | Dropdown | Lunge=velocity boost, Blink=packet delay. | default: Mode.Lunge |
-| Max Targeting Range | Number | How far in blocks that entities can still be targeted. | default: 256; min: 0; slider: 0, 512 |
-| Target List Mode | Dropdown | Whitelist = only target these entities, Blacklist = don't target these entities | default: TargetListMode.Blacklist |
-| Target Entities | Entity list | Entities to whitelist/blacklist | — |
+- **Disable NoFall While Charging** *(Toggle)* — Prevents fall damage when lunging downward quickly. _( default: true )_
+- **Mode** *(Dropdown)* — Lunge=velocity boost, Blink=packet delay. _( default: Mode.Lunge )_
+- **Max Targeting Range** *(Number)* — How far in blocks that entities can still be targeted. _( default: 256; min: 0; slider: 0, 512 )_
+- **Target List Mode** *(Dropdown)* — Whitelist = only target these entities, Blacklist = don't target these entities _( default: TargetListMode.Blacklist )_
+- **Target Entities** *(Entity list)* — Entities to whitelist/blacklist
 
-
-### Blink Lunge Options
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Blink+Lunge | Toggle | Combine Blink mode with velocity based lunging. | default: false |
-| Lunge Strength | Number | Velocity applied towards target | default: 1.0; min: 0.1; slider: 0.1, 2.0 |
-| Lunge Delay | Number | Ticks to charge before lunging | default: 15; min: 1; slider: 1, 30 |
+</details>
 
 
-### Blink Options
+<details>
+<summary><strong>Blink Lunge Options</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Flush Range | Number | Distance to target when flush occurs (blocks) | default: 3.0; min: 1.0; slider: 1.0, 10.0 |
-| Force Flush Distance | Number | Distance to force a flush | default: 9.5; min: 1.0; slider: 1.0, 20.0 |
-| Aimbot | Toggle | Lock on to target | default: true |
-| Distance Boost | Number | Extra blocks to add to start position (extends the travel distance) | default: 0.0; min: 0.0; slider: 0.0, 10.0 |
+- **Blink+Lunge** *(Toggle)* — Combine Blink mode with velocity based lunging. _( default: false )_
+- **Lunge Strength** *(Number)* — Velocity applied towards target _( default: 1.0; min: 0.1; slider: 0.1, 2.0 )_
+- **Lunge Delay** *(Number)* — Ticks to charge before lunging _( default: 15; min: 1; slider: 1, 30 )_
+
+</details>
 
 
-### Lunge Options
+<details>
+<summary><strong>Blink Options</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Lunge From Above | Toggle | Lunge to a point above target first, then to target. | default: false |
-| Above Height | Number | Blocks above target center. | default: 10.0; min: 5; slider: 5, 50 |
-| Above Height Trigger Distance | Number | If within this distance of the above target position, start the lunge toward the target. | default: 3.0; min: 1; slider: 1, 10 |
-| SpearVelocity | Number | The amount of velocity applied to the player, in the direction of the target. | default: 5; min: 0; slider: 1, 10 |
-| Stop on target | Toggle | Stops the lunge when you reach the target. | default: true |
-| Stop Distance | Number | Distance between your hitbox and the entities hitbox to attempt to stop at. | default: 2; min: 0; slider: 0, 10 |
-| Lunge Delay Modifier | Number | Wait % amount of time until spear is ready before lunge. | default: 100; min: 0; slider: 0, 100 |
+- **Flush Range** *(Number)* — Distance to target when flush occurs (blocks) _( default: 3.0; min: 1.0; slider: 1.0, 10.0 )_
+- **Force Flush Distance** *(Number)* — Distance to force a flush _( default: 9.5; min: 1.0; slider: 1.0, 20.0 )_
+- **Aimbot** *(Toggle)* — Lock on to target _( default: true )_
+- **Distance Boost** *(Number)* — Extra blocks to add to start position (extends the travel distance) _( default: 0.0; min: 0.0; slider: 0.0, 10.0 )_
+
+</details>
+
+
+<details>
+<summary><strong>Lunge Options</strong> — 7 settings</summary>
+
+- **Lunge From Above** *(Toggle)* — Lunge to a point above target first, then to target. _( default: false )_
+- **Above Height** *(Number)* — Blocks above target center. _( default: 10.0; min: 5; slider: 5, 50 )_
+- **Above Height Trigger Distance** *(Number)* — If within this distance of the above target position, start the lunge toward the target. _( default: 3.0; min: 1; slider: 1, 10 )_
+- **SpearVelocity** *(Number)* — The amount of velocity applied to the player, in the direction of the target. _( default: 5; min: 0; slider: 1, 10 )_
+- **Stop on target** *(Toggle)* — Stops the lunge when you reach the target. _( default: true )_
+- **Stop Distance** *(Number)* — Distance between your hitbox and the entities hitbox to attempt to stop at. _( default: 2; min: 0; slider: 0, 10 )_
+- **Lunge Delay Modifier** *(Number)* — Wait % amount of time until spear is ready before lunge. _( default: 100; min: 0; slider: 0, 100 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1249,64 +1322,68 @@ Increases spear damage! Lunge mode uses velocity and Blink mode delays packets. 
 
 Displays player statistics on screen.
 
-**Settings:** General: 9, Sync: 2, Order and Formatting: 2, Stats: 21
+**Settings groups:** General: 9, Sync: 2, Order and Formatting: 2, Stats: 21
 
-### General
+<details>
+<summary><strong>General</strong> — 9 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| scale | Number | Scale of the HUD text (1.0 = normal, 0.5 = half size, 2.0 = double size). | default: 1.0; min: 0.1; slider: 0.1, 10.0 |
-| text-color | Color | Color of the HUD text. | — |
-| text-shadow | Toggle | — | default: true |
-| background | Toggle | Show a background behind the HUD. | default: true |
-| background-color | Color | Background color. | — |
-| padding | Number | Background padding around text. | default: 2; min: 0; slider: 0, 10 |
-| pos-x | Number | X position of the HUD. | default: 10; min: 0; slider: 0, 2000 |
-| pos-y | Number | Y position of the HUD. | default: 10; min: 0; slider: 0, 2000 |
-| update-interval | Number | Update stats every X ticks (20 ticks = 1 second). | default: 20; min: 1; slider: 1, 200 |
+- **scale** *(Number)* — Scale of the HUD text (1.0 = normal, 0.5 = half size, 2.0 = double size). _( default: 1.0; min: 0.1; slider: 0.1, 10.0 )_
+- **text-color** *(Color)* — Color of the HUD text.
+- **text-shadow** *(Toggle)* _( default: true )_
+- **background** *(Toggle)* — Show a background behind the HUD. _( default: true )_
+- **background-color** *(Color)* — Background color.
+- **padding** *(Number)* — Background padding around text. _( default: 2; min: 0; slider: 0, 10 )_
+- **pos-x** *(Number)* — X position of the HUD. _( default: 10; min: 0; slider: 0, 2000 )_
+- **pos-y** *(Number)* — Y position of the HUD. _( default: 10; min: 0; slider: 0, 2000 )_
+- **update-interval** *(Number)* — Update stats every X ticks (20 ticks = 1 second). _( default: 20; min: 1; slider: 1, 200 )_
 
-
-### Sync
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| auto-sync | Toggle | Automatically request stats from server by sending a packet. | default: true |
-| sync-delay | Number | Delay between sync packets (seconds). | default: 5; min: 1; slider: 1, 300 |
+</details>
 
 
-### Order and Formatting
+<details>
+<summary><strong>Sync</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| stat-order | Text list | Order stats appear in HUD. Default: playtime, distancetravelled, blocksbroken, mobskilled, playerkills, itemscrafted, itemsused, itemspickedup, deaths, timesincedeath, timesincesleep | — |
-| hourly-rates | Toggle | Show hourly rates for stats. Based on total play time. | default: false |
+- **auto-sync** *(Toggle)* — Automatically request stats from server by sending a packet. _( default: true )_
+- **sync-delay** *(Number)* — Delay between sync packets (seconds). _( default: 5; min: 1; slider: 1, 300 )_
+
+</details>
 
 
-### Stats
+<details>
+<summary><strong>Order and Formatting</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| play-time | Toggle | Show total play time. | default: true |
-| distance-travelled | Toggle | Show distance travelled. | default: true |
-| blocks-broken | Toggle | Show blocks broken count. | default: true |
-| blocks-broken-count-mode | Dropdown | The mode for counting Blocks. | default: bModes.DoNotCount |
-| blocks | Block list | — | — |
-| mobs-killed | Toggle | Show total mobs killed. | default: true |
-| mobs-killed-count-mode | Dropdown | The mode for counting Mobs. | default: eModes.DoNotCount |
-| mobs | Entity list | — | — |
-| players-killed | Toggle | — | default: true |
-| items-crafted | Toggle | Show items crafted count. | default: true |
-| items-crafted-count-mode | Dropdown | The mode for counting crafted Items. | default: cModes.DoNotCount |
-| items-crafted | Item list | — | — |
-| items-used | Toggle | Show items used count. | default: true |
-| items-used-count-mode | Dropdown | The mode for counting used Items. | default: uModes.DoNotCount |
-| items-used | Item list | — | — |
-| items-picked-up | Toggle | Show items picked up count. | default: true |
-| items-picked-up-count-mode | Dropdown | The mode for counting Items. | default: iModes.DoNotCount |
-| items-picked-up | Item list | — | — |
-| deaths | Toggle | — | default: true |
-| time-since-death | Toggle | Show time since last death. | default: true |
-| time-since-sleep | Toggle | Show time since last sleep. | default: true |
+- **stat-order** *(Text list)* — Order stats appear in HUD. Default: playtime, distancetravelled, blocksbroken, mobskilled, playerkills, itemscrafted, itemsused, itemspickedup, deaths, timesincedeath, timesincesleep
+- **hourly-rates** *(Toggle)* — Show hourly rates for stats. Based on total play time. _( default: false )_
+
+</details>
+
+
+<details>
+<summary><strong>Stats</strong> — 21 settings</summary>
+
+- **play-time** *(Toggle)* — Show total play time. _( default: true )_
+- **distance-travelled** *(Toggle)* — Show distance travelled. _( default: true )_
+- **blocks-broken** *(Toggle)* — Show blocks broken count. _( default: true )_
+- **blocks-broken-count-mode** *(Dropdown)* — The mode for counting Blocks. _( default: bModes.DoNotCount )_
+- **blocks** *(Block list)*
+- **mobs-killed** *(Toggle)* — Show total mobs killed. _( default: true )_
+- **mobs-killed-count-mode** *(Dropdown)* — The mode for counting Mobs. _( default: eModes.DoNotCount )_
+- **mobs** *(Entity list)*
+- **players-killed** *(Toggle)* _( default: true )_
+- **items-crafted** *(Toggle)* — Show items crafted count. _( default: true )_
+- **items-crafted-count-mode** *(Dropdown)* — The mode for counting crafted Items. _( default: cModes.DoNotCount )_
+- **items-crafted** *(Item list)*
+- **items-used** *(Toggle)* — Show items used count. _( default: true )_
+- **items-used-count-mode** *(Dropdown)* — The mode for counting used Items. _( default: uModes.DoNotCount )_
+- **items-used** *(Item list)*
+- **items-picked-up** *(Toggle)* — Show items picked up count. _( default: true )_
+- **items-picked-up-count-mode** *(Dropdown)* — The mode for counting Items. _( default: iModes.DoNotCount )_
+- **items-picked-up** *(Item list)*
+- **deaths** *(Toggle)* _( default: true )_
+- **time-since-death** *(Toggle)* — Show time since last death. _( default: true )_
+- **time-since-sleep** *(Toggle)* — Show time since last sleep. _( default: true )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1317,61 +1394,65 @@ Displays player statistics on screen.
 
 Steals stuff from containers around you.
 
-**Settings:** General: 9, Auto Open Options: 8, Steal On Tick Options: 2, Items: 12
+**Settings groups:** General: 9, Auto Open Options: 8, Steal On Tick Options: 2, Items: 12
 
-### General
+<details>
+<summary><strong>General</strong> — 9 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Disable on Disconnect | Toggle | Disables module on disconnecting | default: true |
-| Stop Looting on Full Inv | Toggle | Disables looting when inventory is full | default: false |
-| Swap Lesser Stacks for Better Stacks | Toggle | Applies to the Food, Block, And Wood item lists as well as equipment selected in the Items with limits list. | default: true |
-| Move Overlimit Items to Container | Toggle | If enabled, items over the set limits will be moved to the container if there are empty slots. | default: true |
-| Move Junk Items to Container | Toggle | If enabled, items over the set limits will be moved to the container if there are empty slots. | default: true |
-| Junk Items | Item list | Select the items to get rid of. | — |
-| Items not on a List are Junk | Toggle | If enabled, items not listed in the item lists (excluding the junk list) are treated as junk items. | default: false |
-| Containers to loot from | Item list | Select the containers to loot. | — |
-| Max Clicks Per Tick | Number | Maximum number of clicks per tick when moving items. | default: 100; slider: 1, 500 |
+- **Disable on Disconnect** *(Toggle)* — Disables module on disconnecting _( default: true )_
+- **Stop Looting on Full Inv** *(Toggle)* — Disables looting when inventory is full _( default: false )_
+- **Swap Lesser Stacks for Better Stacks** *(Toggle)* — Applies to the Food, Block, And Wood item lists as well as equipment selected in the Items with limits list. _( default: true )_
+- **Move Overlimit Items to Container** *(Toggle)* — If enabled, items over the set limits will be moved to the container if there are empty slots. _( default: true )_
+- **Move Junk Items to Container** *(Toggle)* — If enabled, items over the set limits will be moved to the container if there are empty slots. _( default: true )_
+- **Junk Items** *(Item list)* — Select the items to get rid of.
+- **Items not on a List are Junk** *(Toggle)* — If enabled, items not listed in the item lists (excluding the junk list) are treated as junk items. _( default: false )_
+- **Containers to loot from** *(Item list)* — Select the containers to loot.
+- **Max Clicks Per Tick** *(Number)* — Maximum number of clicks per tick when moving items. _( default: 100; slider: 1, 500 )_
 
-
-### Auto Open Options
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Auto Open Storage Containers | Toggle | Opens and loots storage containers within reach automatically. | default: true |
-| delay between opens | Number | Delay in ticks between opening chests. | default: 5; min: 0; slider: 0, 20 |
-| held open delay | Number | Delay in ticks for how long the chest is held open. | default: 10; min: 0; slider: 0, 20 |
-| Reach Shape | Dropdown | the shape of your reach | default: Modes.Sphere |
-| Sphere Range | Number | Your Range, in blocks. | default: 5; min: 1; slider: 1, 5 |
-| Box Range | Number | Your Range, in blocks. | default: 4; min: 1; slider: 1, 4 |
-| Swing Hand | Toggle | Do or Do Not swing hand when opening chests. | default: false |
-| rotate | Toggle | Faces the containers being opened server side. | default: false |
+</details>
 
 
-### Steal On Tick Options
+<details>
+<summary><strong>Auto Open Options</strong> — 8 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Steal On Tick | Toggle | Steals the items on tick from already open containers. | default: true |
-| AutoSteal Delay | Number | Delay in ticks between stealing items from open containers. | default: 1; slider: 0, 20 |
+- **Auto Open Storage Containers** *(Toggle)* — Opens and loots storage containers within reach automatically. _( default: true )_
+- **delay between opens** *(Number)* — Delay in ticks between opening chests. _( default: 5; min: 0; slider: 0, 20 )_
+- **held open delay** *(Number)* — Delay in ticks for how long the chest is held open. _( default: 10; min: 0; slider: 0, 20 )_
+- **Reach Shape** *(Dropdown)* — the shape of your reach _( default: Modes.Sphere )_
+- **Sphere Range** *(Number)* — Your Range, in blocks. _( default: 5; min: 1; slider: 1, 5 )_
+- **Box Range** *(Number)* — Your Range, in blocks. _( default: 4; min: 1; slider: 1, 4 )_
+- **Swing Hand** *(Toggle)* — Do or Do Not swing hand when opening chests. _( default: false )_
+- **rotate** *(Toggle)* — Faces the containers being opened server side. _( default: false )_
+
+</details>
 
 
-### Items
+<details>
+<summary><strong>Steal On Tick Options</strong> — 2 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Min Lootable Stack Size % | Number | Minimum percentage to a full stack that is eligible for looting (0-100) | default: 0; slider: 0, 100 |
-| Items with limits to loot | Item list | Select the items to loot. | — |
-| Hide Item Limits Setting | Toggle | Prevent menu too big. | default: true |
-| Item Limits | Text list | List of Limits for Items. Order the limits in order of the Loot Items list and put a note with the limit for the item. | — |
-| Blocks to Loot | Item list | Select the blocks to loot. | — |
-| Block Limit | Number | Limit on amount of blocks to loot. | default: 384; min: 0; slider: 0, 2304 |
-| Wood Items to Loot | Item list | Select the wood items to loot. | — |
-| Wood Items Limit | Number | Limit on amount of wood items to loot. | default: 64; min: 0; slider: 0, 2304 |
-| Food Items to Loot | Item list | Select the food items to loot. | — |
-| Food Items Limit | Number | Limit on amount of food items to loot. | default: 64; min: 0; slider: 0, 2304 |
-| Miscellaneous items to Loot | Item list | Select the miscellaneous items to loot. | — |
-| Misc Items Limit | Number | Limit on amount of misc items to loot. | default: 64; min: 0; slider: 0, 2304 |
+- **Steal On Tick** *(Toggle)* — Steals the items on tick from already open containers. _( default: true )_
+- **AutoSteal Delay** *(Number)* — Delay in ticks between stealing items from open containers. _( default: 1; slider: 0, 20 )_
+
+</details>
+
+
+<details>
+<summary><strong>Items</strong> — 12 settings</summary>
+
+- **Min Lootable Stack Size %** *(Number)* — Minimum percentage to a full stack that is eligible for looting (0-100) _( default: 0; slider: 0, 100 )_
+- **Items with limits to loot** *(Item list)* — Select the items to loot.
+- **Hide Item Limits Setting** *(Toggle)* — Prevent menu too big. _( default: true )_
+- **Item Limits** *(Text list)* — List of Limits for Items. Order the limits in order of the Loot Items list and put a note with the limit for the item.
+- **Blocks to Loot** *(Item list)* — Select the blocks to loot.
+- **Block Limit** *(Number)* — Limit on amount of blocks to loot. _( default: 384; min: 0; slider: 0, 2304 )_
+- **Wood Items to Loot** *(Item list)* — Select the wood items to loot.
+- **Wood Items Limit** *(Number)* — Limit on amount of wood items to loot. _( default: 64; min: 0; slider: 0, 2304 )_
+- **Food Items to Loot** *(Item list)* — Select the food items to loot.
+- **Food Items Limit** *(Number)* — Limit on amount of food items to loot. _( default: 64; min: 0; slider: 0, 2304 )_
+- **Miscellaneous items to Loot** *(Item list)* — Select the miscellaneous items to loot.
+- **Misc Items Limit** *(Number)* — Limit on amount of misc items to loot. _( default: 64; min: 0; slider: 0, 2304 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1382,31 +1463,33 @@ Steals stuff from containers around you.
 
 Attempts to instantly mine blocks. Modified to be able to break many blocks at a time.
 
-**Settings:** General: 9, Render: 4
+**Settings groups:** General: 9, Render: 4
 
-### General
+<details>
+<summary><strong>General</strong> — 9 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| List Mode | Dropdown | Whether to break or not break the block list. | default: listModes.blacklist |
-| Blocks to Skip | Block list | Skips instamining this block. | — |
-| Blocks to Break | Block list | Only instamine this block. | — |
-| Break Modes (Range) | Number | The range around the center block to break more blocks | default: 0; min: -1; max: 7; slider: -1,7 |
-| AutoOrientBreakDirection | Toggle | For Break Mode 3 and 4. Automatically chooses whether to break upright or horizontal. | default: true |
-| Break Direction Mode | Dropdown | For Break Mode 3 and 4. Choose whether to break upright or horizontal. | default: Modes.Vertical |
-| delay | Number | The delay between breaks. | default: 0; min: 0 |
-| Swing Hand | Toggle | Do or Do Not swing hand when instamining. | default: true |
-| rotate | Toggle | Faces the blocks being mined server side. | default: true |
+- **List Mode** *(Dropdown)* — Whether to break or not break the block list. _( default: listModes.blacklist )_
+- **Blocks to Skip** *(Block list)* — Skips instamining this block.
+- **Blocks to Break** *(Block list)* — Only instamine this block.
+- **Break Modes (Range)** *(Number)* — The range around the center block to break more blocks _( default: 0; min: -1; max: 7; slider: -1,7 )_
+- **AutoOrientBreakDirection** *(Toggle)* — For Break Mode 3 and 4. Automatically chooses whether to break upright or horizontal. _( default: true )_
+- **Break Direction Mode** *(Dropdown)* — For Break Mode 3 and 4. Choose whether to break upright or horizontal. _( default: Modes.Vertical )_
+- **delay** *(Number)* — The delay between breaks. _( default: 0; min: 0 )_
+- **Swing Hand** *(Toggle)* — Do or Do Not swing hand when instamining. _( default: true )_
+- **rotate** *(Toggle)* — Faces the blocks being mined server side. _( default: true )_
+
+</details>
 
 
-### Render
+<details>
+<summary><strong>Render</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| render | Toggle | Renders a block overlay on the block being broken. | default: true |
-| shape-mode | Dropdown | How the shapes are rendered. | default: ShapeMode.Both |
-| side-color | Color | The color of the sides of the blocks being rendered. | — |
-| line-color | Color | The color of the lines of the blocks being rendered. | — |
+- **render** *(Toggle)* — Renders a block overlay on the block being broken. _( default: true )_
+- **shape-mode** *(Dropdown)* — How the shapes are rendered. _( default: ShapeMode.Both )_
+- **side-color** *(Color)* — The color of the sides of the blocks being rendered.
+- **line-color** *(Color)* — The color of the lines of the blocks being rendered.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1417,27 +1500,29 @@ Attempts to instantly mine blocks. Modified to be able to break many blocks at a
 
 Teleports you to where you are aiming.
 
-**Settings:** General: 3, Render: 6
+**Settings groups:** General: 3, Render: 6
 
-### General
+<details>
+<summary><strong>General</strong> — 3 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| reach | Number | Reach | default: 48; slider: 8,96 |
-| timer | Number | The multiplier value for speed of movement. | default: 2; slider: 1,10 |
-| tp-ontop-of-liquid | Toggle | TP you ontop of, or through the liquids. | default: true |
+- **reach** *(Number)* — Reach _( default: 48; slider: 8,96 )_
+- **timer** *(Number)* — The multiplier value for speed of movement. _( default: 2; slider: 1,10 )_
+- **tp-ontop-of-liquid** *(Toggle)* — TP you ontop of, or through the liquids. _( default: true )_
+
+</details>
 
 
-### Render
+<details>
+<summary><strong>Render</strong> — 6 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| render | Toggle | Renders a block overlay where you will be teleported. | default: true |
-| shape-mode | Dropdown | How the shapes are rendered. | default: ShapeMode.Both |
-| side-color-solid-block | Color | The color of the sides of the blocks being rendered. | — |
-| line-color-solid-block | Color | The color of the lines of the blocks being rendered. | — |
-| side-color-non-solid | Color | The color of the sides of the blocks being rendered. | — |
-| line-color-non-solid | Color | The color of the lines of the blocks being rendered. | — |
+- **render** *(Toggle)* — Renders a block overlay where you will be teleported. _( default: true )_
+- **shape-mode** *(Dropdown)* — How the shapes are rendered. _( default: ShapeMode.Both )_
+- **side-color-solid-block** *(Color)* — The color of the sides of the blocks being rendered.
+- **line-color-solid-block** *(Color)* — The color of the lines of the blocks being rendered.
+- **side-color-non-solid** *(Color)* — The color of the sides of the blocks being rendered.
+- **line-color-non-solid** *(Color)* — The color of the lines of the blocks being rendered.
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1448,40 +1533,43 @@ Teleports you to where you are aiming.
 
 Teleport to entities to attack them.
 
-**Settings:** General: 6, Teleport Options: 7, Totem Bypass (PAPER ONLY): 3
+**Settings groups:** General: 6, Teleport Options: 7, Totem Bypass (PAPER ONLY): 3
 
-### General
+<details>
+<summary><strong>General</strong> — 6 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| swing arm | Toggle | — | default: true |
-| attack-delay | Number | Ticks between entity attacks. | default: 0; min: 0 |
-| entities | Entity list | Entities to attack. | default: EntityType.PLAYER |
-| Attack Friends | Toggle | — | default: false |
-| Compatibility Mode | Dropdown | Vanilla = 22 blocks reach, Paper = possible 99 blocks reach, able to send more packets | default: Mode.Vanilla |
-| BoatNoclip skip collision check | Toggle | If BoatNoclip is on and you are in a boat skip collision checks for blocks. | default: true |
+- **swing arm** *(Toggle)* _( default: true )_
+- **attack-delay** *(Number)* — Ticks between entity attacks. _( default: 0; min: 0 )_
+- **entities** *(Entity list)* — Entities to attack. _( default: EntityType.PLAYER )_
+- **Attack Friends** *(Toggle)* _( default: false )_
+- **Compatibility Mode** *(Dropdown)* — Vanilla = 22 blocks reach, Paper = possible 99 blocks reach, able to send more packets _( default: Mode.Vanilla )_
+- **BoatNoclip skip collision check** *(Toggle)* — If BoatNoclip is on and you are in a boat skip collision checks for blocks. _( default: true )_
 
-
-### Teleport Options
-
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Clip up | Toggle | Clips upward to do a Mace Smash and get around obstacles. There isn't enough packets for this in vanilla mode. | default: true |
-| # spam packets to send (VANILLA) | Number | How many packets to send before actual movements. | default: 4; min: 1; slider: 1,5 |
-| Max Distance (VANILLA) | Number | Maximum range. | default: 22.0; min: 1.0; slider: 1.0,22.0 |
-| # spam packets to send (PAPER) | Number | How many packets to send before actual movements. | default: 8; min: 1; slider: 1,20 |
-| Max Distance (PAPER) | Number | Maximum range. | default: 49.0; min: 1.0; slider: 1.0,99.0 |
-| Horizontal Offset | Number | How much to offset the player after teleports. | default: 0.05; min: 0.001 |
-| Y Offset | Number | How much to offset the player after teleports. | default: 0.01; min: 0.001 |
+</details>
 
 
-### Totem Bypass (PAPER ONLY)
+<details>
+<summary><strong>Teleport Options</strong> — 7 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Bypass totems (Mace) | Toggle | Teleport pathway is simplified for this to work. Settings example: 49 distance, 8 spam packet, 2 attack, 20 height increase. | default: false |
-| # of Attacks | Number | This many attacks. 3 attacks may not work due to packet limits | default: 2; min: 0; slider: 1, 3 |
-| Height Increase | Number | Blocks distance to increase from the last attack | default: 9; min: 1; max: 100; slider: 1, 100 |
+- **Clip up** *(Toggle)* — Clips upward to do a Mace Smash and get around obstacles. There isn't enough packets for this in vanilla mode. _( default: true )_
+- **# spam packets to send (VANILLA)** *(Number)* — How many packets to send before actual movements. _( default: 4; min: 1; slider: 1,5 )_
+- **Max Distance (VANILLA)** *(Number)* — Maximum range. _( default: 22.0; min: 1.0; slider: 1.0,22.0 )_
+- **# spam packets to send (PAPER)** *(Number)* — How many packets to send before actual movements. _( default: 8; min: 1; slider: 1,20 )_
+- **Max Distance (PAPER)** *(Number)* — Maximum range. _( default: 49.0; min: 1.0; slider: 1.0,99.0 )_
+- **Horizontal Offset** *(Number)* — How much to offset the player after teleports. _( default: 0.05; min: 0.001 )_
+- **Y Offset** *(Number)* — How much to offset the player after teleports. _( default: 0.01; min: 0.001 )_
+
+</details>
+
+
+<details>
+<summary><strong>Totem Bypass (PAPER ONLY)</strong> — 3 settings</summary>
+
+- **Bypass totems (Mace)** *(Toggle)* — Teleport pathway is simplified for this to work. Settings example: 49 distance, 8 spam packet, 2 attack, 20 height increase. _( default: false )_
+- **# of Attacks** *(Number)* — This many attacks. 3 attacks may not work due to packet limits _( default: 2; min: 0; slider: 1, 3 )_
+- **Height Increase** *(Number)* — Blocks distance to increase from the last attack _( default: 9; min: 1; max: 100; slider: 1, 100 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1492,23 +1580,24 @@ Teleport to entities to attack them.
 
 Teleports you to flyyyyyyyyy!
 
-**Settings:** General: 11
+**Settings groups:** General: 11
 
-### General
+<details>
+<summary><strong>General</strong> — 11 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| mode | Dropdown | the mode | default: Modes.Normal |
-| range | Number | The maximum distance you can teleport. | default: 5; min: 1 |
-| UpRange | Number | UpwardRange | default: 4; min: 1 |
-| DownRange | Number | DownwardRange | default: 4; min: 1 |
-| Acceleration | Toggle | Acceleration on/off | default: true |
-| Acceleration | Number | The Acceleration. | default: 1; min: 1 |
-| UpAcceleration | Number | The upward Acceleration. | default: 1; min: 1 |
-| DownAcceleration | Number | The downward Acceleration. | default: 1; min: 1 |
-| AntiKick | Toggle | AntiKick on/off | default: true |
-| delay | Number | The amount of delay, in ticks, between toggles. | default: 20; slider: 0, 60 |
-| off-time | Number | The amount of delay, in ticks, that TPFly is toggled off. | default: 3; slider: 0, 200 |
+- **mode** *(Dropdown)* — the mode _( default: Modes.Normal )_
+- **range** *(Number)* — The maximum distance you can teleport. _( default: 5; min: 1 )_
+- **UpRange** *(Number)* — UpwardRange _( default: 4; min: 1 )_
+- **DownRange** *(Number)* — DownwardRange _( default: 4; min: 1 )_
+- **Acceleration** *(Toggle)* — Acceleration on/off _( default: true )_
+- **Acceleration** *(Number)* — The Acceleration. _( default: 1; min: 1 )_
+- **UpAcceleration** *(Number)* — The upward Acceleration. _( default: 1; min: 1 )_
+- **DownAcceleration** *(Number)* — The downward Acceleration. _( default: 1; min: 1 )_
+- **AntiKick** *(Toggle)* — AntiKick on/off _( default: true )_
+- **delay** *(Number)* — The amount of delay, in ticks, between toggles. _( default: 20; slider: 0, 60 )_
+- **off-time** *(Number)* — The amount of delay, in ticks, that TPFly is toggled off. _( default: 3; slider: 0, 200 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1519,17 +1608,18 @@ Teleports you to flyyyyyyyyy!
 
 Automatically places blocks behind you.
 
-**Settings:** General: 5
+**Settings groups:** General: 5
 
-### General
+<details>
+<summary><strong>General</strong> — 5 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Trail Blocks | Block list | Selected blocks for building trails. If you are holding any of these, they will be placed. | default: Blocks.TNT |
-| Height | Number | How tall the block placement should go. | default: 1; min: 1 |
-| Width | Number | How wide the block placement should be. | default: 1; min: 1; slider: 1,4 |
-| Placement Delay (Seconds) | Number | How long between placements. | default: 0; min: 0 |
-| How Long to Attempt Placement (Ticks) | Number | How many ticks to attempt block placing at the location | default: 5; min: 1 |
+- **Trail Blocks** *(Block list)* — Selected blocks for building trails. If you are holding any of these, they will be placed. _( default: Blocks.TNT )_
+- **Height** *(Number)* — How tall the block placement should go. _( default: 1; min: 1 )_
+- **Width** *(Number)* — How wide the block placement should be. _( default: 1; min: 1; slider: 1,4 )_
+- **Placement Delay (Seconds)** *(Number)* — How long between placements. _( default: 0; min: 0 )_
+- **How Long to Attempt Placement (Ticks)** *(Number)* — How many ticks to attempt block placing at the location _( default: 5; min: 1 )_
+
+</details>
 
 
 [Back to top](#trouserstreak)
@@ -1540,28 +1630,30 @@ Automatically places blocks behind you.
 
 Can build either horizontally and vertically according to a 5x5 grid centered on the block you are aiming at.
 
-**Settings:** General: 6, Render: 4
+**Settings groups:** General: 6, Render: 4
 
-### General
+<details>
+<summary><strong>General</strong> — 6 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| Blocks to not use | Block list | Do not use these blocks for building. | — |
-| AutoOrientation | Toggle | Automatically chooses whether to build upright or horizontal. | default: true |
-| mode | Dropdown | the mode | default: Modes.Vertical |
-| Range | Number | Your Range, in blocks. Do not increase past max. Turn it down if not using the Reach module. | default: 3; slider: 1,5 |
-| AttemptPlacementLoops | Number | Loops placement at the unoccupied block positions this many times to ensure all blocks are placed serverside. | default: 3; slider: 1, 10 |
-| TickDelayPerRow | Number | Delays placement by this many ticks per row from top to bottom. | default: 1; slider: 0, 10 |
+- **Blocks to not use** *(Block list)* — Do not use these blocks for building.
+- **AutoOrientation** *(Toggle)* — Automatically chooses whether to build upright or horizontal. _( default: true )_
+- **mode** *(Dropdown)* — the mode _( default: Modes.Vertical )_
+- **Range** *(Number)* — Your Range, in blocks. Do not increase past max. Turn it down if not using the Reach module. _( default: 3; slider: 1,5 )_
+- **AttemptPlacementLoops** *(Number)* — Loops placement at the unoccupied block positions this many times to ensure all blocks are placed serverside. _( default: 3; slider: 1, 10 )_
+- **TickDelayPerRow** *(Number)* — Delays placement by this many ticks per row from top to bottom. _( default: 1; slider: 0, 10 )_
+
+</details>
 
 
-### Render
+<details>
+<summary><strong>Render</strong> — 4 settings</summary>
 
-| Setting | Kind | Description | Notes |
-|---|---|---|---|
-| render | Toggle | Renders a block overlay where the center of the build will be. | default: true |
-| shape-mode | Dropdown | How the shapes are rendered. | default: ShapeMode.Both |
-| side-color | Color | The color of the sides of the blocks being rendered. | — |
-| line-color | Color | The color of the lines of the blocks being rendered. | — |
+- **render** *(Toggle)* — Renders a block overlay where the center of the build will be. _( default: true )_
+- **shape-mode** *(Dropdown)* — How the shapes are rendered. _( default: ShapeMode.Both )_
+- **side-color** *(Color)* — The color of the sides of the blocks being rendered.
+- **line-color** *(Color)* — The color of the lines of the blocks being rendered.
+
+</details>
 
 
 [Back to top](#trouserstreak)
