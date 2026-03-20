@@ -1,6 +1,4 @@
-# TrouserHunting Modules
-
-> [[Home]] · [[TrouserStreak Modules|TrouserStreak]] · [[TrouserHunting Modules|TrouserHunting]] · [[TrouserOP-Creative Modules|TrouserOP/Creative]] · [[Commands]]
+> [[Home]] · [[TrouserStreak Modules]] · [[TrouserHunting Modules]] · [[TrouserOP-Creative Modules]] · [[Commands]]
 
 This page covers the **TrouserHunting** module category from the Meteor Client modules menu.
 
