@@ -1,23 +1,34 @@
-# TrouserHunting
+# TrouserHunting Modules
 
-> [[Home]] · [[TrouserStreak]] · [[TrouserHunting]] · [[TrouserOP-Creative|TrouserOP/Creative]] · [[Commands]]
+> [[Home]] · [[TrouserStreak Modules|TrouserStreak]] · [[TrouserHunting Modules|TrouserHunting]] · [[TrouserOP-Creative Modules|TrouserOP/Creative]] · [[Commands]]
 
-This page covers the **TrouserHunting** category from the Meteor Client modules menu.
+This page covers the **TrouserHunting** module category from the Meteor Client modules menu.
 
 ## Index
+
+### A–F
 
 - [ActivatedSpawnerDetector](#activatedspawnerdetector)
 - [AdvancedItemESP](#advanceditemesp)
 - [BaseFinder](#basefinder)
 - [CaveDisturbanceDetector](#cavedisturbancedetector)
 - [CollectibleESP](#collectibleesp)
+
+### G–M
+
 - [Hole/Tunnel/StairsESP](#holetunnelstairsesp)
 - [MobGearESP](#mobgearesp)
+
+### N–S
+
 - [NewerNewChunks](#newernewchunks)
 - [NoSpawnerDetector](#nospawnerdetector)
 - [OnlinePlayerActivityDetector](#onlineplayeractivitydetector)
 - [PortalPatternFinder](#portalpatternfinder)
 - [PotESP](#potesp)
+
+### T–Z
+
 - [WaypointCoordExploit](#waypointcoordexploit)
 
 ---
@@ -27,7 +38,7 @@ This page covers the **TrouserHunting** category from the Meteor Client modules 
 Detects if a player was ever near a spawner or trial spawner block. (Credits to etianl :D)
 
 <details>
-<summary><strong>Location Toggles settings</strong></summary>
+<summary><strong>Location Toggles</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -41,7 +52,7 @@ Detects if a player was ever near a spawner or trial spawner block. (Credits to 
 
 </details>
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -62,7 +73,7 @@ Detects any individual item you are searching for. (Made based on the MobGearESP
 
 </details>
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -74,7 +85,7 @@ Automatically detects if un-natural things are in a chunk by checking every bloc
 - The Number of Blocks to Find options is the total amount any of the blocks from one of the lists to find before throwing a base coord.
 
 <details>
-<summary><strong>Settings settings</strong></summary>
+<summary><strong>Settings</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -84,7 +95,7 @@ Automatically detects if un-natural things are in a chunk by checking every bloc
 
 </details>
 <details>
-<summary><strong>Block Detectors settings</strong></summary>
+<summary><strong>Block Detectors</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -100,7 +111,7 @@ Automatically detects if un-natural things are in a chunk by checking every bloc
 
 </details>
 <details>
-<summary><strong>Entity Detectors settings</strong></summary>
+<summary><strong>Entity Detectors</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -115,7 +126,7 @@ Automatically detects if un-natural things are in a chunk by checking every bloc
 
 </details>
 <details>
-<summary><strong>Blocks To Check For settings</strong></summary>
+<summary><strong>Blocks To Check For</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -136,7 +147,7 @@ Automatically detects if un-natural things are in a chunk by checking every bloc
 
 </details>
 <details>
-<summary><strong>Cached Base Data settings</strong></summary>
+<summary><strong>Cached Base Data</strong></summary>
 
 | Setting | What it changes |
 |---|---|
@@ -144,7 +155,7 @@ Automatically detects if un-natural things are in a chunk by checking every bloc
 
 </details>
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -152,7 +163,7 @@ Automatically detects if un-natural things are in a chunk by checking every bloc
 
 Scans for single air blocks within the cave air blocks found in caves and underground structures in 1.13+ chunks. (Credits to etianl :D)
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -173,7 +184,7 @@ Highlights collectible items in item frames and banners! (Credits to [xqyet](htt
 
 </details>
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -181,7 +192,7 @@ Highlights collectible items in item frames and banners! (Credits to [xqyet](htt
 
 Detects 1x1 holes going straight down, horizontal tunnels, and staircase tunnels. (Thank you to Meteor Client for some code from TunnelESP)
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -202,7 +213,7 @@ ESP Module that highlights mobs likely wearing player gear. (Thank you to [windo
 
 </details>
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -242,7 +253,7 @@ NewChunks module with new newchunk estimation exploits, and the ability to save 
 - When using BlockExploitMode mode if the BlockUpdateExploit chunks appear infrequently and are combined with Old Chunks, then the chunks you are in are OLD. If there is alot of BlockUpdateExploit chunks appearing and/or they are mixed with NewChunks then the chunks are NEW.
 - The **"IgnoreBlockExploit"** will render BlockExploit chunks as an oldchunk instead of a newchunk.
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -250,7 +261,7 @@ NewChunks module with new newchunk estimation exploits, and the ability to save 
 
 Detect Dungeons and Mineshafts which have had their spawners removed. (Credits to etianl :D)
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -258,7 +269,7 @@ Detect Dungeons and Mineshafts which have had their spawners removed. (Credits t
 
 Detects if an online player is nearby if there are blocks missing from a BlockState palette and your render distances are overlapping. It can detect players that are outside of render distance. (Credits to etianl :D)
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -266,7 +277,7 @@ Detects if an online player is nearby if there are blocks missing from a BlockSt
 
 Scans for the imprints of Nether Portals within the cave air blocks found in caves and underground structures in 1.13+ chunks. **May be useful for finding portal skips in the Nether**. (Credits to etianl :D)
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -274,7 +285,7 @@ Scans for the imprints of Nether Portals within the cave air blocks found in cav
 
 Detects Decorated Pots with un-natural contents. (Credits to etianl :D)
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
 
@@ -284,6 +295,6 @@ Triangulate player locations with the new waypoint system introduced in Minecraf
 
 ---
 
-[Back to top](#trouserhunting)
+[Back to top](#trouserhunting-modules)
 
 ---
