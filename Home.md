@@ -1,6 +1,6 @@
 > [[Home]] · [[TrouserStreak Modules]] · [[TrouserHunting Modules]] · [[TrouserOP-Creative Modules]] · [[Commands]]
 
-Use this wiki to quickly find modules by in-game category, keep the original README descriptions and credits close at hand, and check each module’s configurable settings without digging through source files.
+Use this wiki to quickly find modules by in-game category and check each module’s configurable settings without digging through source files.
 
 ## About
 
